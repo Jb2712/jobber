@@ -415,12 +415,12 @@ function OutcomePanel({ outcome, last, onNext }: { outcome: NonNullable<Outcome>
     <section className="slab p-5 text-center sm:p-7" aria-live="polite">
       {outcome.kind === 'correct' ? (
         <>
-          <p className="kicker mb-1">{outcome.answer}</p>
-          <p className="poster animate-slam mb-1 text-5xl sm:text-6xl" style={{ color: t.color === '#8C8476' ? '#C9C1B2' : t.color }}>
-            {t.name}
+          <p className="kicker mb-1">{t.pick}</p>
+          <p className="poster animate-slam mb-2 text-5xl text-cream sm:text-6xl">{outcome.answer}</p>
+          <p className="mb-2 flex justify-center">
+            <TierChip tier={outcome.tier} points={outcome.points} />
           </p>
-          <p className="mb-1 font-display text-2xl font-bold text-cream">+{outcome.points}</p>
-          <p className="mb-5 text-cream-dim">{t.call}</p>
+          <p className="mb-5 text-sm text-cream-dim">Points reflect how rarely players name an answer, not how great the wrestler is.</p>
         </>
       ) : (
         <>

@@ -60,18 +60,20 @@ export interface Tier {
   /** Emoji square for the spoiler-free share grid. */
   square: string;
   /** Icon shape id, rendered by <TierIcon>. */
+  /** Plain-language rarity of the ANSWER (never a judgement of the wrestler). */
+  pick: string;
   icon: 'x' | 'bar1' | 'bar2' | 'bar3' | 'star' | 'belt' | 'crown';
 }
 
 /** Ordered from worst to best. */
 export const TIERS: Tier[] = [
-  { key: 'botch', name: 'Botch', points: 0, call: 'Nothing landed.', color: '#4A4F60', ink: '#F3EBDD', square: '⬛', icon: 'x' },
-  { key: 'jobber', name: 'Jobber', points: 10, call: 'Everybody said that one.', color: '#8C8476', ink: '#14141A', square: '⬜', icon: 'bar1' },
-  { key: 'undercard', name: 'Undercard', points: 25, call: 'On the card. Barely.', color: '#5C86B8', ink: '#14141A', square: '🟦', icon: 'bar2' },
-  { key: 'midcarder', name: 'Midcarder', points: 45, call: 'Solid hand.', color: '#4FA36B', ink: '#14141A', square: '🟩', icon: 'bar3' },
-  { key: 'main-eventer', name: 'Main Eventer', points: 65, call: 'Top of the card.', color: '#E08A3C', ink: '#14141A', square: '🟧', icon: 'star' },
-  { key: 'world-champion', name: 'World Champion', points: 85, call: 'Gold around the waist.', color: '#E3B95C', ink: '#14141A', square: '🟨', icon: 'belt' },
-  { key: 'hall-of-famer', name: 'Hall of Famer', points: 100, call: 'A deep, deep cut.', color: '#B52B38', ink: '#F3EBDD', square: '🟥', icon: 'crown' },
+  { key: 'botch', pick: 'No answer', name: 'Botch', points: 0, call: 'Nothing landed.', color: '#4A4F60', ink: '#F3EBDD', square: '⬛', icon: 'x' },
+  { key: 'jobber', pick: 'Most popular pick', name: 'Jobber', points: 10, call: 'Everybody said that one.', color: '#8C8476', ink: '#14141A', square: '⬜', icon: 'bar1' },
+  { key: 'undercard', pick: 'Popular pick', name: 'Undercard', points: 25, call: 'On the card. Barely.', color: '#5C86B8', ink: '#14141A', square: '🟦', icon: 'bar2' },
+  { key: 'midcarder', pick: 'Solid pick', name: 'Midcarder', points: 45, call: 'Solid hand.', color: '#4FA36B', ink: '#14141A', square: '🟩', icon: 'bar3' },
+  { key: 'main-eventer', pick: 'Uncommon pick', name: 'Main Eventer', points: 65, call: 'Top of the card.', color: '#E08A3C', ink: '#14141A', square: '🟧', icon: 'star' },
+  { key: 'world-champion', pick: 'Rare pick', name: 'World Champion', points: 85, call: 'Gold around the waist.', color: '#E3B95C', ink: '#14141A', square: '🟨', icon: 'belt' },
+  { key: 'hall-of-famer', pick: 'Deep cut', name: 'Hall of Famer', points: 100, call: 'A deep, deep cut.', color: '#B52B38', ink: '#F3EBDD', square: '🟥', icon: 'crown' },
 ];
 
 export const TIER_BY_KEY: Record<TierKey, Tier> = Object.fromEntries(TIERS.map((t) => [t.key, t])) as Record<TierKey, Tier>;

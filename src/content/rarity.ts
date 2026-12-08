@@ -59,21 +59,30 @@ export function resolveTiers(q: Pick<ContentQuestion, 'answers'>, pop: Popularit
     withViews.forEach((x, rank) => {
       const p = (rank + 0.5) / n;
       let t = BANDS.findIndex((b) => p <= b);
-      if (x.views >= 250_000) t = Math.min(t, 1);
-      else if (x.views >= 100_000) t = Math.min(t, 2);
-      if (x.views < 1_500) t = Math.max(t, 4);
-      else if (x.views < 4_000) t = Math.max(t, 3);
+      // Absolute guard rails: household names never count as deep cuts, obscure pages never as obvious.
+      if (x.views >= 2_500_000) t = Math.min(t, 1);
+      else if (x.views >= 1_000_000) t = Math.min(t, 2);
+      if (x.views < 20_000) t = Math.max(t, 4);
+      else if (x.views < 60_000) t = Math.max(t, 3);
       pvIdx.set(x.i, t);
     });
   }
-  return q.answers.map((a, i) => {
+  const out: ResolvedTier[] = q.answers.map((a, i) => {
     const entityKey = entityKeyOf(a);
     const views = a.wiki ? pop[wikiKey(a.wiki)] : undefined;
     if (a.tier) return { entityKey, name: a.name, tier: a.tier, source: 'editor', views };
     const e = idx(a.est);
     const p = pvIdx.get(i);
     if (p === undefined) return { entityKey, name: a.name, tier: a.est, source: 'estimate', views };
-    const blended = Math.min(5, Math.max(0, Math.round((e + p) / 2 + 0.01)));
+    // Real-world recognition (page views) outweighs the editor's guess two to one.
+    const blended = Math.min(5, Math.max(0, Math.round((e + 2 * p) / 3)));
     return { entityKey, name: a.name, tier: SCORING_TIERS[blended], source: 'blend', views };
   });
+  // Every question must offer a 100-point deep cut: the least-known answer (by page views)
+  // is promoted to Hall of Famer unless an editor pinned its tier.
+  if (!out.some((t) => t.tier === 'hall-of-famer')) {
+    const cands = out.filter((t) => t.source !== 'editor' && typeof t.views === 'number').sort((x, y) => x.views! - y.views!);
+    if (cands[0]) cands[0].tier = 'hall-of-famer';
+  }
+  return out;
 }

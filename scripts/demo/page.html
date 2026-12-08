@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JOBBER demo show</title>
+<meta name="claude:search" content="A playable demo of JOBBER, a daily pro wrestling trivia game. Answer seven open questions in 25 seconds each; rarer correct answers score more and move a pixel-art wrestler from a warehouse gym to a stadium. Retro 16-bit wrestling poster look with a dark charcoal, red and gold palette.">
+<style>
+/* VOICE: loud, knowing, wrestling-poster swagger
+   IDEA: a vintage fight-card poster that comes alive
+   PICTURE: the pixel arena, ring and mascot, growing with your score
+   COLOUR and TYPE: charcoal, ring red, gold, cream; Barlow Condensed italic, Silkscreen pixel labels
+   LAYOUT: scoreboard, arena, progress meter, then the question card */
+/*FONTS*/
+:root{color-scheme:dark;--ink:#14141A;--ink2:#1b1b23;--ink3:#23232d;--red:#B52B38;--hot:#D23A48;--gold:#E3B95C;--cream:#F3EBDD;--dim:#C9C1B2;--mut:#9a9284}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ink);color:var(--cream);font:16px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:0 12px 40px}
+header{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:2px solid #000}
+.logo{font:italic 800 30px/1 Barlow,'Arial Narrow',sans-serif;color:var(--cream);text-shadow:2px 2px 0 var(--red),4px 4px 0 #000;letter-spacing:.01em}
+.tag{background:var(--red);color:var(--cream);font:700 13px Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:3px 8px;border:2px solid #000}
+.note{margin-left:auto;font:11px Pix,monospace;color:var(--mut);text-transform:uppercase}
+.board{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 0 10px}
+.kick{font:700 14px Barlow,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0}
+.red-t{color:var(--red)} .cream{color:var(--cream)}
+#pips{display:flex;gap:4px;list-style:none;margin:0;padding:0}#pips li{width:18px;height:18px;border:2px solid #000;background:transparent;outline:1px solid #3a3a48}
+.sc{text-align:right}#score{font:italic 800 34px/1 Barlow,sans-serif;color:var(--gold);display:block}.sc small{font:11px Pix,monospace;color:var(--dim)}
+.stage{position:relative;aspect-ratio:16/8.5;border:2px solid #000;background:#000;margin:0 -12px}
+@media(min-width:600px){.stage{margin:0}}
+#arena{width:100%;height:100%;display:block;image-rendering:pixelated}
+#venue{position:absolute;top:8px;left:8px;background:rgba(20,20,26,.85);color:var(--gold);font:10px Pix,monospace;text-transform:uppercase;padding:4px 6px}
+.meter{height:12px;border:2px solid #000;background:var(--ink3);margin:10px 0 2px;position:relative}#meter{height:100%;background:var(--red);transition:width .7s}
+.ticks{position:relative;height:16px;font:9px Pix,monospace;color:var(--mut)}.ticks span{position:absolute;transform:translateX(-50%)}.ticks span:first-child{transform:none}
+#panel{margin-top:16px}
+.slab{background:var(--ink2);border:2px solid #000;box-shadow:4px 4px 0 #000;padding:22px}
+.center{text-align:center}
+.poster{font:italic 800 34px/.95 Barlow,'Arial Narrow',sans-serif;text-transform:uppercase;margin:0 0 8px;text-wrap:balance}
+.big{font-size:clamp(34px,8vw,48px)}.huge{font-size:clamp(44px,11vw,62px)}.mid{font-size:30px;margin:28px 0 12px}
+.dim{color:var(--dim)}.small{font-size:14px}.gold{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:2px solid #000;box-shadow:4px 4px 0 #000;font:700 19px Barlow,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;color:var(--cream)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #000}.btn:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.red{background:var(--red)}.red:hover{background:var(--hot)}.cream{}.btn.cream{background:var(--cream);color:var(--ink)}.ghost{background:var(--ink3);border-color:#3a3a48;box-shadow:2px 2px 0 #000}
+.xl{min-height:56px;font-size:24px;padding:0 28px}.sm{min-height:40px;font-size:16px;padding:0 12px}
+.card{background:var(--cream);color:var(--ink);border:2px solid #000;box-shadow:4px 4px 0 #000;padding:18px}
+.card h2{font:700 clamp(26px,6vw,36px)/1.05 Barlow,'Arial Narrow',sans-serif;margin:6px 0 8px}
+.scope{margin:0;color:#5a5348;font-size:14px}.cat{font:700 14px Barlow,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#6f675b}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}.gap{gap:8px;margin-top:14px}.top{align-items:flex-start;margin-top:10px}
+.timer{margin-top:14px}.px{font:11px Pix,monospace;text-transform:uppercase;color:var(--dim)}
+.bar{height:12px;border:2px solid #000;background:var(--ink3);margin-top:4px}#tb{height:100%;background:var(--gold);width:100%}#tb.hot{background:var(--hot)}
+.field{flex:1;min-height:50px;border:2px solid #000;background:var(--cream);color:var(--ink);font:18px system-ui,sans-serif;padding:0 12px}
+#rej{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}#rej li{background:var(--ink3);border:2px solid #000;padding:2px 8px;font-size:14px;color:var(--dim)}
+.pts{font:700 26px Barlow,sans-serif;margin:0}.promo{display:inline-block;background:var(--gold);color:var(--ink);border:2px solid #000;font:700 19px Barlow,sans-serif;text-transform:uppercase;padding:4px 12px}
+.banner{background:var(--red);margin:-22px -22px 18px;padding:20px}
+pre{display:inline-block;text-align:left;background:var(--ink3);padding:10px 16px;color:var(--dim);font:14px system-ui,sans-serif;white-space:pre-wrap}
+.list{list-style:none;padding:0;margin:0;display:grid;gap:10px}.list .slab{padding:14px}
+summary{cursor:pointer;list-style:none}summary b{font:700 18px/1.15 Barlow,sans-serif}
+.chip{float:right;margin-left:8px;border:2px solid #000;font:700 13px Barlow,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:1px 6px;white-space:nowrap}
+.ans{list-style:none;padding:0;display:grid;gap:4px}@media(min-width:600px){.ans{grid-template-columns:1fr 1fr}}.ans li{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--dim);padding:2px 0}.ans .chip{float:none}.chip.solo{float:none;display:inline-block;font-size:17px;padding:3px 10px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.rise{animation:rise .4s both}.slam{animation:slam .3s both}
+@keyframes rise{from{transform:translateY(12px);opacity:0}}@keyframes slam{from{transform:scale(1.6);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+footer{margin-top:40px;font-size:13px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="logo">JOBBER</span><span class="tag">Earn your main event</span><span class="note">Demo</span></header>
+<div class="board"><div><p class="kick">JOBBER #001</p></div><ol id="pips" aria-label="Match card"></ol><p class="sc" aria-live="polite"><span id="score">0</span><small>/ 700</small></p></div>
+<div class="stage"><canvas id="arena" role="img" aria-label="Pixel wrestling arena with your wrestler in the ring"></canvas><div id="venue"></div></div>
+<div class="meter"><div id="meter"></div></div>
+<div class="ticks"><span style="left:0">0</span><span style="left:21.4%">150</span><span style="left:42.9%">300</span><span style="left:64.3%">450</span><span style="left:85.7%">600</span></div>
+<div id="panel"></div>
+<footer>A preview build: this demo runs entirely in your browser, with the 7 questions written so far. JOBBER is an independent, unofficial fan project, not affiliated with WWE or any promotion.</footer>
+</div>
+<script>/*DATA*/</script>
+<script>/*JS*/</script>
+</body>
+</html>
