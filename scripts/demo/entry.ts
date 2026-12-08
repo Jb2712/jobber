@@ -3,9 +3,18 @@ import { browserFactory, type Ctx } from '../../src/art/pixel';
 import { buildMatchIndex, matchAnswer, type NameSet } from '../../src/game/matcher';
 import { MILESTONES, MAX_SCORE, TIER_BY_KEY, milestoneFor, milestoneIndex, stageProgress, type TierKey } from '../../src/game/config';
 
-type Q = { text: string; scope: string; category: string; explanation: string; answers: { key: string; name: string; tier: TierKey }[]; sets: NameSet[] };
-declare const DEMO: { questions: Q[]; distractors: NameSet[] };
+type Q = { difficulty: number; text: string; scope: string; category: string; explanation: string; answers: { key: string; name: string; tier: TierKey }[]; sets: NameSet[] };
+declare const DEMO: { pool: Q[]; questions: Q[]; distractors: NameSet[] };
 
+/** Deal a fresh show: 7 random questions from different categories, easiest first. */
+function deal() {
+  const pool = [...DEMO.pool].sort(() => Math.random() - 0.5);
+  const cats = new Set<string>(); const pick: Q[] = [];
+  for (const q of pool) if (pick.length < 7 && !cats.has(q.category)) { cats.add(q.category); pick.push(q); }
+  for (const q of pool) if (pick.length < 7 && !pick.includes(q)) pick.push(q);
+  DEMO.questions = pick.sort((a, b) => a.difficulty - b.difficulty);
+}
+deal();
 const $ = (s: string) => document.querySelector(s) as HTMLElement;
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -86,7 +95,7 @@ function final() {
     <p class="dim">${esc(q.explanation)}</p><ul class="ans">${[...q.answers].sort((a, b) => TIER_BY_KEY[b.tier].points - TIER_BY_KEY[a.tier].points || a.name.localeCompare(b.name)).map((a) => `<li><span>${esc(a.name)}</span><span class="chip" style="background:${TIER_BY_KEY[a.tier].color};color:${TIER_BY_KEY[a.tier].ink}">${TIER_BY_KEY[a.tier].name}</span></li>`).join('')}</ul></details></li>`; }).join('')}</ol>
   <p class="dim small">Rarity tiers are editor estimates. Tap a question to see every accepted answer.</p></section>`;
   $('#cp').onclick = () => navigator.clipboard.writeText(share).then(() => ($('#cp').textContent = 'Copied'), () => {});
-  $('#again').onclick = () => { score = 0; qi = 0; results.length = 0; intro(); hud(); };
+  $('#again').onclick = () => { deal(); score = 0; qi = 0; results.length = 0; intro(); hud(); };
 }
 
 hud(); intro();
