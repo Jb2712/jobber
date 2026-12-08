@@ -1,0 +1,1323 @@
+[
+ {
+  "id": "hall-of-fame-class-of-2006",
+  "text": "Name a member of the WWE Hall of Fame class of 2006.",
+  "scope": "Inductees at the 2006 WWE Hall of Fame ceremony, including the celebrity inductee.",
+  "explanation": "Bret Hart and Eddie Guerrero headlined the class of 2006, held the night before WrestleMania 22 in Chicago.",
+  "category": "hall-of-fame",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2006-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2006)",
+    "title": "WWE Hall of Fame (2006) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Bret Hart",
+    "aliases": [
+     "The Hitman"
+    ],
+    "wiki": "Bret Hart",
+    "est": "jobber"
+   },
+   {
+    "name": "Eddie Guerrero",
+    "aliases": [],
+    "wiki": "Eddie Guerrero",
+    "est": "jobber"
+   },
+   {
+    "name": "Verne Gagne",
+    "aliases": [],
+    "wiki": "Verne Gagne",
+    "est": "world-champion"
+   },
+   {
+    "name": "Mean Gene Okerlund",
+    "aliases": [
+     "Gene Okerlund"
+    ],
+    "wiki": "Gene Okerlund",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sensational Sherri",
+    "aliases": [
+     "Sherri Martel"
+    ],
+    "wiki": "Sherri Martel",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Tony Atlas",
+    "aliases": [],
+    "wiki": "Tony Atlas",
+    "est": "world-champion"
+   },
+   {
+    "name": "William Perry",
+    "aliases": [
+     "The Refrigerator"
+    ],
+    "wiki": "William Perry",
+    "est": "midcarder"
+   },
+   {
+    "name": "Blackjack Mulligan",
+    "aliases": [],
+    "wiki": "Blackjack Mulligan",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Blackjack Lanza",
+    "aliases": [],
+    "wiki": "Blackjack Lanza",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "hall-of-fame-class-of-2013",
+  "text": "Name a member of the WWE Hall of Fame class of 2013.",
+  "scope": "Inductees at the 2013 WWE Hall of Fame ceremony, including the celebrity inductee.",
+  "explanation": "Bruno Sammartino finally accepted his induction in 2013, after years of refusing to work with WWE.",
+  "category": "hall-of-fame",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2013-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2013)",
+    "title": "WWE Hall of Fame (2013) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Bruno Sammartino",
+    "aliases": [],
+    "wiki": "Bruno Sammartino",
+    "est": "midcarder"
+   },
+   {
+    "name": "Trish Stratus",
+    "aliases": [],
+    "wiki": "Trish Stratus",
+    "est": "undercard"
+   },
+   {
+    "name": "Mick Foley",
+    "aliases": [
+     "Mankind",
+     "Cactus Jack"
+    ],
+    "wiki": "Mick Foley",
+    "est": "jobber"
+   },
+   {
+    "name": "Bob Backlund",
+    "aliases": [],
+    "wiki": "Bob Backlund",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [],
+    "wiki": "Booker T",
+    "est": "undercard"
+   },
+   {
+    "name": "Donald Trump",
+    "aliases": [],
+    "wiki": "Donald Trump",
+    "est": "jobber"
+   }
+  ]
+ },
+ {
+  "id": "world-heavyweight-champions-2002-2013",
+  "text": "Name a wrestler who held the World Heavyweight Championship between 2002 and 2013.",
+  "scope": "Holders of the WWE World Heavyweight Championship introduced in 2002 and unified in December 2013 (not the WWE Championship).",
+  "explanation": "Triple H was awarded the title when it was introduced in 2002. Randy Orton unified it with the WWE Championship at TLC 2013.",
+  "category": "championships",
+  "themes": [
+   "ruthless-aggression",
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2013-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_World_Heavyweight_Champions_(WWE,_2002–2013)",
+    "title": "List of World Heavyweight Champions (WWE, 2002–2013) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "Goldberg",
+    "aliases": [
+     "Bill Goldberg"
+    ],
+    "wiki": "Bill Goldberg",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [],
+    "wiki": "Chris Benoit",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "King Booker",
+    "aliases": [
+     "Booker T"
+    ],
+    "wiki": "Booker T",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [],
+    "wiki": "Jake Hager",
+    "est": "world-champion"
+   },
+   {
+    "name": "Christian",
+    "aliases": [],
+    "wiki": "Christian Cage",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [],
+    "wiki": "Mark Henry",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [],
+    "wiki": "Sheamus",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [],
+    "wiki": "Alberto Del Rio",
+    "est": "world-champion"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [],
+    "wiki": "Dolph Ziggler",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kane",
+    "aliases": [],
+    "wiki": "Kane (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [],
+    "wiki": "Shawn Michaels",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [],
+    "wiki": "Kurt Angle",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Great Khali",
+    "aliases": [
+     "Great Khali",
+     "Khali"
+    ],
+    "wiki": "The Great Khali",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "nxt-uk-singles-champions",
+  "text": "Name a wrestler who held an NXT UK singles championship.",
+  "scope": "Anyone who held the NXT United Kingdom Championship (2017–2022) or the NXT UK Women's Championship (2018–2022).",
+  "explanation": "WALTER (later Gunther) held the men's title for 870 days. Rhea Ripley was the first NXT UK Women's Champion.",
+  "category": "nxt",
+  "themes": [
+   "nxt",
+   "championships"
+  ],
+  "difficulty": 4,
+  "cutoff": "2022-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/NXT_United_Kingdom_Championship",
+    "title": "NXT United Kingdom Championship (Wikipedia)",
+    "accessed": "2026-12-08"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/NXT_UK_Women's_Championship",
+    "title": "NXT UK Women's Championship (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Tyler Bate",
+    "aliases": [],
+    "wiki": "Tyler Bate",
+    "est": "midcarder"
+   },
+   {
+    "name": "Pete Dunne",
+    "aliases": [
+     "Butch"
+    ],
+    "wiki": "Pete Dunne",
+    "est": "undercard"
+   },
+   {
+    "name": "WALTER",
+    "aliases": [
+     "Gunther",
+     "Walter"
+    ],
+    "wiki": "Gunther (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Ilja Dragunov",
+    "aliases": [],
+    "wiki": "Ilja Dragunov",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rhea Ripley",
+    "aliases": [
+     "Rhea"
+    ],
+    "wiki": "Rhea Ripley",
+    "est": "jobber"
+   },
+   {
+    "name": "Toni Storm",
+    "aliases": [],
+    "wiki": "Toni Storm",
+    "est": "undercard"
+   },
+   {
+    "name": "Kay Lee Ray",
+    "aliases": [],
+    "wiki": "Kay Lee Ray",
+    "est": "midcarder"
+   },
+   {
+    "name": "Meiko Satomura",
+    "aliases": [],
+    "wiki": "Meiko Satomura",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "nintendo-8-16-bit-wwf-games",
+  "text": "Name a WWF video game released on the NES or Super Nintendo.",
+  "scope": "WWF-licensed games released on the Nintendo Entertainment System or Super Nintendo Entertainment System.",
+  "explanation": "WWF WrestleMania on the NES (1989) was the first of these. WWF WrestleMania: The Arcade Game (1995) was the last on the SNES.",
+  "category": "video-games",
+  "themes": [
+   "video-games"
+  ],
+  "difficulty": 3,
+  "cutoff": "1996-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_video_games",
+    "title": "List of WWE video games (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "WWF Super WrestleMania",
+    "aliases": [
+     "Super WrestleMania"
+    ],
+    "wiki": "WWF Super WrestleMania",
+    "est": "undercard"
+   },
+   {
+    "name": "WWF Royal Rumble",
+    "aliases": [
+     "Royal Rumble"
+    ],
+    "wiki": "WWF Royal Rumble (1993 video game)",
+    "est": "jobber"
+   },
+   {
+    "name": "WWF Raw",
+    "aliases": [
+     "Raw"
+    ],
+    "wiki": "WWF Raw (video game)",
+    "est": "midcarder"
+   },
+   {
+    "name": "WWF WrestleMania: The Arcade Game",
+    "aliases": [
+     "WrestleMania The Arcade Game",
+     "WrestleMania Arcade"
+    ],
+    "wiki": "WWF WrestleMania: The Arcade Game",
+    "est": "jobber"
+   },
+   {
+    "name": "WWF WrestleMania",
+    "aliases": [
+     "WrestleMania"
+    ],
+    "wiki": "WWF WrestleMania (1989 video game)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "WWF WrestleMania Challenge",
+    "aliases": [
+     "WrestleMania Challenge"
+    ],
+    "wiki": "WWF WrestleMania Challenge",
+    "est": "world-champion"
+   },
+   {
+    "name": "WWF WrestleMania: Steel Cage Challenge",
+    "aliases": [
+     "Steel Cage Challenge"
+    ],
+    "wiki": "WWF WrestleMania: Steel Cage Challenge",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "WWF King of the Ring",
+    "aliases": [
+     "King of the Ring"
+    ],
+    "wiki": "WWF King of the Ring (video game)",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "ps1-wwf-games",
+  "text": "Name a WWF video game released on the original PlayStation.",
+  "scope": "WWF-licensed games released on the PlayStation (PS1).",
+  "explanation": "SmackDown! 2: Know Your Role was the last WWF game released on the original PlayStation, in 2000.",
+  "category": "video-games",
+  "themes": [
+   "video-games",
+   "attitude-era"
+  ],
+  "difficulty": 3,
+  "cutoff": "2001-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_video_games",
+    "title": "List of WWE video games (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "WWF WrestleMania: The Arcade Game",
+    "aliases": [
+     "WrestleMania The Arcade Game",
+     "WrestleMania Arcade"
+    ],
+    "wiki": "WWF WrestleMania: The Arcade Game",
+    "est": "main-eventer"
+   },
+   {
+    "name": "WWF In Your House",
+    "aliases": [
+     "In Your House"
+    ],
+    "wiki": "WWF In Your House (video game)",
+    "est": "world-champion"
+   },
+   {
+    "name": "WWF War Zone",
+    "aliases": [
+     "War Zone"
+    ],
+    "wiki": "WWF War Zone",
+    "est": "undercard"
+   },
+   {
+    "name": "WWF Attitude",
+    "aliases": [
+     "Attitude"
+    ],
+    "wiki": "WWF Attitude",
+    "est": "undercard"
+   },
+   {
+    "name": "WWF SmackDown!",
+    "aliases": [
+     "SmackDown"
+    ],
+    "wiki": "WWF SmackDown!",
+    "est": "jobber"
+   },
+   {
+    "name": "WWF SmackDown! 2: Know Your Role",
+    "aliases": [
+     "SmackDown 2",
+     "Know Your Role"
+    ],
+    "wiki": "WWF SmackDown! 2: Know Your Role",
+    "est": "jobber"
+   }
+  ]
+ },
+ {
+  "id": "dangerous-alliance-members",
+  "text": "Name a member of WCW's Dangerous Alliance.",
+  "scope": "Members of the Dangerous Alliance stable in WCW (1991–1992), including its manager.",
+  "explanation": "Paul E. Dangerously (Paul Heyman) led the Dangerous Alliance, which included a young 'Stunning' Steve Austin.",
+  "category": "factions",
+  "themes": [
+   "factions"
+  ],
+  "difficulty": 5,
+  "cutoff": "1992-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Dangerous_Alliance",
+    "title": "The Dangerous Alliance (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Paul E. Dangerously",
+    "aliases": [
+     "Paul Heyman",
+     "Heyman"
+    ],
+    "wiki": "Paul Heyman",
+    "est": "undercard"
+   },
+   {
+    "name": "Rick Rude",
+    "aliases": [
+     "Ravishing Rick Rude"
+    ],
+    "wiki": "Rick Rude",
+    "est": "midcarder"
+   },
+   {
+    "name": "Steve Austin",
+    "aliases": [
+     "Stone Cold",
+     "Stunning Steve Austin"
+    ],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "jobber"
+   },
+   {
+    "name": "Arn Anderson",
+    "aliases": [],
+    "wiki": "Arn Anderson",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bobby Eaton",
+    "aliases": [],
+    "wiki": "Bobby Eaton",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Larry Zbyszko",
+    "aliases": [],
+    "wiki": "Larry Zbyszko",
+    "est": "world-champion"
+   },
+   {
+    "name": "Madusa",
+    "aliases": [
+     "Alundra Blayze"
+    ],
+    "wiki": "Alundra Blayze",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "wwf-womens-champions-1984-1995",
+  "text": "Name a wrestler who held the WWF Women's Championship between 1984 and 1995.",
+  "scope": "Anyone who held the WWF Women's Championship at any point from 1984 to 1995.",
+  "explanation": "Wendi Richter's 1984 win over the Fabulous Moolah, during the Rock 'n' Wrestling Connection, ended a reign WWF billed as 28 years long.",
+  "category": "womens",
+  "themes": [
+   "womens",
+   "championships"
+  ],
+  "difficulty": 4,
+  "cutoff": "1995-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Women's_Champions_(1956–2010)",
+    "title": "List of WWE Women's Champions (1956–2010) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Fabulous Moolah",
+    "aliases": [
+     "Fabulous Moolah",
+     "Moolah"
+    ],
+    "wiki": "The Fabulous Moolah",
+    "est": "jobber"
+   },
+   {
+    "name": "Wendi Richter",
+    "aliases": [],
+    "wiki": "Wendi Richter",
+    "est": "undercard"
+   },
+   {
+    "name": "Velvet McIntyre",
+    "aliases": [],
+    "wiki": "Velvet McIntyre",
+    "est": "world-champion"
+   },
+   {
+    "name": "Sensational Sherri",
+    "aliases": [
+     "Sherri Martel"
+    ],
+    "wiki": "Sherri Martel",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rockin' Robin",
+    "aliases": [
+     "Rockin Robin"
+    ],
+    "wiki": "Rockin' Robin",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Alundra Blayze",
+    "aliases": [
+     "Madusa"
+    ],
+    "wiki": "Alundra Blayze",
+    "est": "undercard"
+   },
+   {
+    "name": "Bull Nakano",
+    "aliases": [],
+    "wiki": "Bull Nakano",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bertha Faye",
+    "aliases": [],
+    "wiki": "Bertha Faye",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Leilani Kai",
+    "aliases": [],
+    "wiki": "Leilani Kai",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "wrestlemania-main-eventers-2000s",
+  "text": "Name a wrestler who competed in the main event of a WrestleMania in the 2000s.",
+  "scope": "Main event participants at WrestleMania 2000 through WrestleMania 25 (2009).",
+  "explanation": "Triple H main-evented five WrestleManias in this decade, more than anyone else.",
+  "category": "wrestlemania",
+  "themes": [
+   "wrestlemania",
+   "ruthless-aggression"
+  ],
+  "difficulty": 3,
+  "cutoff": "2009-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WrestleMania_main_events",
+    "title": "List of WrestleMania main events (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "jobber"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [],
+    "wiki": "Big Show",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mick Foley",
+    "aliases": [
+     "Mankind"
+    ],
+    "wiki": "Mick Foley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Steve Austin",
+    "aliases": [
+     "Stone Cold"
+    ],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "jobber"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [],
+    "wiki": "Chris Jericho",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [],
+    "wiki": "Kurt Angle",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [],
+    "wiki": "Chris Benoit",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   },
+   {
+    "name": "Edge",
+    "aliases": [],
+    "wiki": "Edge (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [],
+    "wiki": "Randy Orton",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "intercontinental-champions-1990s",
+  "text": "Name a wrestler who held the Intercontinental Championship in the 1990s.",
+  "scope": "Anyone who held the WWF Intercontinental Championship at any point from 1990 to 1999.",
+  "explanation": "Shawn Michaels and Razor Ramon's ladder match for the title at WrestleMania X is one of the most famous in its history.",
+  "category": "championships",
+  "themes": [
+   "championships",
+   "attitude-era"
+  ],
+  "difficulty": 3,
+  "cutoff": "1999-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Intercontinental_Champions",
+    "title": "List of WWE Intercontinental Champions (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Ultimate Warrior",
+    "aliases": [
+     "The Ultimate Warrior",
+     "Warrior"
+    ],
+    "wiki": "The Ultimate Warrior",
+    "est": "undercard"
+   },
+   {
+    "name": "Mr. Perfect",
+    "aliases": [
+     "Curt Hennig"
+    ],
+    "wiki": "Curt Hennig",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kerry Von Erich",
+    "aliases": [
+     "Texas Tornado"
+    ],
+    "wiki": "Kerry Von Erich",
+    "est": "world-champion"
+   },
+   {
+    "name": "Bret Hart",
+    "aliases": [],
+    "wiki": "Bret Hart",
+    "est": "undercard"
+   },
+   {
+    "name": "British Bulldog",
+    "aliases": [
+     "Davey Boy Smith"
+    ],
+    "wiki": "Davey Boy Smith",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Roddy Piper",
+    "aliases": [],
+    "wiki": "Roddy Piper",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Marty Jannetty",
+    "aliases": [],
+    "wiki": "Marty Jannetty",
+    "est": "world-champion"
+   },
+   {
+    "name": "Razor Ramon",
+    "aliases": [
+     "Scott Hall"
+    ],
+    "wiki": "Scott Hall",
+    "est": "midcarder"
+   },
+   {
+    "name": "Diesel",
+    "aliases": [
+     "Kevin Nash"
+    ],
+    "wiki": "Kevin Nash",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jeff Jarrett",
+    "aliases": [],
+    "wiki": "Jeff Jarrett",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Goldust",
+    "aliases": [
+     "Dustin Rhodes"
+    ],
+    "wiki": "Dustin Rhodes",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ahmed Johnson",
+    "aliases": [],
+    "wiki": "Ahmed Johnson",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Marc Mero",
+    "aliases": [],
+    "wiki": "Marc Mero",
+    "est": "world-champion"
+   },
+   {
+    "name": "Owen Hart",
+    "aliases": [],
+    "wiki": "Owen Hart",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rocky Maivia",
+     "Rock"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "jobber"
+   },
+   {
+    "name": "Steve Austin",
+    "aliases": [
+     "Stone Cold"
+    ],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "jobber"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Ken Shamrock",
+    "aliases": [],
+    "wiki": "Ken Shamrock",
+    "est": "midcarder"
+   },
+   {
+    "name": "Val Venis",
+    "aliases": [],
+    "wiki": "Val Venis",
+    "est": "world-champion"
+   },
+   {
+    "name": "Road Dogg",
+    "aliases": [],
+    "wiki": "Road Dogg",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Godfather",
+    "aliases": [
+     "Godfather"
+    ],
+    "wiki": "The Godfather (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Edge",
+    "aliases": [],
+    "wiki": "Edge (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "D'Lo Brown",
+    "aliases": [
+     "DLo Brown"
+    ],
+    "wiki": "D'Lo Brown",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Chyna",
+    "aliases": [],
+    "wiki": "Chyna",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "The Mountie",
+    "aliases": [
+     "Mountie",
+     "Jacques Rougeau"
+    ],
+    "wiki": "Jacques Rougeau",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Dean Douglas",
+    "aliases": [
+     "Shane Douglas"
+    ],
+    "wiki": "Shane Douglas",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "wwe-champions-2015-2019",
+  "text": "Name a wrestler who held the WWE Championship between 2015 and 2019.",
+  "scope": "Anyone who held the WWE Championship (WWE World Heavyweight Championship, 2014–2016) at any point from 2015 to 2019.",
+  "explanation": "Jinder Mahal's 2017 win over Randy Orton was one of the biggest surprises of the era. Kofi Kingston's 'KofiMania' win came at WrestleMania 35.",
+  "category": "modern-wwe",
+  "themes": [
+   "modern-wwe",
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2019-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Champions",
+    "title": "List of WWE Champions (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Brock Lesnar",
+    "aliases": [],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [],
+    "wiki": "Sheamus",
+    "est": "midcarder"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [],
+    "wiki": "Triple H",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Jon Moxley"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "midcarder"
+   },
+   {
+    "name": "AJ Styles",
+    "aliases": [],
+    "wiki": "AJ Styles",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Bray Wyatt",
+    "aliases": [],
+    "wiki": "Bray Wyatt",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [],
+    "wiki": "Randy Orton",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jinder Mahal",
+    "aliases": [],
+    "wiki": "Jinder Mahal",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "wwe-champions-2020-2024",
+  "text": "Name a wrestler who held the WWE Championship between 2020 and 2024.",
+  "scope": "Anyone who held the WWE Championship (including as part of the Undisputed WWE Championship) at any point from 2020 to 2024.",
+  "explanation": "Roman Reigns held the title as part of the Undisputed WWE Universal Championship for over 1,300 days until Cody Rhodes beat him at WrestleMania XL.",
+  "category": "modern-wwe",
+  "themes": [
+   "modern-wwe",
+   "championships"
+  ],
+  "difficulty": 2,
+  "cutoff": "2024-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Champions",
+    "title": "List of WWE Champions (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Brock Lesnar",
+    "aliases": [],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [],
+    "wiki": "Drew McIntyre",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [],
+    "wiki": "Randy Orton",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz"
+    ],
+    "wiki": "The Miz",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bobby Lashley",
+    "aliases": [
+     "Lashley"
+    ],
+    "wiki": "Bobby Lashley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Big E",
+    "aliases": [],
+    "wiki": "Big E",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [],
+    "wiki": "Cody Rhodes",
+    "est": "jobber"
+   }
+  ]
+ }
+]

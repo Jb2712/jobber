@@ -43,6 +43,9 @@ CFG = {  # id: (page, section, from_year, to_year)
  'corporation-members': ('The Corporation (professional wrestling)', 'Members', 1998, 1999),
  'wcw-united-states-champions': ('List of WCW United States Heavyweight Champions', 'Title history', 1991, 2001),
  'cruiserweight-champions-2016-2022': ('WWE Cruiserweight Championship (2016–2022)', 'Reigns', 2016, 2022),
+ 'world-heavyweight-champions-2002-2013': ('World Heavyweight Championship (WWE, 2002–2013)', 'Reigns', 2002, 2013),
+ 'wwf-womens-champions-1984-1995': ("List of WWE Women's Champions (1956–2010)", 'Title history', 1984, 1995),
+ 'intercontinental-champions-1990s': ('List of WWE Intercontinental Champions', 'Title history', 1990, 1999),
 }
 def norm(s): return re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()).strip()
 def section(src, name):
