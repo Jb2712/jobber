@@ -13,7 +13,7 @@ beforeEach(async () => {
   db = await freshDb();
   ids = (await db.query<{ id: string }>(`select id from questions where status = 'verified' and pool = 'daily' order by id limit 7`)).rows.map((r) => r.id);
 });
-const questionsOf = async (showId: string) =>
+const questionsOf = async (showId: string | number) =>
   (await db.query<{ question_id: string }>(`select question_id from show_questions where show_id = $1 order by position`, [showId])).rows.map((r) => r.question_id);
 
 describe('planned lineup', () => {

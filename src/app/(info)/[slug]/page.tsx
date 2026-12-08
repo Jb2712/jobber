@@ -12,7 +12,7 @@ const PAGES: Record<string, Page> = {
     description: `How ${BRAND.name} works: seven open questions, ${QUESTION_SECONDS} seconds each, rarer answers score more.`,
     body: () => (
       <>
-        <p>Every day at midnight UTC a new show goes live. Everyone gets the same seven questions in the same order.</p>
+        <p>Every day at 6am GMT a new show goes live. Everyone gets the same seven questions in the same order.</p>
         <h2>The match</h2>
         <ul>
           <li>Each question has many correct answers, such as &ldquo;Name a Royal Rumble winner&rdquo;. Give any one of them.</li>

@@ -1,6 +1,11 @@
-/** UTC calendar helpers. The global daily reset is midnight UTC. */
+/**
+ * UTC calendar helpers. The global daily reset is 06:00 GMT (UTC, all year round):
+ * a show's date is the UTC date its day starts on, so 05:59 GMT still belongs to yesterday's show.
+ */
 
 export const DAY_MS = 86_400_000;
+export const RESET_HOUR_UTC = 6;
+const RESET_MS = RESET_HOUR_UTC * 3_600_000;
 
 export function toDateKey(d: Date): string {
   return d.toISOString().slice(0, 10);
@@ -11,7 +16,7 @@ export function parseDateKey(key: string): Date {
 }
 
 export function todayKey(now: Date = new Date()): string {
-  return toDateKey(now);
+  return toDateKey(new Date(now.getTime() - RESET_MS));
 }
 
 export function addDays(key: string, n: number): string {
@@ -22,8 +27,13 @@ export function daysBetween(a: string, b: string): number {
   return Math.round((parseDateKey(b).getTime() - parseDateKey(a).getTime()) / DAY_MS);
 }
 
+/** When the show for dateKey ends: the next day's 06:00 GMT. */
+export function showEndsAt(dateKey: string): number {
+  return parseDateKey(addDays(dateKey, 1)).getTime() + RESET_MS;
+}
+
 export function nextResetAt(now: Date = new Date()): Date {
-  return parseDateKey(addDays(todayKey(now), 1));
+  return new Date(showEndsAt(todayKey(now)));
 }
 
 /** First daily show date. Show #1 airs on this date; #N on LAUNCH_DATE + N - 1. */

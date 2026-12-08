@@ -23,7 +23,7 @@ import {
 } from '../../game/config';
 import { matchAnswer } from '../../game/matcher';
 import { normalize, sanitizeInput } from '../../game/normalize';
-import { addDays, todayKey, parseDateKey } from '../../game/time';
+import { todayKey, showEndsAt } from '../../game/time';
 import { matchIndexFor, type QuestionSnapshot } from './content';
 import { createPracticeShow, ensureDailyShow, getShow, getShowByNumber, type ShowRow } from './schedule';
 import { evaluateAchievementsForPlay } from './achievements';
@@ -31,7 +31,7 @@ import { evaluateAchievementsForPlay } from './achievements';
 export type PlayMode = 'daily' | 'archive' | 'practice';
 export type QStatus = 'pending' | 'active' | 'correct' | 'skipped' | 'timeout';
 
-/** Minutes after midnight UTC that an unfinished daily play may still be completed for credit. */
+/** Minutes after the 06:00 GMT reset that an unfinished daily play may still be completed for credit. */
 export const DAILY_GRACE_MINUTES = 30;
 
 export class PlayError extends Error {
@@ -186,14 +186,14 @@ async function maybeComplete(db: Db, play: PlayRow, total: number) {
   }
 }
 
-/** A daily play left unfinished well past midnight no longer counts as a daily result. */
+/** A daily play left unfinished well past the reset no longer counts as a daily result. */
 async function applyDailyCutoff(db: Db, play: PlayRow, show: ShowRow): Promise<string | undefined> {
   if (play.mode !== 'daily' || play.status !== 'active' || !show.show_date) return;
-  const cutoff = parseDateKey(addDays(show.show_date, 1)).getTime() + DAILY_GRACE_MINUTES * 60_000;
+  const cutoff = showEndsAt(show.show_date) + DAILY_GRACE_MINUTES * 60_000;
   if (Date.now() > cutoff) {
     await db.query(`update plays set mode = 'archive' where id = $1 and mode = 'daily'`, [play.id]);
     play.mode = 'archive';
-    return 'This show ended at midnight UTC, so this run now counts as a Tape Library replay.';
+    return 'This show ended at 6am GMT, so this run now counts as a Tape Library replay.';
   }
 }
 

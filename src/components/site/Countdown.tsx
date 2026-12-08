@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useState } from 'react';
+import { nextResetAt } from '@/game/time';
 
 function fmt(ms: number) {
   const s = Math.max(0, Math.floor(ms / 1000));
@@ -7,14 +8,13 @@ function fmt(ms: number) {
   return `${p(Math.floor(s / 3600))}:${p(Math.floor((s % 3600) / 60))}:${p(s % 60)}`;
 }
 
-/** Time until the next show (midnight UTC). */
+/** Time until the next show (06:00 GMT). */
 export function Countdown({ className }: { className?: string }) {
   const [left, setLeft] = useState<string | null>(null);
   useEffect(() => {
     const tick = () => {
       const now = new Date();
-      const next = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 1);
-      setLeft(fmt(next - now.getTime()));
+      setLeft(fmt(nextResetAt(now).getTime() - now.getTime()));
     };
     tick();
     const id = setInterval(tick, 1000);
