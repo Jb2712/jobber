@@ -902,7 +902,7 @@
  {
   "id": "d-generation-x-members",
   "text": "Name a member of D-Generation X.",
-  "scope": "Any wrestler who was a member of D-Generation X in WWF/WWE, 1997–2010.",
+  "scope": "Any wrestler or celebrity enforcer who was part of D-Generation X in WWF/WWE, 1997–2010.",
   "explanation": "DX formed in 1997 around Shawn Michaels, Triple H, Chyna and Rick Rude. X-Pac and the New Age Outlaws joined in 1998.",
   "category": "factions",
   "themes": [
@@ -989,6 +989,22 @@
     "aliases": [],
     "wiki": "Tori (wrestler)",
     "est": "hall-of-famer"
+   },
+   {
+    "name": "Hornswoggle",
+    "aliases": [
+     "Dylan Postl"
+    ],
+    "wiki": "Hornswoggle",
+    "est": "world-champion"
+   },
+   {
+    "name": "Mike Tyson",
+    "aliases": [
+     "Iron Mike"
+    ],
+    "wiki": "Mike Tyson",
+    "est": "midcarder"
    }
   ]
  },
@@ -1220,7 +1236,6 @@
    {
     "name": "Kevin Owens",
     "aliases": [
-     
      "Kevin Steen"
     ],
     "wiki": "Kevin Owens",
@@ -1341,6 +1356,23 @@
      "Mad Dragon"
     ],
     "wiki": "Ilja Dragunov",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Johnny Gargano",
+    "aliases": [
+     "Gargano",
+     "Johnny Wrestling"
+    ],
+    "wiki": "Johnny Gargano",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Keith Lee",
+    "aliases": [
+     "Limitless Keith Lee"
+    ],
+    "wiki": "Keith Lee (wrestler)",
     "est": "main-eventer"
    }
   ]
@@ -1524,9 +1556,7 @@
    },
    {
     "name": "Lawrence Taylor",
-    "aliases": [
-     
-    ],
+    "aliases": [],
     "wiki": "Lawrence Taylor",
     "est": "midcarder"
    },
@@ -1620,6 +1650,11 @@
     "url": "https://en.wikipedia.org/wiki/WWE_Women's_Championship",
     "title": "WWE Women's Championship (Wikipedia)",
     "accessed": "2026-12-08"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Women's_Champions",
+    "title": "List of WWE Women's Champions (Wikipedia)",
+    "accessed": "2026-12-08"
    }
   ],
   "verification": {
@@ -1709,8 +1744,8 @@
  },
  {
   "id": "four-horsemen-members",
-  "text": "Name a member of the Four Horsemen.",
-  "scope": "Any official member of the Four Horsemen in NWA/WCW, 1985–1999, including manager J.J. Dillon.",
+  "text": "Name a member, manager or valet of the Four Horsemen.",
+  "scope": "Any member, manager or valet of the Four Horsemen in NWA/WCW, 1985–1999.",
   "explanation": "Ric Flair, Arn Anderson, Ole Anderson and Tully Blanchard formed the original group in 1985 with manager J.J. Dillon. Many others wore the four fingers later.",
   "category": "factions",
   "themes": [
@@ -1843,6 +1878,69 @@
     ],
     "wiki": "Dean Malenko",
     "est": "world-champion"
+   },
+   {
+    "name": "Sting",
+    "aliases": [
+     "Steve Borden"
+    ],
+    "wiki": "Sting (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Jarrett",
+    "aliases": [
+     "Double J"
+    ],
+    "wiki": "Jeff Jarrett",
+    "est": "world-champion"
+   },
+   {
+    "name": "Baby Doll",
+    "aliases": [],
+    "wiki": "Baby Doll (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Dark Journey",
+    "aliases": [],
+    "wiki": "Dark Journey (wrestling)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Miss Elizabeth",
+    "aliases": [
+     "Elizabeth"
+    ],
+    "wiki": "Miss Elizabeth",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Debra McMichael",
+    "aliases": [
+     "Debra",
+     "Debra Marshall"
+    ],
+    "wiki": "Debra McMichael",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Woman",
+    "aliases": [
+     "Nancy Benoit",
+     "Nancy Sullivan"
+    ],
+    "wiki": "Nancy Benoit",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Bobby Heenan",
+    "aliases": [
+     "The Brain",
+     "Bobby The Brain Heenan"
+    ],
+    "wiki": "Bobby Heenan",
+    "est": "main-eventer"
    }
   ]
  },
@@ -1959,7 +2057,7 @@
   "themes": [],
   "difficulty": 3,
   "cutoff": "2024-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame",
@@ -1968,7 +2066,7 @@
    }
   ],
   "verification": {
-   "method": "pending",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
    "date": "2026-12-08",
    "by": "content-team"
   },

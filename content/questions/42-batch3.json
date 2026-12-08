@@ -1,0 +1,2255 @@
+[
+ {
+  "id": "us-champions-2020-2024",
+  "text": "Name a wrestler who held the WWE United States Championship between 2020 and 2024.",
+  "scope": "Anyone who held the WWE United States Championship at any point from January 2020 to December 2024.",
+  "explanation": "The US title has a long lineage dating back to 1975 in Mid-Atlantic and WCW. This question covers its 2020–2024 holders.",
+  "category": "championships",
+  "themes": [
+   "modern-wwe",
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2024-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_United_States_Champions",
+    "title": "List of WWE United States Champions (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Andrade",
+    "aliases": [],
+    "wiki": "Andrade El Idolo",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Apollo Crews",
+    "aliases": [],
+    "wiki": "Apollo Crews",
+    "est": "world-champion"
+   },
+   {
+    "name": "Bobby Lashley",
+    "aliases": [
+     "Lashley"
+    ],
+    "wiki": "Bobby Lashley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [],
+    "wiki": "Sheamus",
+    "est": "midcarder"
+   },
+   {
+    "name": "Damian Priest",
+    "aliases": [],
+    "wiki": "Damian Priest",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Austin Theory",
+    "aliases": [
+     "Theory"
+    ],
+    "wiki": "Austin Theory",
+    "est": "midcarder"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Logan Paul",
+    "aliases": [],
+    "wiki": "Logan Paul",
+    "est": "jobber"
+   },
+   {
+    "name": "LA Knight",
+    "aliases": [
+     "Knight"
+    ],
+    "wiki": "LA Knight",
+    "est": "undercard"
+   },
+   {
+    "name": "Shinsuke Nakamura",
+    "aliases": [],
+    "wiki": "Shinsuke Nakamura",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "intercontinental-champions-2010s",
+  "text": "Name a wrestler who held the Intercontinental Championship in the 2010s.",
+  "scope": "Anyone who held the WWE Intercontinental Championship at any point from 2010 to 2019.",
+  "explanation": "The 2010s Intercontinental title went from Drew McIntyre to Shinsuke Nakamura, via Cody Rhodes, Dolph Ziggler, The Miz and many more.",
+  "category": "championships",
+  "themes": [
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2019-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Intercontinental_Champions",
+    "title": "List of WWE Intercontinental Champions (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Drew McIntyre",
+    "aliases": [],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [],
+    "wiki": "Dolph Ziggler",
+    "est": "undercard"
+   },
+   {
+    "name": "Wade Barrett",
+    "aliases": [
+     "Bad News Barrett"
+    ],
+    "wiki": "Wade Barrett",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ezekiel Jackson",
+    "aliases": [],
+    "wiki": "Ezekiel Jackson",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [],
+    "wiki": "Cody Rhodes",
+    "est": "jobber"
+   },
+   {
+    "name": "Christian",
+    "aliases": [],
+    "wiki": "Christian Cage",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "Curtis Axel",
+    "aliases": [
+     "Michael McGillicutty"
+    ],
+    "wiki": "Curtis Axel",
+    "est": "world-champion"
+   },
+   {
+    "name": "Big E",
+    "aliases": [],
+    "wiki": "Big E",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Ryback",
+    "aliases": [],
+    "wiki": "Ryback",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kevin Owens",
+    "aliases": [],
+    "wiki": "Kevin Owens",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Jon Moxley"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "undercard"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Shinsuke Nakamura",
+    "aliases": [],
+    "wiki": "Shinsuke Nakamura",
+    "est": "midcarder"
+   },
+   {
+    "name": "Finn Bálor",
+    "aliases": [
+     "Finn Balor"
+    ],
+    "wiki": "Finn Bálor",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Sami Zayn",
+    "aliases": [],
+    "wiki": "Sami Zayn",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bobby Lashley",
+    "aliases": [],
+    "wiki": "Bobby Lashley",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "hall-of-fame-class-of-2005",
+  "text": "Name a member of the WWE Hall of Fame class of 2005.",
+  "scope": "Inductees at the 2005 WWE Hall of Fame ceremony.",
+  "explanation": "Hulk Hogan headlined the class of 2005, inducted by Sylvester Stallone.",
+  "category": "hall-of-fame",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2005-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2005)",
+    "title": "WWE Hall of Fame (2005) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Hulk Hogan",
+    "aliases": [],
+    "wiki": "Hulk Hogan",
+    "est": "jobber"
+   },
+   {
+    "name": "Roddy Piper",
+    "aliases": [
+     "Rowdy Roddy Piper"
+    ],
+    "wiki": "Roddy Piper",
+    "est": "undercard"
+   },
+   {
+    "name": "Paul Orndorff",
+    "aliases": [
+     "Mr. Wonderful"
+    ],
+    "wiki": "Paul Orndorff",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jimmy Hart",
+    "aliases": [],
+    "wiki": "Jimmy Hart",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Iron Sheik",
+    "aliases": [
+     "Iron Sheik"
+    ],
+    "wiki": "The Iron Sheik",
+    "est": "midcarder"
+   },
+   {
+    "name": "Nikolai Volkoff",
+    "aliases": [],
+    "wiki": "Nikolai Volkoff",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Cowboy Bob Orton",
+    "aliases": [
+     "Bob Orton"
+    ],
+    "wiki": "Bob Orton Jr.",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "hall-of-fame-class-of-2015",
+  "text": "Name a member of the WWE Hall of Fame class of 2015.",
+  "scope": "Inductees at the 2015 WWE Hall of Fame ceremony, including the celebrity and Warrior Award honorees.",
+  "explanation": "Randy Savage headlined the class of 2015, alongside Kevin Nash and Arnold Schwarzenegger.",
+  "category": "hall-of-fame",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2015)",
+    "title": "WWE Hall of Fame (2015) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Randy Savage",
+    "aliases": [
+     "Macho Man"
+    ],
+    "wiki": "Randy Savage",
+    "est": "jobber"
+   },
+   {
+    "name": "Kevin Nash",
+    "aliases": [],
+    "wiki": "Kevin Nash",
+    "est": "undercard"
+   },
+   {
+    "name": "Rikishi",
+    "aliases": [],
+    "wiki": "Rikishi (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Alundra Blayze",
+    "aliases": [
+     "Madusa"
+    ],
+    "wiki": "Alundra Blayze",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Larry Zbyszko",
+    "aliases": [],
+    "wiki": "Larry Zbyszko",
+    "est": "world-champion"
+   },
+   {
+    "name": "Arnold Schwarzenegger",
+    "aliases": [],
+    "wiki": "Arnold Schwarzenegger",
+    "est": "undercard"
+   },
+   {
+    "name": "Connor Michalek",
+    "aliases": [],
+    "wiki": "Connor Michalek",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "womens-champions-1998-2010",
+  "text": "Name a wrestler who held the original WWF/WWE Women's Championship between 1998 and 2010.",
+  "scope": "Holders of the original Women's Championship from its 1998 revival until it was unified in 2010.",
+  "explanation": "Sable won the revived title in 1998. Trish Stratus held it a record seven times; Layla was the last champion before unification with the Divas title.",
+  "category": "womens",
+  "themes": [
+   "womens",
+   "attitude-era"
+  ],
+  "difficulty": 3,
+  "cutoff": "2010-09-19",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Women's_Champions_(1956–2010)",
+    "title": "List of WWE Women's Champions (1956–2010) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Sable",
+    "aliases": [],
+    "wiki": "Sable (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Jacqueline",
+    "aliases": [],
+    "wiki": "Jacqueline Moore",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ivory",
+    "aliases": [],
+    "wiki": "Ivory (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Fabulous Moolah",
+    "aliases": [
+     "The Fabulous Moolah",
+     "Moolah"
+    ],
+    "wiki": "The Fabulous Moolah",
+    "est": "midcarder"
+   },
+   {
+    "name": "Miss Kitty",
+    "aliases": [
+     "The Kat"
+    ],
+    "wiki": "The Kat",
+    "est": "world-champion"
+   },
+   {
+    "name": "Harvey Wippleman",
+    "aliases": [
+     "Hervina"
+    ],
+    "wiki": "Harvey Wippleman",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Stephanie McMahon",
+    "aliases": [],
+    "wiki": "Stephanie McMahon",
+    "est": "midcarder"
+   },
+   {
+    "name": "Lita",
+    "aliases": [],
+    "wiki": "Lita (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Trish Stratus",
+    "aliases": [],
+    "wiki": "Trish Stratus",
+    "est": "jobber"
+   },
+   {
+    "name": "Chyna",
+    "aliases": [],
+    "wiki": "Chyna",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jazz",
+    "aliases": [],
+    "wiki": "Jazz (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Molly Holly",
+    "aliases": [],
+    "wiki": "Molly Holly",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Victoria",
+    "aliases": [],
+    "wiki": "Victoria (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Gail Kim",
+    "aliases": [],
+    "wiki": "Gail Kim",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mickie James",
+    "aliases": [],
+    "wiki": "Mickie James",
+    "est": "undercard"
+   },
+   {
+    "name": "Melina",
+    "aliases": [],
+    "wiki": "Melina Perez",
+    "est": "midcarder"
+   },
+   {
+    "name": "Beth Phoenix",
+    "aliases": [],
+    "wiki": "Beth Phoenix",
+    "est": "midcarder"
+   },
+   {
+    "name": "Candice Michelle",
+    "aliases": [],
+    "wiki": "Candice Michelle",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Michelle McCool",
+    "aliases": [],
+    "wiki": "Michelle McCool",
+    "est": "midcarder"
+   },
+   {
+    "name": "Layla",
+    "aliases": [],
+    "wiki": "Layla El",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "cruiserweight-champions-2002-2007",
+  "text": "Name a wrestler who held the WWE Cruiserweight Championship between 2002 and 2007.",
+  "scope": "Holders of the WWE Cruiserweight Championship from 2002 until its retirement in 2007 (not the WCW-era or 2016 revival).",
+  "explanation": "The Cruiserweight title was a SmackDown fixture. Hornswoggle was its final champion in 2007.",
+  "category": "ruthless-aggression",
+  "themes": [
+   "ruthless-aggression"
+  ],
+  "difficulty": 4,
+  "cutoff": "2007-12-31",
+  "status": "draft",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Cruiserweight_Championship",
+    "title": "WWE Cruiserweight Championship (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "pending",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Tajiri",
+    "aliases": [],
+    "wiki": "Yoshihiro Tajiri",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Billy Kidman",
+    "aliases": [
+     "Kidman"
+    ],
+    "wiki": "Billy Kidman",
+    "est": "world-champion"
+   },
+   {
+    "name": "Jamie Noble",
+    "aliases": [],
+    "wiki": "Jamie Noble",
+    "est": "world-champion"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [],
+    "wiki": "Rey Mysterio",
+    "est": "jobber"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Spike Dudley",
+    "aliases": [],
+    "wiki": "Spike Dudley",
+    "est": "world-champion"
+   },
+   {
+    "name": "Chavo Guerrero",
+    "aliases": [],
+    "wiki": "Chavo Guerrero Jr.",
+    "est": "midcarder"
+   },
+   {
+    "name": "Funaki",
+    "aliases": [],
+    "wiki": "Funaki",
+    "est": "world-champion"
+   },
+   {
+    "name": "Paul London",
+    "aliases": [],
+    "wiki": "Paul London",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kid Kash",
+    "aliases": [],
+    "wiki": "Kid Kash",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Juventud Guerrera",
+    "aliases": [
+     "Juventud"
+    ],
+    "wiki": "Juventud Guerrera",
+    "est": "world-champion"
+   },
+   {
+    "name": "Nunzio",
+    "aliases": [],
+    "wiki": "Nunzio (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Gregory Helms",
+    "aliases": [
+     "Hurricane Helms",
+     "The Hurricane"
+    ],
+    "wiki": "Gregory Helms",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Hornswoggle",
+    "aliases": [],
+    "wiki": "Hornswoggle",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "nwo-members-wcw",
+  "text": "Name a member of the New World Order in WCW.",
+  "scope": "Any member of the nWo, nWo Hollywood or nWo Wolfpac in WCW, 1996–2000.",
+  "explanation": "Scott Hall and Kevin Nash invaded WCW in 1996; Hulk Hogan's heel turn at Bash at the Beach formed the nWo.",
+  "category": "factions",
+  "themes": [
+   "factions"
+  ],
+  "difficulty": 2,
+  "cutoff": "2000-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/New_World_Order_(professional_wrestling)",
+    "title": "New World Order (professional wrestling) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Hulk Hogan",
+    "aliases": [
+     "Hollywood Hogan"
+    ],
+    "wiki": "Hulk Hogan",
+    "est": "jobber"
+   },
+   {
+    "name": "Scott Hall",
+    "aliases": [
+     "Razor Ramon"
+    ],
+    "wiki": "Scott Hall",
+    "est": "jobber"
+   },
+   {
+    "name": "Kevin Nash",
+    "aliases": [
+     "Diesel"
+    ],
+    "wiki": "Kevin Nash",
+    "est": "jobber"
+   },
+   {
+    "name": "Syxx",
+    "aliases": [
+     "X-Pac",
+     "Sean Waltman"
+    ],
+    "wiki": "Sean Waltman",
+    "est": "midcarder"
+   },
+   {
+    "name": "Eric Bischoff",
+    "aliases": [
+     "Bischoff"
+    ],
+    "wiki": "Eric Bischoff",
+    "est": "undercard"
+   },
+   {
+    "name": "Ted DiBiase",
+    "aliases": [],
+    "wiki": "Ted DiBiase",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Giant",
+    "aliases": [
+     "Big Show"
+    ],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Savage",
+    "aliases": [
+     "Macho Man"
+    ],
+    "wiki": "Randy Savage",
+    "est": "undercard"
+   },
+   {
+    "name": "Lex Luger",
+    "aliases": [],
+    "wiki": "Lex Luger",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sting",
+    "aliases": [],
+    "wiki": "Sting (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Scott Steiner",
+    "aliases": [],
+    "wiki": "Scott Steiner",
+    "est": "midcarder"
+   },
+   {
+    "name": "Buff Bagwell",
+    "aliases": [],
+    "wiki": "Buff Bagwell",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Scott Norton",
+    "aliases": [],
+    "wiki": "Scott Norton",
+    "est": "world-champion"
+   },
+   {
+    "name": "Konnan",
+    "aliases": [],
+    "wiki": "Konnan",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Curt Hennig",
+    "aliases": [
+     "Mr. Perfect"
+    ],
+    "wiki": "Curt Hennig",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bret Hart",
+    "aliases": [],
+    "wiki": "Bret Hart",
+    "est": "midcarder"
+   },
+   {
+    "name": "Miss Elizabeth",
+    "aliases": [],
+    "wiki": "Miss Elizabeth",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Vincent",
+    "aliases": [
+     "Virgil"
+    ],
+    "wiki": "Virgil (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Brian Adams",
+    "aliases": [],
+    "wiki": "Brian Adams (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Horace Hogan",
+    "aliases": [],
+    "wiki": "Horace Hogan",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Stevie Ray",
+    "aliases": [],
+    "wiki": "Stevie Ray",
+    "est": "world-champion"
+   },
+   {
+    "name": "Rick Steiner",
+    "aliases": [],
+    "wiki": "Rick Steiner",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jeff Jarrett",
+    "aliases": [],
+    "wiki": "Jeff Jarrett",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Dennis Rodman",
+    "aliases": [],
+    "wiki": "Dennis Rodman",
+    "est": "midcarder"
+   },
+   {
+    "name": "Disco Inferno",
+    "aliases": [],
+    "wiki": "Disco Inferno",
+    "est": "world-champion"
+   },
+   {
+    "name": "Goldberg",
+    "aliases": [],
+    "wiki": "Bill Goldberg",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "bloodline-members-2020-2024",
+  "text": "Name a member of The Bloodline.",
+  "scope": "Members of Roman Reigns' Bloodline stable and its 2024 Solo Sikoa-led version, 2020–2024.",
+  "explanation": "Roman Reigns, special counsel Paul Heyman and The Usos formed the Bloodline in 2020; Solo Sikoa, Sami Zayn and later Tama Tonga and Jacob Fatu joined.",
+  "category": "modern-wwe",
+  "themes": [
+   "modern-wwe",
+   "factions"
+  ],
+  "difficulty": 2,
+  "cutoff": "2024-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Bloodline_(professional_wrestling)",
+    "title": "The Bloodline (professional wrestling) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Roman Reigns",
+    "aliases": [],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Paul Heyman",
+    "aliases": [
+     "Heyman"
+    ],
+    "wiki": "Paul Heyman",
+    "est": "undercard"
+   },
+   {
+    "name": "Jey Uso",
+    "aliases": [],
+    "wiki": "Jey Uso",
+    "est": "undercard"
+   },
+   {
+    "name": "Jimmy Uso",
+    "aliases": [],
+    "wiki": "Jimmy Uso",
+    "est": "midcarder"
+   },
+   {
+    "name": "Solo Sikoa",
+    "aliases": [],
+    "wiki": "Solo Sikoa",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sami Zayn",
+    "aliases": [],
+    "wiki": "Sami Zayn",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "undercard"
+   },
+   {
+    "name": "Tama Tonga",
+    "aliases": [],
+    "wiki": "Tama Tonga",
+    "est": "world-champion"
+   },
+   {
+    "name": "Tonga Loa",
+    "aliases": [
+     "Tanga Loa"
+    ],
+    "wiki": "Tanga Loa",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Jacob Fatu",
+    "aliases": [],
+    "wiki": "Jacob Fatu",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "nexus-members",
+  "text": "Name a member of The Nexus or The New Nexus.",
+  "scope": "Members of The Nexus and CM Punk's New Nexus, 2010–2011.",
+  "explanation": "The original NXT season 1 rookies invaded Raw in June 2010, led by Wade Barrett. CM Punk took over as the New Nexus in 2011.",
+  "category": "pg-era",
+  "themes": [
+   "factions"
+  ],
+  "difficulty": 3,
+  "cutoff": "2011-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Nexus_(professional_wrestling)",
+    "title": "The Nexus (professional wrestling) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Wade Barrett",
+    "aliases": [
+     "Bad News Barrett"
+    ],
+    "wiki": "Wade Barrett",
+    "est": "undercard"
+   },
+   {
+    "name": "David Otunga",
+    "aliases": [],
+    "wiki": "David Otunga",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Justin Gabriel",
+    "aliases": [
+     "PJ Black"
+    ],
+    "wiki": "Justin Gabriel",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Heath Slater",
+    "aliases": [],
+    "wiki": "Heath Slater",
+    "est": "midcarder"
+   },
+   {
+    "name": "Michael Tarver",
+    "aliases": [],
+    "wiki": "Michael Tarver",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Skip Sheffield",
+    "aliases": [
+     "Ryback"
+    ],
+    "wiki": "Ryback",
+    "est": "midcarder"
+   },
+   {
+    "name": "Darren Young",
+    "aliases": [],
+    "wiki": "Darren Young",
+    "est": "world-champion"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [],
+    "wiki": "Bryan Danielson",
+    "est": "main-eventer"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [],
+    "wiki": "John Cena",
+    "est": "undercard"
+   },
+   {
+    "name": "Husky Harris",
+    "aliases": [
+     "Bray Wyatt"
+    ],
+    "wiki": "Bray Wyatt",
+    "est": "midcarder"
+   },
+   {
+    "name": "Michael McGillicutty",
+    "aliases": [
+     "Curtis Axel"
+    ],
+    "wiki": "Curtis Axel",
+    "est": "world-champion"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "Mason Ryan",
+    "aliases": [],
+    "wiki": "Mason Ryan",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "hart-foundation-1997",
+  "text": "Name a member of the 1997 Hart Foundation stable.",
+  "scope": "Members of Bret Hart's 1997 Hart Foundation (not the 1980s tag team).",
+  "explanation": "In 1997 Bret Hart reformed the Hart Foundation as an anti-American stable with his family and friends.",
+  "category": "attitude-era",
+  "themes": [
+   "attitude-era",
+   "factions"
+  ],
+  "difficulty": 3,
+  "cutoff": "1997-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Hart_Foundation",
+    "title": "The Hart Foundation (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Bret Hart",
+    "aliases": [
+     "The Hitman"
+    ],
+    "wiki": "Bret Hart",
+    "est": "jobber"
+   },
+   {
+    "name": "Owen Hart",
+    "aliases": [],
+    "wiki": "Owen Hart",
+    "est": "undercard"
+   },
+   {
+    "name": "Jim Neidhart",
+    "aliases": [
+     "The Anvil"
+    ],
+    "wiki": "Jim Neidhart",
+    "est": "midcarder"
+   },
+   {
+    "name": "British Bulldog",
+    "aliases": [
+     "Davey Boy Smith"
+    ],
+    "wiki": "Davey Boy Smith",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brian Pillman",
+    "aliases": [],
+    "wiki": "Brian Pillman",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "ecw-pay-per-views",
+  "text": "Name an ECW pay-per-view event.",
+  "scope": "Pay-per-views held by the original ECW, 1997–2001.",
+  "explanation": "ECW's first pay-per-view was Barely Legal in April 1997.",
+  "category": "ecw",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2001-01-07",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_ECW_pay-per-view_events",
+    "title": "List of ECW pay-per-view events (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Barely Legal",
+    "aliases": [],
+    "wiki": "Barely Legal (1997)",
+    "est": "undercard"
+   },
+   {
+    "name": "Hardcore Heaven",
+    "aliases": [],
+    "wiki": "Hardcore Heaven",
+    "est": "undercard"
+   },
+   {
+    "name": "November to Remember",
+    "aliases": [],
+    "wiki": "November to Remember",
+    "est": "jobber"
+   },
+   {
+    "name": "Living Dangerously",
+    "aliases": [],
+    "wiki": "Living Dangerously",
+    "est": "midcarder"
+   },
+   {
+    "name": "Wrestlepalooza",
+    "aliases": [],
+    "wiki": "Wrestlepalooza",
+    "est": "midcarder"
+   },
+   {
+    "name": "Heat Wave",
+    "aliases": [
+     "Heatwave"
+    ],
+    "wiki": "Heat Wave (1998)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Guilty as Charged",
+    "aliases": [],
+    "wiki": "Guilty as Charged",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Anarchy Rulz",
+    "aliases": [],
+    "wiki": "Anarchy Rulz",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Massacre on 34th Street",
+    "aliases": [],
+    "wiki": "Massacre on 34th Street",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "light-heavyweight-champions",
+  "text": "Name a wrestler who held the WWF Light Heavyweight Championship.",
+  "scope": "Holders of the WWF Light Heavyweight Championship, 1997–2001.",
+  "explanation": "Taka Michinoku won the first WWF Light Heavyweight title in 1997. Gillberg, a Goldberg parody, held it for over a year.",
+  "category": "attitude-era",
+  "themes": [
+   "attitude-era"
+  ],
+  "difficulty": 5,
+  "cutoff": "2001-12-31",
+  "status": "draft",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Light_Heavyweight_Champions",
+    "title": "List of WWE Light Heavyweight Champions (Wikipedia)",
+    "accessed": "2026-12-08"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WWF_Light_Heavyweight_Championship",
+    "title": "WWF Light Heavyweight Championship (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "pending",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Taka Michinoku",
+    "aliases": [],
+    "wiki": "Taka Michinoku",
+    "est": "midcarder"
+   },
+   {
+    "name": "Christian",
+    "aliases": [],
+    "wiki": "Christian Cage",
+    "est": "undercard"
+   },
+   {
+    "name": "Gillberg",
+    "aliases": [
+     "Duane Gill"
+    ],
+    "wiki": "Duane Gill",
+    "est": "midcarder"
+   },
+   {
+    "name": "Essa Rios",
+    "aliases": [],
+    "wiki": "Essa Ríos",
+    "est": "world-champion"
+   },
+   {
+    "name": "Dean Malenko",
+    "aliases": [],
+    "wiki": "Dean Malenko",
+    "est": "midcarder"
+   },
+   {
+    "name": "Crash Holly",
+    "aliases": [],
+    "wiki": "Crash Holly",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "X-Pac",
+    "aliases": [],
+    "wiki": "Sean Waltman",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "corporation-members",
+  "text": "Name a member of The Corporation in the 1998–1999 WWF.",
+  "scope": "Members of Vince McMahon's Corporation stable, 1998–1999 (including the Corporate Ministry).",
+  "explanation": "The Corporation formed around Vince McMahon at Survivor Series 1998 when The Rock won the WWF title.",
+  "category": "attitude-era",
+  "themes": [
+   "attitude-era",
+   "factions"
+  ],
+  "difficulty": 3,
+  "cutoff": "1999-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Corporation_(professional_wrestling)",
+    "title": "The Corporation (professional wrestling) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Vince McMahon",
+    "aliases": [
+     "Mr. McMahon"
+    ],
+    "wiki": "Vince McMahon",
+    "est": "jobber"
+   },
+   {
+    "name": "Shane McMahon",
+    "aliases": [],
+    "wiki": "Shane McMahon",
+    "est": "undercard"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "jobber"
+   },
+   {
+    "name": "Big Boss Man",
+    "aliases": [],
+    "wiki": "Big Boss Man",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ken Shamrock",
+    "aliases": [],
+    "wiki": "Ken Shamrock",
+    "est": "midcarder"
+   },
+   {
+    "name": "Test",
+    "aliases": [],
+    "wiki": "Test (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kane",
+    "aliases": [],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Chyna",
+    "aliases": [],
+    "wiki": "Chyna",
+    "est": "midcarder"
+   },
+   {
+    "name": "Gerald Brisco",
+    "aliases": [],
+    "wiki": "Gerald Brisco",
+    "est": "world-champion"
+   },
+   {
+    "name": "Pat Patterson",
+    "aliases": [],
+    "wiki": "Pat Patterson",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sgt. Slaughter",
+    "aliases": [],
+    "wiki": "Sgt. Slaughter",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [],
+    "wiki": "Shawn Michaels",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mean Street Posse",
+    "aliases": [],
+    "wiki": "Mean Street Posse",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Stephanie McMahon",
+    "aliases": [],
+    "wiki": "Stephanie McMahon",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "wrestlemania-main-eventers-1990s",
+  "text": "Name a wrestler who competed in the main event of a WrestleMania in the 1990s.",
+  "scope": "Main event participants at WrestleMania VI (1990) through WrestleMania XV (1999).",
+  "explanation": "The 1990s WrestleMania main events ran from Hogan vs. Warrior to Stone Cold vs. The Rock.",
+  "category": "wrestlemania",
+  "themes": [
+   "wrestlemania"
+  ],
+  "difficulty": 2,
+  "cutoff": "1999-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WrestleMania_main_events",
+    "title": "List of WrestleMania main events (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Hulk Hogan",
+    "aliases": [],
+    "wiki": "Hulk Hogan",
+    "est": "jobber"
+   },
+   {
+    "name": "Ultimate Warrior",
+    "aliases": [
+     "The Ultimate Warrior",
+     "Warrior"
+    ],
+    "wiki": "The Ultimate Warrior",
+    "est": "undercard"
+   },
+   {
+    "name": "Sgt. Slaughter",
+    "aliases": [],
+    "wiki": "Sgt. Slaughter",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sid Justice",
+    "aliases": [
+     "Sycho Sid",
+     "Sid"
+    ],
+    "wiki": "Sycho Sid",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bret Hart",
+    "aliases": [],
+    "wiki": "Bret Hart",
+    "est": "undercard"
+   },
+   {
+    "name": "Yokozuna",
+    "aliases": [],
+    "wiki": "Yokozuna (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Lawrence Taylor",
+    "aliases": [],
+    "wiki": "Lawrence Taylor",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bam Bam Bigelow",
+    "aliases": [],
+    "wiki": "Bam Bam Bigelow",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   },
+   {
+    "name": "Stone Cold Steve Austin",
+    "aliases": [],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "jobber"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [],
+    "wiki": "Dwayne Johnson",
+    "est": "jobber"
+   }
+  ]
+ },
+ {
+  "id": "wcw-united-states-champions",
+  "text": "Name a wrestler who held the WCW United States Heavyweight Championship.",
+  "scope": "Holders of the WCW United States Heavyweight Championship, 1991–2001.",
+  "explanation": "The US title was WCW's secondary singles prize. Booker T, Lex Luger and Goldberg all held it.",
+  "category": "history",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2001-12-31",
+  "status": "draft",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WCW_United_States_Heavyweight_Champions",
+    "title": "List of WCW United States Heavyweight Champions (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "pending",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Lex Luger",
+    "aliases": [],
+    "wiki": "Lex Luger",
+    "est": "undercard"
+   },
+   {
+    "name": "Sting",
+    "aliases": [],
+    "wiki": "Sting (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Rick Rude",
+    "aliases": [],
+    "wiki": "Rick Rude",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Dustin Rhodes",
+    "aliases": [
+     "Goldust"
+    ],
+    "wiki": "Dustin Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Steve Austin",
+    "aliases": [
+     "Stone Cold"
+    ],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ricky Steamboat",
+    "aliases": [],
+    "wiki": "Ricky Steamboat",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Vader",
+    "aliases": [],
+    "wiki": "Big Van Vader",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Konnan",
+    "aliases": [],
+    "wiki": "Konnan",
+    "est": "world-champion"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [],
+    "wiki": "Ric Flair",
+    "est": "undercard"
+   },
+   {
+    "name": "Eddie Guerrero",
+    "aliases": [],
+    "wiki": "Eddie Guerrero",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dean Malenko",
+    "aliases": [],
+    "wiki": "Dean Malenko",
+    "est": "world-champion"
+   },
+   {
+    "name": "Jeff Jarrett",
+    "aliases": [],
+    "wiki": "Jeff Jarrett",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Diamond Dallas Page",
+    "aliases": [],
+    "wiki": "Diamond Dallas Page",
+    "est": "midcarder"
+   },
+   {
+    "name": "Goldberg",
+    "aliases": [],
+    "wiki": "Bill Goldberg",
+    "est": "undercard"
+   },
+   {
+    "name": "Raven",
+    "aliases": [],
+    "wiki": "Raven (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bret Hart",
+    "aliases": [],
+    "wiki": "Bret Hart",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [],
+    "wiki": "Chris Benoit",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Scott Hall",
+    "aliases": [],
+    "wiki": "Scott Hall",
+    "est": "midcarder"
+   },
+   {
+    "name": "Scott Steiner",
+    "aliases": [],
+    "wiki": "Scott Steiner",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [],
+    "wiki": "Booker T",
+    "est": "midcarder"
+   },
+   {
+    "name": "Lance Storm",
+    "aliases": [],
+    "wiki": "Lance Storm",
+    "est": "world-champion"
+   },
+   {
+    "name": "Shane Douglas",
+    "aliases": [],
+    "wiki": "Shane Douglas",
+    "est": "world-champion"
+   },
+   {
+    "name": "Rick Steiner",
+    "aliases": [],
+    "wiki": "Rick Steiner",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kevin Nash",
+    "aliases": [],
+    "wiki": "Kevin Nash",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "royal-rumble-early-entrant-winners",
+  "text": "Name a wrestler who won a Royal Rumble match after entering first or second.",
+  "scope": "Men's and women's Royal Rumble winners who entered at No. 1 or No. 2, 1988–2024.",
+  "explanation": "Shawn Michaels (1995) was the first No. 1 entrant to win. Rhea Ripley won the 2023 women's Rumble from No. 1.",
+  "category": "royal-rumble",
+  "themes": [
+   "royal-rumble"
+  ],
+  "difficulty": 4,
+  "cutoff": "2024-12-31",
+  "status": "draft",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Royal_Rumble_match",
+    "title": "Royal Rumble match (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "pending",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Vince McMahon",
+    "aliases": [],
+    "wiki": "Vince McMahon",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [],
+    "wiki": "Chris Benoit",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [],
+    "wiki": "Rey Mysterio",
+    "est": "midcarder"
+   },
+   {
+    "name": "Edge",
+    "aliases": [],
+    "wiki": "Edge (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rhea Ripley",
+    "aliases": [],
+    "wiki": "Rhea Ripley",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "elimination-chamber-match-winners",
+  "text": "Name a wrestler who won a men's Elimination Chamber match.",
+  "scope": "Winners of men's Elimination Chamber matches, 2002–2024.",
+  "explanation": "Triple H won the first Elimination Chamber at Survivor Series 2002. Since 2017 the winner usually earns a WrestleMania title match.",
+  "category": "stipulations",
+  "themes": [
+   "modern-wwe"
+  ],
+  "difficulty": 4,
+  "cutoff": "2024-12-31",
+  "status": "draft",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elimination_Chamber_match",
+    "title": "Elimination Chamber match (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "pending",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Triple H",
+    "aliases": [],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Bobby Lashley",
+    "aliases": [],
+    "wiki": "Bobby Lashley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Edge",
+    "aliases": [],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [],
+    "wiki": "Chris Jericho",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [],
+    "wiki": "Bryan Danielson",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [],
+    "wiki": "Jake Hager",
+    "est": "world-champion"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [],
+    "wiki": "Randy Orton",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bray Wyatt",
+    "aliases": [],
+    "wiki": "Bray Wyatt",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Braun Strowman",
+    "aliases": [],
+    "wiki": "Braun Strowman",
+    "est": "midcarder"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   },
+   {
+    "name": "Austin Theory",
+    "aliases": [],
+    "wiki": "Austin Theory",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ryback",
+    "aliases": [],
+    "wiki": "Ryback",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "cruiserweight-champions-2016-2022",
+  "text": "Name a wrestler who held the WWE or NXT Cruiserweight Championship between 2016 and 2022.",
+  "scope": "Holders of the revived Cruiserweight Championship from the 2016 Cruiserweight Classic era until its 2022 unification.",
+  "explanation": "TJ Perkins won the Cruiserweight Classic and the revived title in 2016. Neville's reign made him 'King of the Cruiserweights'.",
+  "category": "modern-wwe",
+  "themes": [
+   "modern-wwe"
+  ],
+  "difficulty": 5,
+  "cutoff": "2022-12-31",
+  "status": "draft",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Cruiserweight_Championship_(2016–2022)",
+    "title": "WWE Cruiserweight Championship (2016–2022) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "pending",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "TJ Perkins",
+    "aliases": [
+     "TJP"
+    ],
+    "wiki": "TJP",
+    "est": "world-champion"
+   },
+   {
+    "name": "Brian Kendrick",
+    "aliases": [],
+    "wiki": "Brian Kendrick",
+    "est": "world-champion"
+   },
+   {
+    "name": "Rich Swann",
+    "aliases": [],
+    "wiki": "Rich Swann",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Neville",
+    "aliases": [
+     "PAC"
+    ],
+    "wiki": "Neville (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Akira Tozawa",
+    "aliases": [],
+    "wiki": "Akira Tozawa",
+    "est": "world-champion"
+   },
+   {
+    "name": "Enzo Amore",
+    "aliases": [],
+    "wiki": "Enzo Amore",
+    "est": "midcarder"
+   },
+   {
+    "name": "Cedric Alexander",
+    "aliases": [],
+    "wiki": "Cedric Alexander",
+    "est": "world-champion"
+   },
+   {
+    "name": "Buddy Murphy",
+    "aliases": [
+     "Buddy Matthews"
+    ],
+    "wiki": "Buddy Murphy",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Tony Nese",
+    "aliases": [],
+    "wiki": "Tony Nese",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Drew Gulak",
+    "aliases": [],
+    "wiki": "Drew Gulak",
+    "est": "world-champion"
+   },
+   {
+    "name": "Lio Rush",
+    "aliases": [],
+    "wiki": "Lio Rush",
+    "est": "world-champion"
+   },
+   {
+    "name": "Angel Garza",
+    "aliases": [],
+    "wiki": "Angel Garza",
+    "est": "world-champion"
+   },
+   {
+    "name": "Jordan Devlin",
+    "aliases": [
+     "JD McDonagh"
+    ],
+    "wiki": "JD McDonagh",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Santos Escobar",
+    "aliases": [],
+    "wiki": "Santos Escobar",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kushida",
+    "aliases": [],
+    "wiki": "Kushida (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Roderick Strong",
+    "aliases": [],
+    "wiki": "Roderick Strong",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "hall-of-fame-class-of-2016",
+  "text": "Name a member of the WWE Hall of Fame class of 2016.",
+  "scope": "Inductees at the 2016 WWE Hall of Fame ceremony (main, celebrity and Warrior Award; not the Legacy wing).",
+  "explanation": "Sting headlined the class of 2016, his first WWE honour after a career defined by WCW.",
+  "category": "hall-of-fame",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2016-12-31",
+  "status": "draft",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2016)",
+    "title": "WWE Hall of Fame (2016) (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "pending",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Sting",
+    "aliases": [],
+    "wiki": "Sting (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Stan Hansen",
+    "aliases": [],
+    "wiki": "Stan Hansen",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Big Boss Man",
+    "aliases": [],
+    "wiki": "Big Boss Man",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jacqueline",
+    "aliases": [],
+    "wiki": "Jacqueline Moore",
+    "est": "world-champion"
+   },
+   {
+    "name": "The Godfather",
+    "aliases": [
+     "Godfather",
+     "Papa Shango"
+    ],
+    "wiki": "The Godfather (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Michael Hayes",
+    "aliases": [
+     "Fabulous Freebirds",
+     "The Freebirds"
+    ],
+    "wiki": "Michael Hayes (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Terry Gordy",
+    "aliases": [],
+    "wiki": "Terry Gordy",
+    "est": "world-champion"
+   },
+   {
+    "name": "Buddy Roberts",
+    "aliases": [],
+    "wiki": "Buddy Roberts",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Jimmy Garvin",
+    "aliases": [],
+    "wiki": "Jimmy Garvin",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Snoop Dogg",
+    "aliases": [],
+    "wiki": "Snoop Dogg",
+    "est": "undercard"
+   },
+   {
+    "name": "Joan Lunden",
+    "aliases": [],
+    "wiki": "Joan Lunden",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "wwe-champions-2010-2014",
+  "text": "Name a wrestler who held the WWE Championship between 2010 and 2014.",
+  "scope": "Anyone who held the WWE Championship (not the World Heavyweight title) at any point from 2010 to 2014.",
+  "explanation": "CM Punk's 434-day reign from 2011 to 2013 dominated this period, ended by The Rock at the 2013 Royal Rumble.",
+  "category": "pg-era",
+  "themes": [
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2014-12-31",
+  "status": "draft",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Champions",
+    "title": "List of WWE Champions (Wikipedia)",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "verification": {
+   "method": "pending",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Sheamus",
+    "aliases": [],
+    "wiki": "Sheamus",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz"
+    ],
+    "wiki": "The Miz",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [],
+    "wiki": "Rey Mysterio",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [],
+    "wiki": "Alberto Del Rio",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   }
+  ]
+ }
+]
