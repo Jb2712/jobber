@@ -94,7 +94,7 @@ export function GameClient({ mode, number }: { mode: Mode; number?: number }) {
       const points = extra?.points ?? 0;
       setOutcome({ position, kind, tier, points, answer: extra?.answer, promoted: promotedIdx ? `${promotedIdx.venue}` : undefined });
       if (kind === 'correct') {
-        sfx.correct(points >= 65);
+        sfx.correct(points);
         setHype(Math.min(1, 0.4 + points / 120));
         setBurst({ kind: points >= 85 ? 'fireworks' : points >= 45 ? 'confetti' : 'flashes', id: Date.now(), intensity: points / 100 });
       } else if (kind === 'timeout') sfx.timeout();
@@ -310,7 +310,7 @@ function QuestionPanel({
   useEffect(() => {
     if (secs !== lastSec.current) {
       lastSec.current = secs;
-      if (urgent && secs > 0) sfx.tick();
+      if (urgent && secs > 0) sfx.tick(secs);
     }
     if (left <= 0 && !expired.current) {
       expired.current = true;

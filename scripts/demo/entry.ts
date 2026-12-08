@@ -8,6 +8,9 @@ import { recordShow, statsFor, streaks, DEMO_EXCLUDED_TROPHIES, type MatchResult
 import { ACHIEVEMENTS, type Achievement } from '../../src/game/achievements';
 import { MILESTONES, MAX_SCORE, TIERS, TIER_BY_KEY, milestoneFor, milestoneIndex, stageProgress, type TierKey } from '../../src/game/config';
 import { store } from './store';
+import { buildSuggestIndex, suggest, type Suggestion } from '../../src/game/suggest';
+import { sfx, setSound, soundOn } from '../../src/lib/sound';
+import { UI_ICONS } from '../../src/art/icons';
 
 type Q = { id: string; difficulty: number; text: string; scope: string; category: string; explanation: string; answers: { key: string; name: string; tier: TierKey }[]; sets: NameSet[] };
 declare const DEMO: { pool: Q[]; distractors: NameSet[] };
@@ -28,6 +31,7 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const results: MatchResult[] = [];
 let show: Show | null = null;
 let score = 0, qi = 0, hype = 0.15, pose: any = 'idle';
+const SUGGEST = buildSuggestIndex([...DEMO.pool.flatMap((q) => q.sets), ...DEMO.distractors]);
 const TROPHIES = ACHIEVEMENTS.filter((a) => !DEMO_EXCLUDED_TROPHIES.includes(a.key));
 
 // ---- arena
@@ -80,7 +84,7 @@ function view(html: string) { panel.innerHTML = html; window.scrollTo({ top: 0 }
 
 // ---- home
 function home() {
-  show = null; results.length = 0; score = 0; qi = 0; pose = 'idle'; label(`Show #${pad(showNumber())}`); hud();
+  sfx.bed(0); show = null; results.length = 0; score = 0; qi = 0; pose = 'idle'; label(`Show #${pad(showNumber())}`); hud();
   const c = store.get(); const n = showNumber(); const day = c.days[String(n)];
   const resume = !day && c.lastDaily?.n === n && c.lastDaily.results.length > 0;
   const st = streaks(c.days, n);
@@ -154,7 +158,7 @@ function start(s: Show, resume?: MatchResult[]) {
   show = s; results.length = 0; if (resume) results.push(...resume);
   score = results.reduce((t, r) => t + r.points, 0); qi = results.length; hype = 0.15; pose = 'idle';
   label(showLabel(s));
-  if (qi >= 7) final(); else ask();
+  if (qi >= 7) final(); else { if (qi === 0) sfx.bell(); ask(); }
 }
 
 /** Today's Show is saved as each question appears, so reloading can't buy a second try. */
@@ -172,20 +176,47 @@ function ask() {
   pose = 'idle'; hud();
   view(`<section class="rise"><div class="card"><div class="row"><span class="kick red-t">Match ${qi + 1} of 7</span><span class="cat">${esc(q.category.replace(/-/g, ' '))}</span></div><h2>${esc(q.text)}</h2><p class="scope">${esc(q.scope)}</p></div>
   <div class="timer"><div class="row px"><span id="tl">Time</span><span id="ts">25s</span></div><div class="bar"><div id="tb"></div></div></div>
-  <form id="f" class="row gap"><label for="a" class="sr">Your answer</label><input id="a" class="field" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="send" maxlength="60" placeholder="Type an answer"><button class="btn red">Lock in</button></form>
+  <ul id="sug" class="sug" role="listbox" aria-label="Suggestions" aria-orientation="horizontal"></ul>
+  <form id="f" class="row gap"><label for="a" class="sr">Your answer</label><input id="a" class="field" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sug" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="send" maxlength="60" placeholder="Type an answer"><button class="btn red">Lock in</button></form>
+  <p class="hint">Suggestions include every name in JOBBER, right or wrong, so they only help with spelling.</p>
   <div class="row top"><ul id="rej"></ul><button class="btn ghost sm" id="skip">Skip</button></div></section>`);
-  const input = $('#a') as HTMLInputElement; input.focus();
+  const input = $('#a') as HTMLInputElement;
+  // On phones, bring the question to the top so it, the suggestion bar and the box all sit above the keyboard.
+  if (innerHeight < 900) panel.scrollIntoView({ block: 'start' });
+  input.focus({ preventScroll: innerHeight < 900 });
+  const list = $('#sug');
+  let opts: Suggestion[] = []; let active = -1;
+  const paint = () => {
+    input.setAttribute('aria-expanded', String(opts.length > 0));
+    list.innerHTML = opts.map((o, i) => `<li role="option" id="sug-${i}" aria-selected="${i === active}">${esc(o.value)}${o.canonical !== o.value ? ` <small>${esc(o.canonical)}</small>` : ''}</li>`).join('');
+    if (active >= 0) input.setAttribute('aria-activedescendant', `sug-${active}`); else input.removeAttribute('aria-activedescendant');
+  };
+  const close = () => { opts = []; active = -1; paint(); };
+  const pick = (i: number) => { input.value = opts[i].value; close(); ($('#f') as HTMLFormElement).requestSubmit(); };
+  input.oninput = () => { opts = suggest(input.value, SUGGEST); active = -1; paint(); };
+  input.onkeydown = (e) => {
+    if (!opts.length) return;
+    if (e.key === 'ArrowDown') { e.preventDefault(); active = (active + 1) % opts.length; paint(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); active = (active - 1 + opts.length) % opts.length; paint(); }
+    else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); pick(active); }
+    else if (e.key === 'Escape') close();
+  };
+  list.onpointerdown = (e) => { const li = (e.target as HTMLElement).closest('li'); if (!li) return; e.preventDefault(); pick(Number(li.id.slice(4))); };
+  sfx.bed(sceneState().crowd);
+  let lastSec = 26;
   const end = Date.now() + 25000; let done = false;
   const finish = (status: MatchResult['status'], tier: TierKey, points: number, answer: string | null) => {
     if (done) return; done = true; clearInterval(tick);
-    results[qi] = { status, tier, points, answer }; score += points; saveDailyProgress(); outcome(status, tier, points, answer);
+    close(); results[qi] = { status, tier, points, answer }; score += points; saveDailyProgress();
+    if (status === 'correct') sfx.correct(points); else if (status === 'timeout') sfx.timeout(); else sfx.skip();
+    outcome(status, tier, points, answer);
   };
-  const tick = setInterval(() => { const left = Math.max(0, end - Date.now()); const sec = Math.ceil(left / 1000); const urgent = sec <= 5; $('#ts').textContent = `${sec}s`; $('#tl').textContent = urgent ? 'Ref is counting!' : 'Time'; $('#tb').style.width = `${(left / 25000) * 100}%`; $('#tb').className = urgent ? 'hot' : ''; if (!left) finish('timeout', 'botch', 0, null); }, 100);
+  const tick = setInterval(() => { const left = Math.max(0, end - Date.now()); const sec = Math.ceil(left / 1000); const urgent = sec <= 5; if (sec !== lastSec) { lastSec = sec; if (urgent && sec > 0) sfx.tick(sec); } $('#ts').textContent = `${sec}s`; $('#tl').textContent = urgent ? 'Ref is counting!' : 'Time'; $('#tb').style.width = `${(left / 25000) * 100}%`; $('#tb').className = urgent ? 'hot' : ''; if (!left) finish('timeout', 'botch', 0, null); }, 100);
   ($('#f') as HTMLFormElement).onsubmit = (e) => {
     e.preventDefault(); const v = input.value.trim(); if (!v) return;
     const r = matchAnswer(v, index);
     if (r.kind === 'correct') { const a = q.answers.find((x) => x.key === r.entityKey)!; finish('correct', a.tier, TIER_BY_KEY[a.tier].points, a.name); return; }
-    const k = v.toLowerCase(); input.value = '';
+    const k = v.toLowerCase(); input.value = ''; close(); sfx.wrong();
     if (tried.has(k)) return; tried.add(k);
     $('#rej').insertAdjacentHTML('beforeend', `<li><s>${esc(v)}</s> · ${r.reason === 'ambiguous' ? 'Be more specific' : 'Not on the list'}</li>`);
     input.focus();
@@ -199,6 +230,7 @@ function outcome(status: string, tier: TierKey, points: number, answer: string |
   if (status === 'correct') { pose = points >= 65 ? 'celebrate' : 'flex'; hype = Math.min(1, 0.4 + points / 120); if (!reduced) scene.burst(points >= 85 ? 'fireworks' : points >= 45 ? 'confetti' : 'flashes', points / 100); }
   else pose = 'slump';
   if (promoted && !reduced) setTimeout(() => scene.burst('pyro'), 400);
+  if (promoted) sfx.promote();
   hud();
   const last = qi === 6;
   view(`<section class="slab center">${status === 'correct' ? `<p class="kick">${t.pick}</p><p class="poster huge slam">${esc(answer!)}</p><p><span class="chip solo" style="background:${t.color};color:${t.ink}">${t.name} push +${points}</span></p><p class="dim small">Points reflect how rarely players name an answer, not how great the wrestler is.</p>` : `<p class="poster huge slam">${status === 'timeout' ? '1, 2, 3!' : 'Skipped'}</p><p class="dim">No points. All the answers are revealed after the show.</p>`}
@@ -208,7 +240,7 @@ function outcome(status: string, tier: TierKey, points: number, answer: string |
 }
 
 function final() {
-  const s = show!; qi = 7; const m = milestoneFor(score); pose = score >= 450 ? 'celebrate' : 'taunt'; hud();
+  const s = show!; const fresh = !s.recorded; qi = 7; const m = milestoneFor(score); pose = score >= 450 ? 'celebrate' : 'taunt'; hud();
   const c = store.get();
   const won = s.rival ? score > s.rival.score : undefined;
   let unlocked: Achievement[] = [];
@@ -217,6 +249,7 @@ function final() {
     store.save();
   }
   s.recorded = true;
+  if (fresh) { sfx.results(score); if (unlocked.length) setTimeout(() => sfx.trophy(), 2600); }
   const code = encodeChallenge({ kind: s.kind, n: s.n, tiers: results.map((r) => (r.status === 'correct' ? r.tier : 'botch')), check: dealChecksum(s.questions) });
   const input: ShareInput = { head: s.mode === 'daily' ? `JOBBER #${pad(s.n)}` : s.mode === 'dark' ? 'JOBBER Dark Match' : 'JOBBER Challenge', label: s.mode === 'daily' ? `Show #${pad(s.n)}` : showLabel(s), score, matches: matchesOf(results), code };
   const share = shareText(input);
@@ -286,5 +319,8 @@ function showImage(src: string) {
 }
 
 $('#qcount').textContent = String(DEMO.pool.length);
+const soundBtn = $('#snd') as HTMLButtonElement;
+const paintSound = () => { const on = soundOn(); soundBtn.innerHTML = iconSvg(UI_ICONS[on ? 'soundOn' : 'soundOff'], 'currentColor', 18) + `<span>Sound ${on ? 'on' : 'off'}</span>`; soundBtn.setAttribute('aria-pressed', String(on)); };
+soundBtn.onclick = () => { setSound(!soundOn()); paintSound(); }; paintSound();
 home();
 void store.connect(() => { if (!show) home(); });
