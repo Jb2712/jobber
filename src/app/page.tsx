@@ -76,7 +76,7 @@ export default async function Home() {
             </li>
           ))}
         </ol>
-        <p className="mt-3 text-sm text-muted">Seven Hall of Famer answers make a perfect {MAX_SCORE}.</p>
+        <p className="mt-3 text-sm text-muted">Seven Deep cut answers make a perfect {MAX_SCORE}.</p>
       </section>
 
       <section className="mt-14 grid gap-4 sm:grid-cols-3" aria-label="How it works">

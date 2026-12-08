@@ -19,6 +19,8 @@ export interface ShareInput {
   score: number;
   matches: ShareMatch[];
   url?: string;
+  /** Challenge code so a friend can play the same seven questions. */
+  code?: string;
 }
 
 export function shareTitle(score: number): string {
@@ -27,7 +29,14 @@ export function shareTitle(score: number): string {
 
 export function shareText(s: ShareInput): string {
   const lines = s.matches.map((m, i) => `${i + 1}. ${TIER_BY_KEY[m.tier].pick}${m.points ? ` +${m.points}` : ''}`);
-  return [`${s.head} · ${shareTitle(s.score)}`, `Score ${s.score}/${MAX_SCORE}`, '', ...lines, ...(s.url ? ['', s.url] : [])].join('\n');
+  return [
+    `${s.head} · ${shareTitle(s.score)}`,
+    `Score ${s.score}/${MAX_SCORE}`,
+    '',
+    ...lines,
+    ...(s.code ? ['', `Think you can beat me? Challenge code: ${s.code}`] : []),
+    ...(s.url ? ['', s.url] : []),
+  ].join('\n');
 }
 
 /** Inline SVG for a pixel icon, for plain-HTML pages. */
@@ -127,7 +136,12 @@ export function drawShareCard(g: CanvasRenderingContext2D, s: ShareInput, fonts:
     g.fillText(m.points ? `+${m.points}` : '-', x + tile / 2, y0 + tile + 58);
   });
 
+  if (s.code) {
+    g.fillStyle = '#E3B95C';
+    g.font = `30px ${pixel}`;
+    g.fillText(`CHALLENGE CODE ${s.code}`, W / 2, 965);
+  }
   g.fillStyle = '#C9C1B2';
   g.font = `700 44px ${display}`;
-  g.fillText('EARN YOUR MAIN EVENT', W / 2, 1000);
+  g.fillText('EARN YOUR MAIN EVENT', W / 2, s.code ? 1022 : 1000);
 }
