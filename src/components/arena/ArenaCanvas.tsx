@@ -10,7 +10,9 @@ export function ArenaCanvas({ state, burst, className, label }: { state: SceneSt
   const ref = useRef<HTMLCanvasElement>(null);
   const sceneRef = useRef<ArenaScene | null>(null);
   const stateRef = useRef(state);
-  stateRef.current = state;
+  useEffect(() => {
+    stateRef.current = state;
+  });
 
   useEffect(() => {
     if (burst && sceneRef.current && !stateRef.current.reduced) sceneRef.current.burst(burst.kind, burst.intensity ?? 1);

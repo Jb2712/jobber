@@ -36,10 +36,12 @@ export function nextResetAt(now: Date = new Date()): Date {
   return new Date(showEndsAt(todayKey(now)));
 }
 
-/** First daily show date. Show #1 airs on this date; #N on LAUNCH_DATE + N - 1. */
+/** First daily show date. Show #1 airs on this date; #N on LAUNCH_DATE + N - 1.
+ *  The default matches the demo (show #1 on 8 December 2026), so both share show numbers and the lineup. */
+export const DEFAULT_LAUNCH_DATE = '2026-12-08';
 export function launchDate(): string {
-  const v = process.env.NEXT_PUBLIC_LAUNCH_DATE || process.env.LAUNCH_DATE || '2026-12-01';
-  return /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : '2026-12-01';
+  const v = process.env.NEXT_PUBLIC_LAUNCH_DATE || process.env.LAUNCH_DATE || DEFAULT_LAUNCH_DATE;
+  return /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : DEFAULT_LAUNCH_DATE;
 }
 
 export function showNumberForDate(dateKey: string): number {

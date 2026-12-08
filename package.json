@@ -13,10 +13,11 @@
     "test:e2e": "playwright test --trace off",
     "content:validate": "tsx scripts/validate-content.ts",
     "content:rarity": "tsx scripts/estimate-rarity.ts",
-    "db:migrate": "tsx scripts/db-migrate.ts",
-    "db:seed": "tsx scripts/db-seed.ts",
-    "assets:build": "tsx scripts/build-assets.ts",
-    "db:gen": "python3 scripts/gen-migrations.py"
+    "assets:build": "tsx scripts/build-wordmark.ts",
+    "db:gen": "python3 scripts/gen-migrations.py",
+    "db:setup": "tsx scripts/db-setup.ts",
+    "content:lineup": "tsx scripts/content/lineup.ts",
+    "demo:build": "tsx scripts/demo/build.ts"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.2",
@@ -46,5 +47,8 @@
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.9"
   }
 }

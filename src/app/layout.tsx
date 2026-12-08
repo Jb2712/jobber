@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   openGraph: { siteName: BRAND.name, type: 'website', images: ['/og.png'] },
   twitter: { card: 'summary_large_image' },
   icons: { icon: '/icon.svg', apple: '/apple-icon.png' },
+  robots: BRAND.indexable ? undefined : { index: false, follow: false },
 };
 
 export const viewport: Viewport = { themeColor: '#14141A', width: 'device-width', initialScale: 1, viewportFit: 'cover' };

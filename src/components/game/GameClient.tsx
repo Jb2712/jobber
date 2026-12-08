@@ -1,5 +1,6 @@
 'use client';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useReducedMotion } from '@/lib/useReducedMotion';
 import Link from 'next/link';
 import { ArenaCanvas, type Burst } from '@/components/arena/ArenaCanvas';
 import { Belt, Icon, TierChip, TierIcon } from '@/components/ui/PixelIcon';
@@ -23,17 +24,6 @@ const REASONS: Record<string, string> = {
   'already-correct': 'Already answered',
 };
 
-function useReducedMotion() {
-  const [r, setR] = useState(false);
-  useEffect(() => {
-    const m = window.matchMedia('(prefers-reduced-motion: reduce)');
-    setR(m.matches);
-    const f = () => setR(m.matches);
-    m.addEventListener('change', f);
-    return () => m.removeEventListener('change', f);
-  }, []);
-  return r;
-}
 
 const nextPending = (s: PlayStateDTO) => s.questions.find((q) => q.status === 'pending')?.position ?? s.position;
 const rid = () => Math.random().toString(36).slice(2, 12) + Date.now().toString(36);
@@ -45,11 +35,11 @@ export function GameClient({ mode, number }: { mode: Mode; number?: number }) {
   const [results, setResults] = useState<ResultsDTO | null>(null);
   const [burst, setBurst] = useState<Burst>(null);
   const [hype, setHype] = useState(0.15);
-  const offset = useRef(0);
+  const [offset, setOffset] = useState(0);
   const reduced = useReducedMotion();
 
   const accept = useCallback((s: PlayStateDTO) => {
-    offset.current = new Date(s.serverNow).getTime() - Date.now();
+    setOffset(new Date(s.serverNow).getTime() - Date.now());
     setState(s);
   }, []);
 
@@ -154,7 +144,7 @@ export function GameClient({ mode, number }: { mode: Mode; number?: number }) {
         <QuestionPanel
           key={cur.position}
           state={state}
-          offset={offset.current}
+          offset={offset}
           onSubmit={async (answer) => {
             const before = state.score;
             const r = await api<SubmitResult>(`/api/play/${state.playId}/answer`, { body: { position: cur.position, answer, clientId: rid() } });

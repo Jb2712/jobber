@@ -1,8 +1,10 @@
 /**
  * Database access.
  *
- * Production: PostgreSQL (e.g. Supabase) through `pg`, configured with DATABASE_URL.
- *   Use Supabase's transaction pooler URL (port 6543) on serverless hosts.
+ * Production: PostgreSQL (e.g. Neon) through `pg`, configured with DATABASE_URL.
+ *   On serverless hosts use the provider's pooled connection string.
+ *   TLS certificates are verified; DATABASE_SSL=false turns TLS off (local servers only)
+ *   and DATABASE_SSL=no-verify skips verification for providers with private CAs.
  * Local dev & tests: PGlite — real Postgres compiled to WASM, persisted in .data/pglite
  *   (or in memory when PGLITE_DIR=memory://). Same SQL, no external services.
  */
@@ -27,7 +29,9 @@ async function createPg(url: string): Promise<Db> {
   const pool = new Pool({
     connectionString: url,
     max: Number(process.env.DATABASE_POOL_MAX || 5),
-    ssl: /localhost|127\.0\.0\.1/.test(url) || process.env.DATABASE_SSL === 'false' ? undefined : { rejectUnauthorized: false },
+    // Neon's connection strings ask for SCRAM channel binding; pg only does it when told to.
+    enableChannelBinding: /[?&]channel_binding=require\b/.test(url),
+    ssl: /localhost|127\.0\.0\.1/.test(url) || process.env.DATABASE_SSL === 'false' ? undefined : { rejectUnauthorized: process.env.DATABASE_SSL !== 'no-verify' },
   });
   const wrap = (q: { query: (s: string, p?: unknown[]) => Promise<{ rows: unknown[]; rowCount: number | null }> }): Db['query'] =>
     (async (sql: string, params?: unknown[]) => {
@@ -103,6 +107,8 @@ export async function migrate(db: Db): Promise<string[]> {
 export function createDb(): Promise<Db> {
   const url = process.env.DATABASE_URL;
   if (url) return createPg(url);
+  // Serverless hosts have a read-only disk, so the local fallback can't work there.
+  if (process.env.VERCEL) return Promise.reject(new Error('DATABASE_URL is not set. Add it in the hosting settings (see docs/DEPLOY.md).'));
   return createPglite(process.env.PGLITE_DIR || `${process.cwd()}/.data/pglite`);
 }
 

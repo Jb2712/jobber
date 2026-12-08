@@ -14,6 +14,8 @@ export const BRAND = {
     'A free daily wrestling trivia game. Seven questions, the same for everyone. Obvious answers keep you in the opener; obscure ones earn your main event.',
   url: (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/$/, ''),
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || '',
+  /** Search engines stay out until ALLOW_INDEXING=true (a soft launch: the site works for anyone with the link). */
+  indexable: process.env.ALLOW_INDEXING === 'true',
   disclaimer:
     'JOBBER is an independent, unofficial fan project. It is not affiliated with, endorsed by or connected to WWE or any other wrestling promotion. All trademarks belong to their respective owners.',
 } as const;
