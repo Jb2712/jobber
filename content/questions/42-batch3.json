@@ -587,8 +587,13 @@
   "status": "draft",
   "sources": [
    {
-    "url": "https://en.wikipedia.org/wiki/WWE_Cruiserweight_Championship",
-    "title": "WWE Cruiserweight Championship (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Cruiserweight_Champions",
+    "title": "List of WWE Cruiserweight Champions (Wikipedia)",
+    "accessed": "2026-12-08"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Cruiserweight_Championship_(1996–2007)",
+    "title": "WWE Cruiserweight Championship (1996–2007) (Wikipedia)",
     "accessed": "2026-12-08"
    }
   ],
@@ -1258,7 +1263,7 @@
   ],
   "difficulty": 5,
   "cutoff": "2001-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/List_of_WWE_Light_Heavyweight_Champions",
@@ -1272,7 +1277,7 @@
    }
   ],
   "verification": {
-   "method": "pending",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
    "date": "2026-12-08",
    "by": "content-team"
   },
@@ -1571,7 +1576,7 @@
   "themes": [],
   "difficulty": 4,
   "cutoff": "2001-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/List_of_WCW_United_States_Heavyweight_Champions",
@@ -1580,7 +1585,7 @@
    }
   ],
   "verification": {
-   "method": "pending",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
    "date": "2026-12-08",
    "by": "content-team"
   },
@@ -1746,7 +1751,7 @@
   ],
   "difficulty": 4,
   "cutoff": "2024-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Royal_Rumble_match",
@@ -1755,7 +1760,7 @@
    }
   ],
   "verification": {
-   "method": "pending",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
    "date": "2026-12-08",
    "by": "content-team"
   },
@@ -1811,7 +1816,7 @@
   ],
   "difficulty": 4,
   "cutoff": "2024-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Elimination_Chamber_match",
@@ -1820,7 +1825,7 @@
    }
   ],
   "verification": {
-   "method": "pending",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
    "date": "2026-12-08",
    "by": "content-team"
   },
@@ -1934,16 +1939,21 @@
   ],
   "difficulty": 5,
   "cutoff": "2022-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
-    "url": "https://en.wikipedia.org/wiki/WWE_Cruiserweight_Championship_(2016–2022)",
-    "title": "WWE Cruiserweight Championship (2016–2022) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_NXT_Cruiserweight_Champions",
+    "title": "List of NXT Cruiserweight Champions (Wikipedia)",
+    "accessed": "2026-12-08"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/NXT_Cruiserweight_Championship",
+    "title": "NXT Cruiserweight Championship (Wikipedia)",
     "accessed": "2026-12-08"
    }
   ],
   "verification": {
-   "method": "pending",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
    "date": "2026-12-08",
    "by": "content-team"
   },
@@ -2063,7 +2073,7 @@
   "themes": [],
   "difficulty": 4,
   "cutoff": "2016-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2016)",
@@ -2072,7 +2082,7 @@
    }
   ],
   "verification": {
-   "method": "pending",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
    "date": "2026-12-08",
    "by": "content-team"
   },
@@ -2162,7 +2172,7 @@
   ],
   "difficulty": 3,
   "cutoff": "2014-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/List_of_WWE_Champions",
@@ -2171,7 +2181,7 @@
    }
   ],
   "verification": {
-   "method": "pending",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
    "date": "2026-12-08",
    "by": "content-team"
   },
