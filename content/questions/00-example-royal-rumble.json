@@ -1,0 +1,47 @@
+[
+  {
+    "id": "mens-royal-rumble-winners",
+    "text": "Name a wrestler who has won the men's Royal Rumble match.",
+    "scope": "Any men's Royal Rumble match winner, 1988–2026. Co-winners count.",
+    "explanation": "Every winner of the men's Royal Rumble match from the first televised Rumble in 1988 to the 2026 event. Bret Hart and Lex Luger were declared co-winners in 1994, so both count.",
+    "category": "royal-rumble",
+    "themes": ["royal-rumble"],
+    "difficulty": 1,
+    "cutoff": "2026-11-30",
+    "status": "verified",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Royal_Rumble_match", "title": "Royal Rumble match — Dates, venues, and winners (Wikipedia)", "accessed": "2026-12-08" }
+    ],
+    "verification": { "method": "Winners table cross-checked row by row against source (1988–2026)", "date": "2026-12-08", "by": "content-team" },
+    "answers": [
+      { "name": "Hacksaw Jim Duggan", "aliases": ["Jim Duggan", "Hacksaw", "Hacksaw Duggan"], "wiki": "Jim Duggan", "est": "main-eventer" },
+      { "name": "Big John Studd", "aliases": ["John Studd"], "wiki": "Big John Studd", "est": "hall-of-famer" },
+      { "name": "Hulk Hogan", "aliases": ["Hogan", "Hollywood Hogan", "Terry Bollea", "Hulkster"], "wiki": "Hulk Hogan", "est": "undercard" },
+      { "name": "Ric Flair", "aliases": ["Nature Boy", "Ric Flare", "Rick Flair"], "wiki": "Ric Flair", "est": "midcarder" },
+      { "name": "Yokozuna", "aliases": ["Yokozona"], "wiki": "Yokozuna (wrestler)", "est": "world-champion" },
+      { "name": "Bret Hart", "aliases": ["Bret Hitman Hart", "Bret The Hitman Hart", "The Hitman", "Brett Hart"], "wiki": "Bret Hart", "est": "main-eventer" },
+      { "name": "Lex Luger", "aliases": ["Lex Lugar", "The Narcissist"], "wiki": "Lex Luger", "est": "world-champion" },
+      { "name": "Shawn Michaels", "aliases": ["HBK", "Heartbreak Kid", "Shawn Micheals"], "wiki": "Shawn Michaels", "est": "midcarder" },
+      { "name": "Stone Cold Steve Austin", "aliases": ["Steve Austin", "Stone Cold", "Steve Williams"], "wiki": "Stone Cold Steve Austin", "est": "jobber" },
+      { "name": "Vince McMahon", "aliases": ["Mr. McMahon", "Vince McMahan", "Vince MacMahon"], "wiki": "Vince McMahon", "est": "world-champion" },
+      { "name": "The Rock", "aliases": ["Rock", "Dwayne Johnson", "Dwayne The Rock Johnson", "Rocky Maivia"], "wiki": "Dwayne Johnson", "est": "undercard" },
+      { "name": "Triple H", "aliases": ["HHH", "Hunter Hearst Helmsley", "Paul Levesque", "Tripple H"], "wiki": "Triple H", "est": "undercard" },
+      { "name": "Brock Lesnar", "aliases": ["Lesnar", "Brock Lesner"], "wiki": "Brock Lesnar", "est": "undercard" },
+      { "name": "Chris Benoit", "aliases": ["Benoit"], "wiki": "Chris Benoit", "est": "main-eventer" },
+      { "name": "Batista", "aliases": ["Dave Batista", "Dave Bautista", "Bautista"], "wiki": "Dave Bautista", "est": "midcarder" },
+      { "name": "Rey Mysterio", "aliases": ["Rey Misterio", "Rey Mysterio Jr", "Rey Misterio Jr"], "wiki": "Rey Mysterio", "est": "main-eventer" },
+      { "name": "The Undertaker", "aliases": ["Undertaker", "Taker", "Mark Calaway", "Deadman", "Under Taker"], "wiki": "The Undertaker", "est": "midcarder" },
+      { "name": "John Cena", "aliases": ["Cena", "Jon Cena"], "wiki": "John Cena", "est": "jobber" },
+      { "name": "Randy Orton", "aliases": ["Orton", "Randy Ortan"], "wiki": "Randy Orton", "est": "undercard" },
+      { "name": "Edge", "aliases": ["Adam Copeland", "Rated R Superstar"], "wiki": "Edge (wrestler)", "est": "midcarder" },
+      { "name": "Alberto Del Rio", "aliases": ["Alberto Delrio", "Del Rio", "Alberto El Patron"], "wiki": "Alberto Del Rio", "est": "hall-of-famer" },
+      { "name": "Sheamus", "aliases": ["Shaemus", "Sheamous"], "wiki": "Sheamus", "est": "world-champion" },
+      { "name": "Roman Reigns", "aliases": ["Reigns", "Roman Reins", "Tribal Chief"], "wiki": "Roman Reigns", "est": "undercard" },
+      { "name": "Shinsuke Nakamura", "aliases": ["Nakamura", "Shinsuke"], "wiki": "Shinsuke Nakamura", "est": "world-champion" },
+      { "name": "Seth Rollins", "aliases": ["Seth Freakin Rollins", "Rollins", "Tyler Black"], "wiki": "Seth Rollins", "est": "main-eventer" },
+      { "name": "Drew McIntyre", "aliases": ["Drew Mcintyre", "Drew Galloway", "Drew MacIntyre"], "wiki": "Drew McIntyre", "est": "world-champion" },
+      { "name": "Cody Rhodes", "aliases": ["Cody", "American Nightmare", "Stardust"], "wiki": "Cody Rhodes", "est": "midcarder" },
+      { "name": "Jey Uso", "aliases": ["Main Event Jey Uso", "Yeet"], "wiki": "Jey Uso", "est": "world-champion" }
+    ]
+  }
+]

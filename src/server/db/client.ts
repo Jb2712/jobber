@@ -1,0 +1,131 @@
+/**
+ * Database access.
+ *
+ * Production: PostgreSQL (e.g. Supabase) through `pg`, configured with DATABASE_URL.
+ *   Use Supabase's transaction pooler URL (port 6543) on serverless hosts.
+ * Local dev & tests: PGlite — real Postgres compiled to WASM, persisted in .data/pglite
+ *   (or in memory when PGLITE_DIR=memory://). Same SQL, no external services.
+ */
+import { MIGRATIONS } from './migrations';
+
+export interface QueryResult<T> {
+  rows: T[];
+  rowCount: number;
+}
+
+export interface Db {
+  query<T = Record<string, unknown>>(sql: string, params?: unknown[]): Promise<QueryResult<T>>;
+  tx<T>(fn: (db: Db) => Promise<T>): Promise<T>;
+  kind: 'pg' | 'pglite';
+}
+
+type Global = typeof globalThis & { __jobberDb?: Promise<Db> };
+const g = globalThis as Global;
+
+async function createPg(url: string): Promise<Db> {
+  const { Pool } = await import('pg');
+  const pool = new Pool({
+    connectionString: url,
+    max: Number(process.env.DATABASE_POOL_MAX || 5),
+    ssl: /localhost|127\.0\.0\.1/.test(url) || process.env.DATABASE_SSL === 'false' ? undefined : { rejectUnauthorized: false },
+  });
+  const wrap = (q: { query: (s: string, p?: unknown[]) => Promise<{ rows: unknown[]; rowCount: number | null }> }): Db['query'] =>
+    (async (sql: string, params?: unknown[]) => {
+      const r = await q.query(sql, params);
+      return { rows: r.rows, rowCount: r.rowCount ?? 0 };
+    }) as Db['query'];
+  const db: Db = {
+    kind: 'pg',
+    query: wrap(pool),
+    async tx(fn) {
+      const client = await pool.connect();
+      try {
+        await client.query('begin');
+        const inner: Db = { kind: 'pg', query: wrap(client), tx: (f) => f(inner) };
+        const out = await fn(inner);
+        await client.query('commit');
+        return out;
+      } catch (e) {
+        await client.query('rollback').catch(() => {});
+        throw e;
+      } finally {
+        client.release();
+      }
+    },
+  };
+  return db;
+}
+
+async function createPglite(dir: string): Promise<Db> {
+  const { PGlite } = await import('@electric-sql/pglite');
+  if (!dir.startsWith('memory://')) {
+    const fs = await import('node:fs');
+    fs.mkdirSync(dir, { recursive: true });
+  }
+  const pg = new PGlite(dir);
+  await pg.waitReady;
+  type Q = { query: (s: string, p?: unknown[]) => Promise<{ rows: unknown[]; affectedRows?: number }> };
+  const wrap = (q: Q): Db['query'] =>
+    (async (sql: string, params?: unknown[]) => {
+      const r = await q.query(sql, params);
+      return { rows: r.rows, rowCount: r.affectedRows ?? r.rows.length };
+    }) as Db['query'];
+  const db: Db = {
+    kind: 'pglite',
+    query: wrap(pg as unknown as Q),
+    tx(fn) {
+      return pg.transaction(async (t) => {
+        const inner: Db = { kind: 'pglite', query: wrap(t as unknown as Q), tx: (f) => f(inner) };
+        return fn(inner);
+      });
+    },
+  };
+  // PGlite needs multi-statement migrations through exec().
+  (db as Db & { exec?: (s: string) => Promise<unknown> }).exec = (s: string) => pg.exec(s);
+  return db;
+}
+
+export async function migrate(db: Db): Promise<string[]> {
+  await db.query(`create table if not exists schema_migrations (id text primary key, applied_at timestamptz not null default now())`);
+  const done = new Set((await db.query<{ id: string }>('select id from schema_migrations')).rows.map((r) => r.id));
+  const applied: string[] = [];
+  for (const m of MIGRATIONS) {
+    if (done.has(m.id)) continue;
+    const exec = (db as Db & { exec?: (s: string) => Promise<unknown> }).exec;
+    if (exec) await exec(m.sql);
+    else await db.query(m.sql);
+    await db.query('insert into schema_migrations(id) values ($1)', [m.id]);
+    applied.push(m.id);
+  }
+  return applied;
+}
+
+export function createDb(): Promise<Db> {
+  const url = process.env.DATABASE_URL;
+  if (url) return createPg(url);
+  return createPglite(process.env.PGLITE_DIR || `${process.cwd()}/.data/pglite`);
+}
+
+/** Process-wide database handle; migrates (and seeds a local DB) on first use. */
+export function getDb(): Promise<Db> {
+  if (!g.__jobberDb) {
+    g.__jobberDb = (async () => {
+      const db = await createDb();
+      if (db.kind === 'pglite' || process.env.MIGRATE_ON_START === 'true') await migrate(db);
+      if (db.kind === 'pglite' && process.env.AUTO_SEED !== 'false') {
+        const { autoSeedIfEmpty } = await import('../services/seed');
+        await autoSeedIfEmpty(db);
+      }
+      return db;
+    })();
+    g.__jobberDb.catch(() => {
+      g.__jobberDb = undefined;
+    });
+  }
+  return g.__jobberDb;
+}
+
+/** For tests: replace the global handle. */
+export function setDb(db: Db | undefined) {
+  g.__jobberDb = db ? Promise.resolve(db) : undefined;
+}
