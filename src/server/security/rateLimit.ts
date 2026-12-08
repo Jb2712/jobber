@@ -7,7 +7,7 @@ import type { Db } from '../db/client';
  */
 type Bucket = number[];
 const g = globalThis as typeof globalThis & { __jobberRl?: Map<string, Bucket> };
-const buckets = (g.__jobberRl ??= new Map());
+const buckets: Map<string, number[]> = (g.__jobberRl ??= new Map());
 
 export function rateLimit(key: string, limit: number, windowMs: number): boolean {
   if (process.env.DISABLE_RATE_LIMIT === 'true') return true;
