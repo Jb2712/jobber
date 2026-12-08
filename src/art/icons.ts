@@ -33,8 +33,9 @@ export type IconMap = string[];
 /* ---------- tier icons (9×9, monochrome "x" = currentColor) ---------- */
 export const TIER_ICONS: Record<string, IconMap> = {
   x: ['x.......x', '.x.....x.', '..x...x..', '...x.x...', '....x....', '...x.x...', '..x...x..', '.x.....x.', 'x.......x'],
-  bar1: ['.........', '.........', '.........', '.........', '.........', '.........', '.xx......', '.xx......', '.xx......'],
-  bar2: ['.........', '.........', '.........', '.........', '....xx...', '....xx...', '.xx.xx...', '.xx.xx...', '.xx.xx...'],
+  // Signal-meter bars: 'o' pixels are the unfilled bars, drawn faintly.
+  bar1: ['.........', '.......oo', '.......oo', '....oo.oo', '....oo.oo', '.xx.oo.oo', '.xx.oo.oo', '.xx.oo.oo', '.xx.oo.oo'],
+  bar2: ['.........', '.......oo', '.......oo', '....xx.oo', '....xx.oo', '.xx.xx.oo', '.xx.xx.oo', '.xx.xx.oo', '.xx.xx.oo'],
   bar3: ['.........', '.......xx', '.......xx', '....xx.xx', '....xx.xx', '.xx.xx.xx', '.xx.xx.xx', '.xx.xx.xx', '.xx.xx.xx'],
   star: ['....x....', '....x....', '...xxx...', 'xxxxxxxxx', '.xxxxxxx.', '..xxxxx..', '..xx.xx..', '.xx...xx.', '.x.....x.'],
   belt: ['.........', '..xxxxx..', '.xx...xx.', 'xx.xxx.xx', 'xx.x.x.xx', 'xx.xxx.xx', '.xx...xx.', '..xxxxx..', '.........'],

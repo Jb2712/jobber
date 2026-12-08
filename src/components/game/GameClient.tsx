@@ -2,7 +2,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ArenaCanvas, type Burst } from '@/components/arena/ArenaCanvas';
-import { Belt, Icon, TierChip } from '@/components/ui/PixelIcon';
+import { Belt, Icon, TierChip, TierIcon } from '@/components/ui/PixelIcon';
+import { shareText, drawShareCard, type ShareInput } from '@/game/share';
 import { Countdown } from '@/components/site/Countdown';
 import { api, ApiError } from '@/lib/api';
 import { sfx } from '@/lib/sound';
@@ -442,50 +443,46 @@ function OutcomePanel({ outcome, last, onNext }: { outcome: NonNullable<Outcome>
   );
 }
 
-function shareText(r: ResultsDTO) {
-  const m = milestoneFor(r.score);
-  const head = r.show.number ? `${BRAND.name} #${padShowNumber(r.show.number)}` : `${BRAND.name} Dark Match`;
-  const squares = r.questions.map((q) => (q.status === 'correct' ? TIER_BY_KEY[q.tier].square : TIER_BY_KEY.botch.square)).join('');
-  return `${head}\n${r.score === MAX_SCORE ? 'PERFECT SHOW' : m.rank.toUpperCase()}\nScore: ${r.score}/${MAX_SCORE}\n${squares}\n${BRAND.url}`;
+function shareInput(r: ResultsDTO): ShareInput {
+  const number = r.show.number ? padShowNumber(r.show.number) : null;
+  return {
+    head: number ? `${BRAND.name} #${number}` : `${BRAND.name} Dark Match`,
+    label: number ? `Show #${number}` : 'Dark Match',
+    score: r.score,
+    matches: r.questions.map((q) => ({ tier: q.status === 'correct' ? q.tier : 'botch', points: q.status === 'correct' ? q.points : 0 })),
+    url: BRAND.url,
+  };
 }
 
-function drawShareImage(r: ResultsDTO): string {
+function drawShareImage(input: ShareInput): HTMLCanvasElement {
   const c = document.createElement('canvas');
   c.width = 1080;
   c.height = 1080;
-  const g = c.getContext('2d')!;
-  g.fillStyle = '#14141A';
-  g.fillRect(0, 0, 1080, 1080);
-  g.fillStyle = '#B52B38';
-  g.fillRect(0, 0, 1080, 24);
-  g.fillRect(0, 1056, 1080, 24);
-  const display = getComputedStyle(document.body).getPropertyValue('--font-barlow') || 'sans-serif';
-  g.fillStyle = '#F3EBDD';
-  g.textAlign = 'center';
-  g.font = `italic 800 190px ${display}, sans-serif`;
-  g.fillText(BRAND.name, 540, 250);
-  g.fillStyle = '#E3B95C';
-  g.font = `700 56px ${display}, sans-serif`;
-  g.fillText(r.show.number ? `SHOW #${padShowNumber(r.show.number)}` : 'DARK MATCH', 540, 340);
-  g.fillStyle = '#F3EBDD';
-  g.font = `italic 800 110px ${display}, sans-serif`;
-  g.fillText(r.score === MAX_SCORE ? 'PERFECT SHOW' : milestoneFor(r.score).rank.toUpperCase(), 540, 520);
-  g.font = `700 80px ${display}, sans-serif`;
-  g.fillText(`${r.score} / ${MAX_SCORE}`, 540, 640);
-  const size = 104;
-  const gap = 18;
-  const x0 = 540 - (r.questions.length * (size + gap) - gap) / 2;
-  r.questions.forEach((q, i) => {
-    const t = TIER_BY_KEY[q.status === 'correct' ? q.tier : 'botch'];
-    g.fillStyle = '#000';
-    g.fillRect(x0 + i * (size + gap) + 8, 728, size, size);
-    g.fillStyle = t.color;
-    g.fillRect(x0 + i * (size + gap), 720, size, size);
+  const css = getComputedStyle(document.body);
+  drawShareCard(c.getContext('2d')!, input, {
+    display: css.getPropertyValue('--font-barlow').trim() || 'sans-serif',
+    pixel: css.getPropertyValue('--font-silkscreen').trim() || 'monospace',
   });
-  g.fillStyle = '#C9C1B2';
-  g.font = `600 44px ${display}, sans-serif`;
-  g.fillText('EARN YOUR MAIN EVENT', 540, 960);
-  return c.toDataURL('image/png');
+  return c;
+}
+
+/** One pixel tile per match: tier colour + tier icon + points (replaces the emoji grid). */
+function ResultTiles({ input }: { input: ShareInput }) {
+  return (
+    <ol className="mx-auto mt-4 mb-1 flex max-w-[430px] justify-center gap-2" aria-label="Your card">
+      {input.matches.map((mt, i) => {
+        const t = TIER_BY_KEY[mt.tier];
+        return (
+          <li key={i} className="flex max-w-[54px] flex-1 flex-col items-center gap-1.5" aria-label={`Match ${i + 1}: ${t.pick}${mt.points ? `, ${mt.points} points` : ''}`}>
+            <span className="grid aspect-square w-full place-items-center border-[3px] border-black shadow-[3px_3px_0_#000]" style={{ background: t.color, color: t.ink }}>
+              <TierIcon tier={mt.tier} size={22} />
+            </span>
+            <span className="font-pixel text-[11px] text-cream-dim">{mt.points ? `+${mt.points}` : '-'}</span>
+          </li>
+        );
+      })}
+    </ol>
+  );
 }
 
 function Results({ results: r }: { results: ResultsDTO }) {
@@ -493,7 +490,8 @@ function Results({ results: r }: { results: ResultsDTO }) {
   const [copied, setCopied] = useState(false);
   const [open, setOpen] = useState<number | null>(null);
   const perfect = r.score === MAX_SCORE;
-  const text = shareText(r);
+  const input = shareInput(r);
+  const text = shareText(input);
   const beltTier = perfect ? 'hall-of-famer' : (['jobber', 'undercard', 'midcarder', 'main-eventer', 'world-champion'] as const)[milestoneIndex(r.score)];
 
   return (
@@ -540,7 +538,7 @@ function Results({ results: r }: { results: ResultsDTO }) {
               className="btn btn-ghost"
               onClick={() => {
                 const a = document.createElement('a');
-                a.href = drawShareImage(r);
+                a.href = drawShareImage(input).toDataURL('image/png');
                 a.download = `jobber-${r.show.number ?? 'dark-match'}.png`;
                 a.click();
               }}
@@ -548,7 +546,7 @@ function Results({ results: r }: { results: ResultsDTO }) {
               <Icon name="download" size={16} /> Image
             </button>
           </div>
-          <pre className="mx-auto mt-4 inline-block bg-ink-3 px-4 py-2 text-left font-sans text-sm whitespace-pre-wrap text-cream-dim">{text}</pre>
+          <ResultTiles input={input} />
           {r.mode === 'daily' && (
             <p className="mt-4 text-sm text-cream-dim">
               Next show in <Countdown className="text-cream" />

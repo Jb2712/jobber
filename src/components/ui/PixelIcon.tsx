@@ -1,13 +1,14 @@
 import { TIER_ICONS, UI_ICONS, BADGES, BELT_MAP, BELT_PALETTES, ICON_COLORS, runs, beltColor } from '@/art/icons';
 import { TIER_BY_KEY, type TierKey } from '@/game/config';
 
-function Svg({ map, color, size, label, className }: { map: string[]; color: (ch: string) => string | undefined; size: number; label?: string; className?: string }) {
+/** `ghost`: pixels with this character are drawn at 30% opacity (e.g. the unfilled bars of a meter). */
+function Svg({ map, color, size, label, className, ghost }: { map: string[]; color: (ch: string) => string | undefined; size: number; label?: string; className?: string; ghost?: string }) {
   const w = map[0].length;
   const h = map.length;
   return (
     <svg viewBox={`0 0 ${w} ${h}`} width={(size * w) / Math.max(w, h)} height={(size * h) / Math.max(w, h)} shapeRendering="crispEdges" className={className} role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : true}>
       {runs(map, color).map((r, i) => (
-        <rect key={i} x={r.x} y={r.y} width={r.w} height={1} fill={r.color} />
+        <rect key={i} x={r.x} y={r.y} width={r.w} height={1} fill={r.color} fillOpacity={ghost && map[r.y][r.x] === ghost ? 0.3 : undefined} />
       ))}
     </svg>
   );
@@ -21,7 +22,7 @@ export function Icon({ name, size = 18, label, className }: { name: string; size
 }
 
 export function TierIcon({ tier, size = 14 }: { tier: TierKey; size?: number }) {
-  return <Svg map={TIER_ICONS[TIER_BY_KEY[tier].icon]} size={size} color={(ch) => (ch === 'x' ? 'currentColor' : undefined)} />;
+  return <Svg map={TIER_ICONS[TIER_BY_KEY[tier].icon]} size={size} ghost="o" color={(ch) => (ch === 'x' || ch === 'o' ? 'currentColor' : undefined)} />;
 }
 
 /** Tier chip: colour + icon + text, never colour alone. */

@@ -1,6 +1,7 @@
 import { ArenaScene } from '../../src/art/scene';
 import { browserFactory, type Ctx } from '../../src/art/pixel';
 import { buildMatchIndex, matchAnswer, type NameSet } from '../../src/game/matcher';
+import { shareText, drawShareCard, iconSvg, tierIconMap, type ShareInput } from '../../src/game/share';
 import { MILESTONES, MAX_SCORE, TIER_BY_KEY, milestoneFor, milestoneIndex, stageProgress, type TierKey } from '../../src/game/config';
 
 type Q = { difficulty: number; text: string; scope: string; category: string; explanation: string; answers: { key: string; name: string; tier: TierKey }[]; sets: NameSet[] };
@@ -86,16 +87,37 @@ function outcome(status: string, tier: TierKey, points: number, answer: string |
 
 function final() {
   qi = 7; const m = milestoneFor(score); pose = score >= 450 ? 'celebrate' : 'taunt'; hud();
-  const squares = results.map((r) => TIER_BY_KEY[r.status === 'correct' ? r.tier : 'botch'].square).join('');
-  const share = `JOBBER #001\n${score === MAX_SCORE ? 'PERFECT SHOW' : m.rank.toUpperCase()}\nScore: ${score}/${MAX_SCORE}\n${squares}`;
+  const input: ShareInput = { head: 'JOBBER Demo Show', label: 'Demo show', score, matches: results.map((r) => ({ tier: r.status === 'correct' ? r.tier : 'botch', points: r.points })) };
+  const share = shareText(input);
+  const tiles = input.matches.map((mt, i) => { const t = TIER_BY_KEY[mt.tier];
+    return `<li class="tile" aria-label="Match ${i + 1}: ${t.pick}${mt.points ? `, ${mt.points} points` : ''}"><span class="tb" style="background:${t.color}">${iconSvg(tierIconMap(mt.tier), t.ink, 24)}</span><span class="tp">${mt.points ? `+${mt.points}` : '-'}</span></li>`; }).join('');
   panel.innerHTML = `<section class="rise"><div class="slab center"><div class="banner"><p class="kick cream">Demo show</p><h2 class="poster big">${score === MAX_SCORE ? 'Perfect Show' : m.rank}</h2></div>
-  <p class="poster huge gold">${score}<span class="dim small"> / ${MAX_SCORE}</span></p><pre>${esc(share)}</pre><p><button class="btn cream" id="cp">Copy result</button> <button class="btn ghost" id="again">Play again</button></p></div>
+  <p class="poster huge gold">${score}<span class="dim small"> / ${MAX_SCORE}</span></p><ol class="tiles">${tiles}</ol>
+  <p class="btns"><button class="btn red" id="sh">Share image</button> <button class="btn cream" id="cp">Copy text</button> <button class="btn ghost" id="again">Play again</button></p></div>
   <h3 class="poster mid">The card</h3><ol class="list">${DEMO.questions.map((q, i) => { const r = results[i]; const t = TIER_BY_KEY[r.status === 'correct' ? r.tier : 'botch'];
     return `<li class="slab"><details><summary><b>${esc(q.text)}</b><span class="chip" style="background:${t.color};color:${t.ink}">${t.name} +${r.points}</span><br><span class="dim">${r.answer ? `You said <b>${esc(r.answer)}</b>` : r.status === 'skipped' ? 'Skipped' : 'Time ran out'}</span></summary>
     <p class="dim">${esc(q.explanation)}</p><ul class="ans">${[...q.answers].sort((a, b) => TIER_BY_KEY[b.tier].points - TIER_BY_KEY[a.tier].points || a.name.localeCompare(b.name)).map((a) => `<li><span>${esc(a.name)}</span><span class="chip" style="background:${TIER_BY_KEY[a.tier].color};color:${TIER_BY_KEY[a.tier].ink}">${TIER_BY_KEY[a.tier].name}</span></li>`).join('')}</ul></details></li>`; }).join('')}</ol>
   <p class="dim small">Rarity tiers are editor estimates. Tap a question to see every accepted answer.</p></section>`;
-  $('#cp').onclick = () => navigator.clipboard.writeText(share).then(() => ($('#cp').textContent = 'Copied'), () => {});
+  $('#cp').onclick = () => navigator.clipboard.writeText(share).then(() => ($('#cp').textContent = 'Copied'), () => ($('#cp').textContent = 'Copy blocked'));
+  $('#sh').onclick = async () => {
+    const c = document.createElement('canvas'); c.width = c.height = 1080;
+    await document.fonts.ready;
+    drawShareCard(c.getContext('2d')!, input, { display: 'Barlow', pixel: 'Pix' });
+    const blob: Blob | null = await new Promise((res) => c.toBlob(res, 'image/png'));
+    const file = blob && new File([blob], 'jobber-result.png', { type: 'image/png' });
+    if (file && navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file], text: share }); return; } catch (e) { if ((e as Error).name === 'AbortError') return; } }
+    showImage(c.toDataURL('image/png'));
+  };
   $('#again').onclick = () => { deal(); score = 0; qi = 0; results.length = 0; intro(); hud(); };
+}
+
+/** Fallback when the share sheet is unavailable (e.g. inside an embedded frame): show the card to save by hand. */
+function showImage(src: string) {
+  const d = document.createElement('div'); d.className = 'modal'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Result image');
+  d.innerHTML = `<div class="slab center"><img src="${src}" alt="JOBBER result card"><p class="dim small">Press and hold (or right-click) the image to save it.</p><button class="btn cream" id="mx">Close</button></div>`;
+  document.body.append(d); const close = () => d.remove();
+  (d.querySelector('#mx') as HTMLElement).onclick = close; d.onclick = (e) => { if (e.target === d) close(); };
+  (d.querySelector('#mx') as HTMLElement).focus();
 }
 
 hud(); intro();
