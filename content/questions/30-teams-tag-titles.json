@@ -1,0 +1,518 @@
+[
+  {
+    "id": "tag-titles-world-tag-1980s",
+    "text": "Name a team that won the WWF World Tag Team Championship during the 1980s.",
+    "scope": "Reigns that began 1980–1989 (WWF/World Tag Team title, per WWE.com). Name the team or pairing, not one wrestler.",
+    "explanation": "Every team or pairing whose reign began between 1980 and 1989, as listed in WWE.com's World Tag Team Championship history: from the Wild Samoans and Bob Backlund & Pedro Morales (whose 1980 reign lasted under a day) through the British Bulldogs, Hart Foundation, Strike Force, Demolition, the Brain Busters and Andre the Giant & Haku. Ivan Putski & Tito Santana don't count — they won in 1979.",
+    "category": "tag-teams",
+    "themes": [
+      "factions",
+      "championships"
+    ],
+    "difficulty": 2,
+    "cutoff": null,
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.wwe.com/titlehistory/world-tag-team-championship",
+        "title": "World Tag Team Championship (1971–2010) title history — WWE.com",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "verification": {
+      "method": "1980–1989 reigns of the WWE.com title history extracted and cross-checked row by row; 24 reigns, 17 distinct teams",
+      "date": "2026-12-08",
+      "by": "research-agent"
+    },
+    "answers": [
+      {"name": "The British Bulldogs", "aliases": ["British Bulldogs"], "wiki": "The British Bulldogs", "est": "jobber"},
+      {"name": "The Hart Foundation", "aliases": ["Hart Foundation"], "wiki": "The Hart Foundation", "est": "jobber"},
+      {"name": "Demolition", "aliases": [], "wiki": "Demolition (professional wrestling)", "est": "undercard"},
+      {"name": "Strike Force", "aliases": [], "wiki": "Strike Force (professional wrestling)", "est": "undercard"},
+      {"name": "The Iron Sheik & Nikolai Volkoff", "aliases": ["Nikolai Volkoff & The Iron Sheik", "Iron Sheik & Nikolai Volkoff", "Nikolai Volkoff & Iron Sheik"], "key": "pair-nikolai-volkoff-the-iron-sheik", "est": "undercard"},
+      {"name": "The Brain Busters", "aliases": ["Brain Busters"], "wiki": "The Brain Busters", "est": "midcarder"},
+      {"name": "Brutus Beefcake & Greg Valentine", "aliases": ["Greg Valentine & Brutus Beefcake", "The Dream Team", "Brutus Beefcake & Greg The Hammer Valentine"], "key": "pair-brutus-beefcake-greg-valentine", "est": "midcarder"},
+      {"name": "The Wild Samoans", "aliases": ["The Samoans", "Wild Samoans"], "wiki": "The Wild Samoans", "est": "midcarder"},
+      {"name": "Mike Rotundo & Barry Windham", "aliases": ["Barry Windham & Mike Rotundo", "Mike Rotunda & Barry Windham", "Barry Windham & Mike Rotunda", "The U.S. Express", "US Express"], "key": "pair-barry-windham-mike-rotundo", "est": "main-eventer"},
+      {"name": "Andre the Giant & Haku", "aliases": ["Haku & Andre the Giant", "Andre & Haku", "Haku & Andre", "The Colossal Connection", "Colossal Connection"], "key": "pair-andre-the-giant-haku", "est": "main-eventer"},
+      {"name": "Tony Atlas & Rocky Johnson", "aliases": ["Rocky Johnson & Tony Atlas"], "key": "pair-rocky-johnson-tony-atlas", "est": "main-eventer"},
+      {"name": "Adrian Adonis & Dick Murdoch", "aliases": ["Dick Murdoch & Adrian Adonis", "North-South Connection"], "key": "pair-adrian-adonis-dick-murdoch", "est": "world-champion"},
+      {"name": "Mr. Fuji & Mr. Saito", "aliases": ["Mr. Saito & Mr. Fuji", "Mr. Fuji & Masa Saito", "Masa Saito & Mr. Fuji", "Mister Fuji & Mr. Saito", "Mr. Saito & Mister Fuji", "Mister Fuji & Masa Saito", "Masa Saito & Mister Fuji"], "key": "pair-mr-fuji-mr-saito", "est": "world-champion"},
+      {"name": "The Moondogs", "aliases": ["Moondogs"], "wiki": "The Moondogs", "est": "world-champion"},
+      {"name": "Tony Garea & Rick Martel", "aliases": ["Rick Martel & Tony Garea"], "key": "pair-rick-martel-tony-garea", "est": "hall-of-famer"},
+      {"name": "Jules & Chief Jay Strongbow", "aliases": ["Jules Strongbow & Chief Jay Strongbow", "Chief Jay Strongbow & Jules Strongbow", "Jules Strongbow & Jay Strongbow", "Jay Strongbow & Jules Strongbow", "Chief Jay Strongbow & Jules", "Jules & Jay Strongbow", "Jay Strongbow & Jules", "The Strongbows", "Strongbows"], "key": "pair-chief-jay-strongbow-jules-strongbow", "est": "hall-of-famer"},
+      {"name": "Bob Backlund & Pedro Morales", "aliases": ["Pedro Morales & Bob Backlund"], "key": "pair-bob-backlund-pedro-morales", "est": "hall-of-famer"}
+    ]
+  },
+  {
+    "id": "tag-titles-world-tag-1990s",
+    "text": "Name a team that won the WWF World Tag Team Championship during the 1990s.",
+    "scope": "Reigns that began 1990–1999 (WWF World Tag Team title, per WWE.com). Name the team or pairing, not one wrestler.",
+    "explanation": "Every team or pairing whose reign began between 1990 and 1999 in WWE.com's World Tag Team Championship history — 55 reigns by 34 different teams, from Demolition (WrestleMania VI) to the New Age Outlaws, plus one-off pairings like Mankind & Al Snow, Crash & Hardcore Holly and Big Boss Man & Ken Shamrock. Andre the Giant & Haku don't count: their reign began in December 1989.",
+    "category": "tag-teams",
+    "themes": [
+      "factions",
+      "championships",
+      "attitude-era"
+    ],
+    "difficulty": 1,
+    "cutoff": null,
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.wwe.com/titlehistory/world-tag-team-championship",
+        "title": "World Tag Team Championship (1971–2010) title history — WWE.com",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "verification": {
+      "method": "1990–1999 reigns of the WWE.com title history extracted and cross-checked row by row; 55 reigns, 34 distinct teams",
+      "date": "2026-12-08",
+      "by": "research-agent"
+    },
+    "answers": [
+      {"name": "The Hart Foundation", "aliases": ["Hart Foundation"], "wiki": "The Hart Foundation", "est": "jobber"},
+      {"name": "The Legion of Doom", "aliases": ["Legion of Doom", "Road Warriors", "LOD"], "wiki": "The Road Warriors", "est": "jobber"},
+      {"name": "New Age Outlaws", "aliases": ["NAO"], "wiki": "New Age Outlaws", "est": "jobber"},
+      {"name": "The Hardy Boyz", "aliases": ["Hardy Boys", "The Hardys"], "wiki": "The Hardy Boyz", "est": "jobber"},
+      {"name": "Demolition", "aliases": [], "wiki": "Demolition (professional wrestling)", "est": "undercard"},
+      {"name": "Rock 'n' Sock Connection", "aliases": ["Rock n Sock Connection", "Rock and Sock Connection", "Mankind & The Rock", "The Rock & Mankind", "Mankind & Rock", "Rock & Mankind"], "wiki": "Rock 'n' Sock Connection", "est": "undercard"},
+      {"name": "The Nasty Boys", "aliases": ["Nasty Boys"], "wiki": "The Nasty Boys", "est": "undercard"},
+      {"name": "Kane & X-Pac", "aliases": ["X-Pac & Kane"], "key": "pair-kane-x-pac", "est": "undercard"},
+      {"name": "Money Inc.", "aliases": ["Money Incorporated"], "wiki": "Money Inc.", "est": "undercard"},
+      {"name": "The Steiner Brothers", "aliases": ["The Steiners", "Steiner Brothers"], "wiki": "The Steiner Brothers", "est": "undercard"},
+      {"name": "The Smoking Gunns", "aliases": ["The Smokin' Gunns", "Smokin Gunns", "Smoking Guns"], "wiki": "The Smoking Gunns", "est": "midcarder"},
+      {"name": "The Acolytes", "aliases": ["Acolytes", "APA", "Acolytes Protection Agency"], "wiki": "The Acolytes Protection Agency", "est": "midcarder"},
+      {"name": "Kane & Mankind", "aliases": ["Mankind & Kane", "Kane & Mick Foley", "Mick Foley & Kane"], "key": "pair-kane-mankind", "est": "midcarder"},
+      {"name": "The Headshrinkers", "aliases": ["Headshrinkers"], "wiki": "The Headshrinkers", "est": "midcarder"},
+      {"name": "Diesel & Shawn Michaels", "aliases": ["Shawn Michaels & Diesel", "Diesel & HBK", "HBK & Diesel", "Kevin Nash & Shawn Michaels", "Shawn Michaels & Kevin Nash", "Kevin Nash & HBK", "HBK & Kevin Nash", "Two Dudes with Attitudes"], "key": "pair-diesel-shawn-michaels", "est": "midcarder"},
+      {"name": "Stone Cold & Shawn Michaels", "aliases": ["Shawn Michaels & Stone Cold", "Stone Cold & HBK", "HBK & Stone Cold", "Steve Austin & Shawn Michaels", "Shawn Michaels & Steve Austin", "Steve Austin & HBK", "HBK & Steve Austin", "Stone Cold Steve Austin & Shawn Michaels", "Shawn Michaels & Stone Cold Steve Austin", "Stone Cold Steve Austin & HBK", "HBK & Stone Cold Steve Austin"], "key": "pair-shawn-michaels-stone-cold", "est": "midcarder"},
+      {"name": "The Natural Disasters", "aliases": ["Natural Disasters"], "wiki": "The Natural Disasters", "est": "midcarder"},
+      {"name": "The Quebecers", "aliases": ["Quebecers"], "wiki": "The Quebecers", "est": "main-eventer"},
+      {"name": "Owen Hart & Davey Boy Smith", "aliases": ["Davey Boy Smith & Owen Hart", "Owen Hart & British Bulldog", "British Bulldog & Owen Hart", "Owen Hart & The British Bulldog", "The British Bulldog & Owen Hart"], "key": "pair-davey-boy-smith-owen-hart", "est": "main-eventer"},
+      {"name": "Cactus Jack & Chainsaw Charlie", "aliases": ["Chainsaw Charlie & Cactus Jack", "Cactus Jack & Terry Funk", "Terry Funk & Cactus Jack"], "key": "pair-cactus-jack-chainsaw-charlie", "est": "main-eventer"},
+      {"name": "Stone Cold & Undertaker", "aliases": ["Undertaker & Stone Cold", "Stone Cold & The Undertaker", "The Undertaker & Stone Cold", "Steve Austin & Undertaker", "Undertaker & Steve Austin", "Steve Austin & The Undertaker", "The Undertaker & Steve Austin", "Stone Cold Steve Austin & Undertaker", "Undertaker & Stone Cold Steve Austin", "Stone Cold Steve Austin & The Undertaker", "The Undertaker & Stone Cold Steve Austin"], "key": "pair-stone-cold-undertaker", "est": "main-eventer"},
+      {"name": "Owen Hart & Jeff Jarrett", "aliases": ["Jeff Jarrett & Owen Hart"], "key": "pair-jeff-jarrett-owen-hart", "est": "main-eventer"},
+      {"name": "The Godwinns", "aliases": ["Godwinns", "Godwins"], "wiki": "The Godwinns", "est": "main-eventer"},
+      {"name": "The Headbangers", "aliases": ["Headbangers"], "wiki": "The Headbangers", "est": "main-eventer"},
+      {"name": "Men on a Mission", "aliases": [], "wiki": "Men on a Mission", "est": "world-champion"},
+      {"name": "Owen Hart & Yokozuna", "aliases": ["Yokozuna & Owen Hart"], "key": "pair-owen-hart-yokozuna", "est": "world-champion"},
+      {"name": "Stone Cold & Dude Love", "aliases": ["Dude Love & Stone Cold", "Steve Austin & Dude Love", "Dude Love & Steve Austin", "Stone Cold Steve Austin & Dude Love", "Dude Love & Stone Cold Steve Austin"], "key": "pair-dude-love-stone-cold", "est": "world-champion"},
+      {"name": "Undertaker & Big Show", "aliases": ["Big Show & Undertaker", "Undertaker & The Big Show", "The Big Show & Undertaker", "The Undertaker & Big Show", "Big Show & The Undertaker", "The Undertaker & The Big Show", "The Big Show & The Undertaker"], "key": "pair-big-show-undertaker", "est": "world-champion"},
+      {"name": "The Bodydonnas", "aliases": ["Bodydonnas", "Skip & Zip", "Zip & Skip"], "wiki": "The Bodydonnas", "est": "world-champion"},
+      {"name": "Marty Jannetty & 1-2-3 Kid", "aliases": ["1-2-3 Kid & Marty Jannetty", "Marty Jannetty & The 1-2-3 Kid", "The 1-2-3 Kid & Marty Jannetty", "Marty Jannetty & X-Pac", "X-Pac & Marty Jannetty"], "key": "pair-1-2-3-kid-marty-jannetty", "est": "hall-of-famer"},
+      {"name": "1-2-3 Kid & Bob Holly", "aliases": ["Bob Holly & 1-2-3 Kid", "1-2-3 Kid & Hardcore Holly", "Hardcore Holly & 1-2-3 Kid", "The 1-2-3 Kid & Bob Holly", "Bob Holly & The 1-2-3 Kid", "The 1-2-3 Kid & Hardcore Holly", "Hardcore Holly & The 1-2-3 Kid", "X-Pac & Bob Holly", "Bob Holly & X-Pac", "X-Pac & Hardcore Holly", "Hardcore Holly & X-Pac"], "key": "pair-1-2-3-kid-bob-holly", "est": "hall-of-famer"},
+      {"name": "Big Boss Man & Ken Shamrock", "aliases": ["Ken Shamrock & Big Boss Man", "Boss Man & Ken Shamrock", "Ken Shamrock & Boss Man"], "key": "pair-big-boss-man-ken-shamrock", "est": "hall-of-famer"},
+      {"name": "Crash & Hardcore Holly", "aliases": ["Hardcore Holly & Crash", "Crash Holly & Hardcore Holly", "Hardcore Holly & Crash Holly", "The Holly Cousins", "Holly Cousins"], "key": "pair-crash-hardcore-holly", "est": "hall-of-famer"},
+      {"name": "Mankind & Al Snow", "aliases": ["Al Snow & Mankind", "Mick Foley & Al Snow", "Al Snow & Mick Foley"], "key": "pair-al-snow-mankind", "est": "hall-of-famer"}
+    ]
+  },
+  {
+    "id": "tag-titles-world-tag-2000-2010",
+    "text": "Name a team that won the World Tag Team Championship between 2000 and the title's retirement in 2010.",
+    "scope": "Reigns that began Jan 2000–Apr 2010 (the original World Tag Team title, per WWE.com). Name the team or pairing, not one wrestler.",
+    "explanation": "Every team or pairing whose reign began from January 2000 until the original World Tag Team Championship was retired in August 2010, per WWE.com: from the Dudleys, Edge & Christian and the Hardys to Billy & Chuck, La Résistance, Spirit Squad, Rated-RKO, Jeri-Show, ShoMiz and the final champions, the Hart Dynasty. Both La Résistance line-ups count as one team.",
+    "category": "tag-teams",
+    "themes": [
+      "factions",
+      "championships",
+      "attitude-era",
+      "ruthless-aggression"
+    ],
+    "difficulty": 1,
+    "cutoff": null,
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.wwe.com/titlehistory/world-tag-team-championship",
+        "title": "World Tag Team Championship (1971–2010) title history — WWE.com",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "verification": {
+      "method": "2000–2010 reigns of the WWE.com title history extracted and cross-checked row by row; 77 reigns, 49 distinct teams",
+      "date": "2026-12-08",
+      "by": "research-agent"
+    },
+    "answers": [
+      {"name": "The Dudley Boyz", "aliases": ["The Dudleys", "Dudley Boys", "Team 3D"], "wiki": "The Dudley Boyz", "est": "jobber"},
+      {"name": "Edge & Christian", "aliases": ["Christian & Edge"], "wiki": "Edge and Christian", "est": "jobber"},
+      {"name": "The Hardy Boyz", "aliases": ["Hardy Boys", "The Hardys"], "wiki": "The Hardy Boyz", "est": "jobber"},
+      {"name": "D-Generation X", "aliases": ["D Generation X", "DeGeneration X"], "wiki": "D-Generation X", "est": "jobber"},
+      {"name": "Brothers of Destruction", "aliases": ["Kane & Undertaker", "Undertaker & Kane", "Kane & The Undertaker", "The Undertaker & Kane"], "wiki": "Brothers of Destruction", "est": "jobber"},
+      {"name": "Rated-RKO", "aliases": ["Rated RKO", "Edge & Randy Orton", "Randy Orton & Edge"], "wiki": "Rated-RKO", "est": "undercard"},
+      {"name": "The Miz & John Morrison", "aliases": ["John Morrison & The Miz", "Miz & John Morrison", "John Morrison & Miz"], "key": "pair-john-morrison-the-miz", "est": "undercard"},
+      {"name": "Spirit Squad", "aliases": [], "wiki": "Spirit Squad", "est": "undercard"},
+      {"name": "Too Cool", "aliases": [], "wiki": "Too Cool", "est": "undercard"},
+      {"name": "APA", "aliases": ["Acolytes Protection Agency", "The Acolytes"], "wiki": "The Acolytes Protection Agency", "est": "undercard"},
+      {"name": "Billy & Chuck", "aliases": ["Chuck & Billy", "Billy Gunn & Chuck Palumbo", "Chuck Palumbo & Billy Gunn"], "wiki": "Billy and Chuck", "est": "undercard"},
+      {"name": "Big Show & Kane", "aliases": ["Kane & Big Show", "The Big Show & Kane", "Kane & The Big Show"], "key": "pair-big-show-kane", "est": "undercard"},
+      {"name": "La Résistance", "aliases": ["La Resistance", "Rene Dupree & Sylvain Grenier", "Sylvain Grenier & Rene Dupree", "Rob Conway & Sylvain Grenier", "Sylvain Grenier & Rob Conway"], "wiki": "La Résistance (professional wrestling)", "est": "undercard"},
+      {"name": "Stone Cold & Triple H", "aliases": ["Triple H & Stone Cold", "Stone Cold & HHH", "HHH & Stone Cold", "Steve Austin & Triple H", "Triple H & Steve Austin", "Steve Austin & HHH", "HHH & Steve Austin", "Stone Cold Steve Austin & Triple H", "Triple H & Stone Cold Steve Austin", "Stone Cold Steve Austin & HHH", "HHH & Stone Cold Steve Austin", "Two-Man Power Trip", "Two Man Power Trip"], "key": "pair-stone-cold-triple-h", "est": "undercard"},
+      {"name": "Chris Jericho & Big Show", "aliases": ["Big Show & Chris Jericho", "Chris Jericho & The Big Show", "The Big Show & Chris Jericho", "Jericho & Big Show", "Big Show & Jericho", "Jericho & The Big Show", "The Big Show & Jericho", "Jeri-Show", "JeriShow"], "key": "pair-big-show-chris-jericho", "est": "midcarder"},
+      {"name": "The Miz & Big Show", "aliases": ["Big Show & The Miz", "The Miz & The Big Show", "The Big Show & The Miz", "Miz & Big Show", "Big Show & Miz", "Miz & The Big Show", "The Big Show & Miz", "ShoMiz", "Show-Miz"], "key": "pair-big-show-the-miz", "est": "midcarder"},
+      {"name": "The Hart Dynasty", "aliases": ["Hart Dynasty", "David Hart Smith & Tyson Kidd", "Tyson Kidd & David Hart Smith"], "wiki": "The Hart Dynasty", "est": "main-eventer"},
+      {"name": "Lance Cade & Trevor Murdoch", "aliases": ["Trevor Murdoch & Lance Cade"], "key": "pair-lance-cade-trevor-murdoch", "est": "midcarder"},
+      {"name": "Paul London & Brian Kendrick", "aliases": ["Brian Kendrick & Paul London", "Paul London & The Brian Kendrick", "The Brian Kendrick & Paul London"], "key": "pair-brian-kendrick-paul-london", "est": "midcarder"},
+      {"name": "Carlito & Primo", "aliases": ["Primo & Carlito", "Carlito & Primo Colon", "Primo Colon & Carlito", "The Colons", "The Colóns", "Primo & Carlito Colon"], "key": "pair-carlito-primo", "est": "midcarder"},
+      {"name": "Ric Flair & Batista", "aliases": ["Batista & Ric Flair"], "key": "pair-batista-ric-flair", "est": "midcarder"},
+      {"name": "Kane & Rob Van Dam", "aliases": ["Rob Van Dam & Kane", "Kane & RVD", "RVD & Kane"], "key": "pair-kane-rob-van-dam", "est": "midcarder"},
+      {"name": "John Cena & Shawn Michaels", "aliases": ["Shawn Michaels & John Cena", "John Cena & HBK", "HBK & John Cena"], "key": "pair-john-cena-shawn-michaels", "est": "midcarder"},
+      {"name": "Ted DiBiase & Cody Rhodes", "aliases": ["Cody Rhodes & Ted DiBiase", "Ted DiBiase Jr. & Cody Rhodes", "Cody Rhodes & Ted DiBiase Jr.", "Priceless"], "key": "pair-cody-rhodes-ted-dibiase", "est": "midcarder"},
+      {"name": "Chris Benoit & Chris Jericho", "aliases": ["Chris Jericho & Chris Benoit", "Chris Benoit & Jericho", "Jericho & Chris Benoit", "Benoit & Chris Jericho", "Chris Jericho & Benoit", "Benoit & Jericho", "Jericho & Benoit"], "key": "pair-chris-benoit-chris-jericho", "est": "main-eventer"},
+      {"name": "Hollywood Hogan & Edge", "aliases": ["Edge & Hollywood Hogan", "Hulk Hogan & Edge", "Edge & Hulk Hogan"], "key": "pair-edge-hollywood-hogan", "est": "main-eventer"},
+      {"name": "Christian & Chris Jericho", "aliases": ["Chris Jericho & Christian", "Christian & Jericho", "Jericho & Christian"], "key": "pair-chris-jericho-christian", "est": "main-eventer"},
+      {"name": "Booker T & Goldust", "aliases": ["Goldust & Booker T"], "key": "pair-booker-t-goldust", "est": "main-eventer"},
+      {"name": "Booker T & Rob Van Dam", "aliases": ["Rob Van Dam & Booker T", "Booker T & RVD", "RVD & Booker T"], "key": "pair-booker-t-rob-van-dam", "est": "main-eventer"},
+      {"name": "Chris Benoit & Edge", "aliases": ["Edge & Chris Benoit", "Benoit & Edge", "Edge & Benoit"], "key": "pair-chris-benoit-edge", "est": "main-eventer"},
+      {"name": "Eugene & William Regal", "aliases": ["William Regal & Eugene"], "key": "pair-eugene-william-regal", "est": "main-eventer"},
+      {"name": "The Hurricane & Rosey", "aliases": ["Rosey & The Hurricane", "Hurricane & Rosey", "Rosey & Hurricane"], "key": "pair-rosey-the-hurricane", "est": "main-eventer"},
+      {"name": "Edge & Chris Jericho", "aliases": ["Chris Jericho & Edge", "Edge & Jericho", "Jericho & Edge"], "key": "pair-chris-jericho-edge", "est": "main-eventer"},
+      {"name": "The Rock & Chris Jericho", "aliases": ["Chris Jericho & The Rock", "The Rock & Jericho", "Jericho & The Rock", "Rock & Chris Jericho", "Chris Jericho & Rock", "Rock & Jericho", "Jericho & Rock"], "key": "pair-chris-jericho-the-rock", "est": "main-eventer"},
+      {"name": "The Rock & Undertaker", "aliases": ["Undertaker & The Rock", "The Rock & The Undertaker", "The Undertaker & The Rock", "Rock & Undertaker", "Undertaker & Rock", "Rock & The Undertaker", "The Undertaker & Rock"], "key": "pair-the-rock-undertaker", "est": "world-champion"},
+      {"name": "Christian & Lance Storm", "aliases": ["Lance Storm & Christian"], "key": "pair-christian-lance-storm", "est": "world-champion"},
+      {"name": "Kane & The Hurricane", "aliases": ["The Hurricane & Kane", "Kane & Hurricane", "Hurricane & Kane"], "key": "pair-kane-the-hurricane", "est": "world-champion"},
+      {"name": "William Regal & Lance Storm", "aliases": ["Lance Storm & William Regal"], "key": "pair-lance-storm-william-regal", "est": "world-champion"},
+      {"name": "Tajiri & William Regal", "aliases": ["William Regal & Tajiri"], "key": "pair-tajiri-william-regal", "est": "world-champion"},
+      {"name": "Ric Flair & Roddy Piper", "aliases": ["Roddy Piper & Ric Flair", "Ric Flair & Rowdy Roddy Piper", "Rowdy Roddy Piper & Ric Flair"], "key": "pair-ric-flair-roddy-piper", "est": "world-champion"},
+      {"name": "Batista & John Cena", "aliases": ["John Cena & Batista"], "key": "pair-batista-john-cena", "est": "world-champion"},
+      {"name": "CM Punk & Kofi Kingston", "aliases": ["Kofi Kingston & CM Punk"], "key": "pair-cm-punk-kofi-kingston", "est": "world-champion"},
+      {"name": "Bull Buchanan & The Goodfather", "aliases": ["The Goodfather & Bull Buchanan", "Bull Buchanan & Goodfather", "Goodfather & Bull Buchanan"], "key": "pair-bull-buchanan-the-goodfather", "est": "hall-of-famer"},
+      {"name": "Kanyon & Diamond Dallas Page", "aliases": ["Diamond Dallas Page & Kanyon", "Kanyon & DDP", "DDP & Kanyon", "Chris Kanyon & Diamond Dallas Page", "Diamond Dallas Page & Chris Kanyon", "Chris Kanyon & DDP", "DDP & Chris Kanyon"], "key": "pair-diamond-dallas-page-kanyon", "est": "hall-of-famer"},
+      {"name": "Booker T & Test", "aliases": ["Test & Booker T"], "key": "pair-booker-t-test", "est": "hall-of-famer"},
+      {"name": "Tazz & Spike Dudley", "aliases": ["Spike Dudley & Tazz", "Taz & Spike Dudley", "Spike Dudley & Taz"], "key": "pair-spike-dudley-tazz", "est": "hall-of-famer"},
+      {"name": "Rico & Rikishi", "aliases": ["Rikishi & Rico"], "key": "pair-rico-rikishi", "est": "hall-of-famer"},
+      {"name": "Lance Storm & Chief Morley", "aliases": ["Chief Morley & Lance Storm", "Lance Storm & Val Venis", "Val Venis & Lance Storm"], "key": "pair-chief-morley-lance-storm", "est": "hall-of-famer"},
+      {"name": "Cody Rhodes & Hardcore Holly", "aliases": ["Hardcore Holly & Cody Rhodes"], "key": "pair-cody-rhodes-hardcore-holly", "est": "hall-of-famer"}
+    ]
+  },
+  {
+    "id": "tag-titles-smackdown-wwe-tag-2002-2009",
+    "text": "Name a team that won the WWE Tag Team Championship introduced on SmackDown in 2002, with a reign starting from 2002 to 2009.",
+    "scope": "Reigns that began Oct 2002–Dec 2009 of the 2002-created WWE Tag Team title (today's World Tag Team title lineage), per WWE.com. Teams, not one wrestler.",
+    "explanation": "WWE created a second tag title for SmackDown in October 2002 (Kurt Angle & Chris Benoit were the first champions). It was unified with the World Tag Team title in 2009 and is today's World Tag Team Championship lineage. Every team whose reign began from 2002 through 2009 counts, including the unified champions Edge & Chris Jericho, Jeri-Show and DX.",
+    "category": "tag-teams",
+    "themes": [
+      "factions",
+      "championships",
+      "ruthless-aggression"
+    ],
+    "difficulty": 2,
+    "cutoff": null,
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.wwe.com/titlehistory/raw-tag-team-championship",
+        "title": "World Tag Team Championship (2002–present; formerly WWE/Raw Tag Team Championship) title history — WWE.com",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "verification": {
+      "method": "2002–2009 reigns of the WWE.com title history extracted and cross-checked row by row; 30 reigns, 25 distinct teams",
+      "date": "2026-12-08",
+      "by": "research-agent"
+    },
+    "answers": [
+      {"name": "Los Guerreros", "aliases": [], "wiki": "Los Guerreros", "est": "jobber"},
+      {"name": "The Dudley Boyz", "aliases": ["The Dudleys", "Dudley Boys", "Team 3D"], "wiki": "The Dudley Boyz", "est": "jobber"},
+      {"name": "D-Generation X", "aliases": ["D Generation X", "DeGeneration X"], "wiki": "D-Generation X", "est": "jobber"},
+      {"name": "Team Angle", "aliases": ["World's Greatest Tag Team", "Benjamin & Haas", "Haas & Benjamin", "Shelton Benjamin & Charlie Haas", "Charlie Haas & Shelton Benjamin"], "wiki": "The World's Greatest Tag Team", "est": "undercard"},
+      {"name": "MNM", "aliases": ["Mercury & Nitro"], "wiki": "MNM (professional wrestling)", "est": "undercard"},
+      {"name": "Rey Mysterio & Eddie Guerrero", "aliases": ["Eddie Guerrero & Rey Mysterio"], "key": "pair-eddie-guerrero-rey-mysterio", "est": "undercard"},
+      {"name": "The Miz & John Morrison", "aliases": ["John Morrison & The Miz", "Miz & John Morrison", "John Morrison & Miz"], "key": "pair-john-morrison-the-miz", "est": "undercard"},
+      {"name": "The Basham Brothers", "aliases": ["Basham Brothers", "The Bashams"], "wiki": "The Basham Brothers", "est": "midcarder"},
+      {"name": "Paul London & Brian Kendrick", "aliases": ["Brian Kendrick & Paul London", "Paul London & The Brian Kendrick", "The Brian Kendrick & Paul London"], "key": "pair-brian-kendrick-paul-london", "est": "midcarder"},
+      {"name": "Deuce & Domino", "aliases": ["Domino & Deuce", "Deuce 'n Domino", "Deuce n Domino"], "key": "pair-deuce-domino", "est": "midcarder"},
+      {"name": "Curt Hawkins & Zack Ryder", "aliases": ["Zack Ryder & Curt Hawkins", "The Edgeheads", "Edgeheads"], "key": "pair-curt-hawkins-zack-ryder", "est": "midcarder"},
+      {"name": "Carlito & Primo", "aliases": ["Primo & Carlito", "Carlito & Primo Colon", "Primo Colon & Carlito", "The Colons", "The Colóns", "Primo & Carlito Colon"], "key": "pair-carlito-primo", "est": "midcarder"},
+      {"name": "Chris Jericho & Big Show", "aliases": ["Big Show & Chris Jericho", "Chris Jericho & The Big Show", "The Big Show & Chris Jericho", "Jericho & Big Show", "Big Show & Jericho", "Jericho & The Big Show", "The Big Show & Jericho", "Jeri-Show", "JeriShow"], "key": "pair-big-show-chris-jericho", "est": "midcarder"},
+      {"name": "Kurt Angle & Chris Benoit", "aliases": ["Chris Benoit & Kurt Angle", "Kurt Angle & Benoit", "Benoit & Kurt Angle"], "key": "pair-chris-benoit-kurt-angle", "est": "main-eventer"},
+      {"name": "Edge & Rey Mysterio", "aliases": ["Rey Mysterio & Edge"], "key": "pair-edge-rey-mysterio", "est": "main-eventer"},
+      {"name": "Scotty 2 Hotty & Rikishi", "aliases": ["Rikishi & Scotty 2 Hotty", "Scotty Too Hotty & Rikishi", "Rikishi & Scotty Too Hotty"], "key": "pair-rikishi-scotty-2-hotty", "est": "main-eventer"},
+      {"name": "Rob Van Dam & Rey Mysterio", "aliases": ["Rey Mysterio & Rob Van Dam", "RVD & Rey Mysterio", "Rey Mysterio & RVD"], "key": "pair-rey-mysterio-rob-van-dam", "est": "main-eventer"},
+      {"name": "MVP & Matt Hardy", "aliases": ["Matt Hardy & MVP", "Montel Vontavious Porter & Matt Hardy", "Matt Hardy & Montel Vontavious Porter"], "key": "pair-matt-hardy-mvp", "est": "main-eventer"},
+      {"name": "Edge & Chris Jericho", "aliases": ["Chris Jericho & Edge", "Edge & Jericho", "Jericho & Edge"], "key": "pair-chris-jericho-edge", "est": "main-eventer"},
+      {"name": "Eddie Guerrero & Tajiri", "aliases": ["Tajiri & Eddie Guerrero"], "key": "pair-eddie-guerrero-tajiri", "est": "world-champion"},
+      {"name": "Animal & Heidenreich", "aliases": ["Heidenreich & Animal"], "key": "pair-animal-heidenreich", "est": "world-champion"},
+      {"name": "Batista & Rey Mysterio", "aliases": ["Rey Mysterio & Batista"], "key": "pair-batista-rey-mysterio", "est": "world-champion"},
+      {"name": "Charlie Haas & Rico", "aliases": ["Rico & Charlie Haas"], "key": "pair-charlie-haas-rico", "est": "hall-of-famer"},
+      {"name": "Billy Kidman & Paul London", "aliases": ["Paul London & Billy Kidman"], "key": "pair-billy-kidman-paul-london", "est": "hall-of-famer"},
+      {"name": "Kenzo Suzuki & Rene Dupree", "aliases": ["Rene Dupree & Kenzo Suzuki", "Kenzo Suzuki & René Duprée", "René Duprée & Kenzo Suzuki"], "key": "pair-kenzo-suzuki-rene-dupree", "est": "hall-of-famer"}
+    ]
+  },
+  {
+    "id": "tag-titles-main-roster-2010s",
+    "text": "Name a team that won a WWE main-roster men's tag team championship during the 2010s.",
+    "scope": "Reigns that began 2010–2019: the WWE/Raw tag title (2002 lineage) or the SmackDown tag title (from 2016), per WWE.com. Teams, not one wrestler.",
+    "explanation": "Counts every team whose reign began 2010–2019 in WWE.com's histories of the 2002-created WWE (later Raw) Tag Team title and the SmackDown Tag Team title introduced in 2016. The Shield covers both Rollins & Reigns and Rollins & Ambrose; Braun Strowman won with Nicholas, a 10-year-old fan, at WrestleMania 34. The original World Tag Team title's 2010 holders (ShoMiz, Hart Dynasty) also held this lineage.",
+    "category": "tag-teams",
+    "themes": [
+      "factions",
+      "championships",
+      "modern-wwe"
+    ],
+    "difficulty": 1,
+    "cutoff": null,
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.wwe.com/titlehistory/raw-tag-team-championship",
+        "title": "World Tag Team Championship (2002–present; formerly WWE/Raw Tag Team Championship) title history — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/classics/titlehistory/wwe-tag-team-championship",
+        "title": "WWE Tag Team Championship (2016–present; formerly SmackDown Tag Team Championship) title history — WWE.com",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "verification": {
+      "method": "2010–2019 reigns of both WWE.com title histories extracted and cross-checked row by row; 43 distinct teams",
+      "date": "2026-12-08",
+      "by": "research-agent"
+    },
+    "answers": [
+      {"name": "The Shield", "aliases": ["Shield", "Seth Rollins & Roman Reigns", "Roman Reigns & Seth Rollins", "Seth Rollins & Dean Ambrose", "Dean Ambrose & Seth Rollins"], "wiki": "The Shield (professional wrestling)", "est": "jobber"},
+      {"name": "The Usos", "aliases": ["Usos", "Jimmy & Jey Uso", "Jey & Jimmy Uso"], "wiki": "The Usos", "est": "jobber"},
+      {"name": "The New Day", "aliases": ["New Day", "Kofi Kingston & Xavier Woods", "Xavier Woods & Kofi Kingston"], "wiki": "The New Day (professional wrestling)", "est": "jobber"},
+      {"name": "Team Hell No", "aliases": ["Hell No", "Kane & Daniel Bryan", "Daniel Bryan & Kane"], "wiki": "Team Hell No", "est": "jobber"},
+      {"name": "The Hardy Boyz", "aliases": ["Hardy Boys", "The Hardys"], "wiki": "The Hardy Boyz", "est": "undercard"},
+      {"name": "The Bar", "aliases": ["Cesaro & Sheamus", "Sheamus & Cesaro"], "key": "team-bar", "est": "undercard", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "Big Show & Kane", "aliases": ["Kane & Big Show", "The Big Show & Kane", "Kane & The Big Show"], "key": "pair-big-show-kane", "est": "undercard"},
+      {"name": "The Miz & Big Show", "aliases": ["Big Show & The Miz", "The Miz & The Big Show", "The Big Show & The Miz", "Miz & Big Show", "Big Show & Miz", "Miz & The Big Show", "The Big Show & Miz", "ShoMiz", "Show-Miz"], "key": "pair-big-show-the-miz", "est": "undercard"},
+      {"name": "Braun Strowman & Nicholas", "aliases": ["Nicholas & Braun Strowman"], "key": "pair-braun-strowman-nicholas", "est": "undercard"},
+      {"name": "The Wyatt Family", "aliases": ["Wyatt Family"], "wiki": "The Wyatt Family", "est": "undercard"},
+      {"name": "Cody Rhodes & Goldust", "aliases": ["Goldust & Cody Rhodes", "The Brotherhood"], "key": "pair-cody-rhodes-goldust", "est": "undercard"},
+      {"name": "Air Boom", "aliases": ["Kofi Kingston & Evan Bourne", "Evan Bourne & Kofi Kingston"], "key": "team-air-boom", "est": "undercard", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "New Age Outlaws", "aliases": ["NAO"], "wiki": "New Age Outlaws", "est": "midcarder"},
+      {"name": "The Hart Dynasty", "aliases": ["Hart Dynasty", "David Hart Smith & Tyson Kidd", "Tyson Kidd & David Hart Smith"], "wiki": "The Hart Dynasty", "est": "midcarder"},
+      {"name": "The Miz & Damien Mizdow", "aliases": ["Damien Mizdow & The Miz", "The Miz & Damien Sandow", "Damien Sandow & The Miz", "Miz & Damien Mizdow", "Damien Mizdow & Miz", "Miz & Damien Sandow", "Damien Sandow & Miz"], "key": "pair-damien-mizdow-the-miz", "est": "midcarder"},
+      {"name": "Luke Gallows & Karl Anderson", "aliases": ["Karl Anderson & Luke Gallows", "Gallows & Anderson", "Anderson & Gallows", "The Good Brothers", "Good Brothers"], "key": "pair-karl-anderson-luke-gallows", "est": "midcarder"},
+      {"name": "The Revival", "aliases": ["Revival"], "key": "team-revival", "est": "midcarder", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "Heath Slater & Rhyno", "aliases": ["Rhyno & Heath Slater", "Heath Slater & Rhino", "Rhino & Heath Slater"], "key": "pair-heath-slater-rhyno", "est": "midcarder"},
+      {"name": "The Prime Time Players", "aliases": ["Prime Time Players"], "wiki": "The Prime Time Players", "est": "midcarder"},
+      {"name": "Drew McIntyre & Cody Rhodes", "aliases": ["Cody Rhodes & Drew McIntyre", "Drew McIntyre & Dashing Cody Rhodes", "Dashing Cody Rhodes & Drew McIntyre"], "key": "pair-cody-rhodes-drew-mcintyre", "est": "main-eventer"},
+      {"name": "Justin Gabriel & Heath Slater", "aliases": ["Heath Slater & Justin Gabriel"], "key": "pair-heath-slater-justin-gabriel", "est": "main-eventer"},
+      {"name": "Santino Marella & Vladimir Kozlov", "aliases": ["Vladimir Kozlov & Santino Marella", "Santino & Vladimir Kozlov", "Vladimir Kozlov & Santino"], "key": "pair-santino-marella-vladimir-kozlov", "est": "main-eventer"},
+      {"name": "Kofi Kingston & R-Truth", "aliases": ["R-Truth & Kofi Kingston"], "key": "pair-kofi-kingston-r-truth", "est": "main-eventer"},
+      {"name": "Gold & Stardust", "aliases": ["Goldust & Stardust", "Stardust & Goldust", "Stardust & Gold"], "key": "pair-goldust-stardust", "est": "main-eventer"},
+      {"name": "Tyson Kidd & Cesaro", "aliases": ["Cesaro & Tyson Kidd"], "key": "pair-cesaro-tyson-kidd", "est": "main-eventer"},
+      {"name": "Matt Hardy & Bray Wyatt", "aliases": ["Bray Wyatt & Matt Hardy", "Woken Matt Hardy & Bray Wyatt", "Bray Wyatt & Woken Matt Hardy", "The Deleters of Worlds", "Deleters of Worlds"], "key": "pair-bray-wyatt-matt-hardy", "est": "main-eventer"},
+      {"name": "Seth Rollins & Braun Strowman", "aliases": ["Braun Strowman & Seth Rollins"], "key": "pair-braun-strowman-seth-rollins", "est": "main-eventer"},
+      {"name": "The Viking Raiders", "aliases": ["Viking Raiders", "The War Raiders", "War Raiders"], "key": "team-war-raiders", "est": "main-eventer", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "The Bludgeon Brothers", "aliases": ["Bludgeon Brothers"], "key": "team-bludgeon-brothers", "est": "main-eventer", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "John Cena & The Miz", "aliases": ["The Miz & John Cena", "John Cena & Miz", "Miz & John Cena"], "key": "pair-john-cena-the-miz", "est": "world-champion"},
+      {"name": "Primo & Epico", "aliases": ["Epico & Primo"], "key": "pair-epico-primo", "est": "world-champion"},
+      {"name": "The B-Team", "aliases": ["B-Team", "B Team"], "key": "team-b-team", "est": "world-champion", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "Dolph Ziggler & Drew McIntyre", "aliases": ["Drew McIntyre & Dolph Ziggler"], "key": "pair-dolph-ziggler-drew-mcintyre", "est": "world-champion"},
+      {"name": "AOP", "aliases": ["Authors of Pain", "The Authors of Pain"], "key": "team-aop", "est": "world-champion", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "Zack Ryder & Curt Hawkins", "aliases": ["Curt Hawkins & Zack Ryder", "The Edgeheads", "Edgeheads"], "key": "pair-curt-hawkins-zack-ryder", "est": "world-champion"},
+      {"name": "American Alpha", "aliases": [], "key": "team-american-alpha", "est": "world-champion", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "The Miz & Shane McMahon", "aliases": ["Shane McMahon & The Miz", "Miz & Shane McMahon", "Shane McMahon & Miz"], "key": "pair-shane-mcmahon-the-miz", "est": "world-champion"},
+      {"name": "John Cena & David Otunga", "aliases": ["David Otunga & John Cena"], "key": "pair-david-otunga-john-cena", "est": "hall-of-famer"},
+      {"name": "David Otunga & Michael McGillicutty", "aliases": ["Michael McGillicutty & David Otunga", "David Otunga & Curtis Axel", "Curtis Axel & David Otunga"], "key": "pair-david-otunga-michael-mcgillicutty", "est": "hall-of-famer"},
+      {"name": "Seth Rollins & Jason Jordan", "aliases": ["Jason Jordan & Seth Rollins"], "key": "pair-jason-jordan-seth-rollins", "est": "hall-of-famer"},
+      {"name": "Bobby Roode & Chad Gable", "aliases": ["Chad Gable & Bobby Roode", "Robert Roode & Chad Gable", "Chad Gable & Robert Roode"], "key": "pair-bobby-roode-chad-gable", "est": "hall-of-famer"},
+      {"name": "Dolph Ziggler & Robert Roode", "aliases": ["Robert Roode & Dolph Ziggler", "Dolph Ziggler & Bobby Roode", "Bobby Roode & Dolph Ziggler", "The Dirty Dawgs", "Dirty Dawgs"], "key": "pair-dolph-ziggler-robert-roode", "est": "hall-of-famer"},
+      {"name": "Daniel Bryan & Rowan", "aliases": ["Rowan & Daniel Bryan", "Daniel Bryan & Erick Rowan", "Erick Rowan & Daniel Bryan"], "key": "pair-daniel-bryan-rowan", "est": "hall-of-famer"}
+    ]
+  },
+  {
+    "id": "tag-titles-main-roster-2020s",
+    "text": "Name a team that won a WWE main-roster men's tag team championship from 2020 onward.",
+    "scope": "Reigns beginning 1 Jan 2020–30 Nov 2026 of the Raw/World or SmackDown/WWE men's tag titles, per WWE.com. Teams, not one wrestler.",
+    "explanation": "Every team whose reign began from 2020 to 30 November 2026 in WWE.com's histories of today's World Tag Team Championship (Raw) and WWE Tag Team Championship (SmackDown). The Judgment Day covers Finn Bálor with Damian Priest or JD McDonagh; The New Day covers Kofi Kingston & Xavier Woods. Kevin Owens & Sami Zayn held both titles together after WrestleMania 39.",
+    "category": "tag-teams",
+    "themes": [
+      "factions",
+      "championships",
+      "modern-wwe"
+    ],
+    "difficulty": 2,
+    "cutoff": "2026-11-30",
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.wwe.com/titlehistory/raw-tag-team-championship",
+        "title": "World Tag Team Championship (2002–present; formerly WWE/Raw Tag Team Championship) title history — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/classics/titlehistory/wwe-tag-team-championship",
+        "title": "WWE Tag Team Championship (2016–present; formerly SmackDown Tag Team Championship) title history — WWE.com",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "verification": {
+      "method": "2020–Nov 2026 reigns of both WWE.com title histories extracted and cross-checked row by row; 27 distinct teams",
+      "date": "2026-12-08",
+      "by": "research-agent"
+    },
+    "answers": [
+      {"name": "The New Day", "aliases": ["New Day", "Kofi Kingston & Xavier Woods", "Xavier Woods & Kofi Kingston"], "wiki": "The New Day (professional wrestling)", "est": "jobber"},
+      {"name": "The Usos", "aliases": ["Usos", "Jimmy & Jey Uso", "Jey & Jimmy Uso"], "wiki": "The Usos", "est": "jobber"},
+      {"name": "The Judgment Day", "aliases": ["Judgment Day", "Finn Bálor & Damian Priest", "Damian Priest & Finn Bálor", "Finn Balor & Damian Priest", "Finn Bálor & JD McDonagh", "JD McDonagh & Finn Bálor", "Finn Balor & JD McDonagh"], "wiki": "The Judgment Day (professional wrestling)", "est": "jobber"},
+      {"name": "The Street Profits", "aliases": ["Street Profits"], "wiki": "The Street Profits", "est": "undercard"},
+      {"name": "RK-Bro", "aliases": ["RK Bro", "Randy Orton & Riddle", "Riddle & Randy Orton"], "wiki": "RK-Bro", "est": "undercard"},
+      {"name": "Kevin Owens & Sami Zayn", "aliases": ["Sami Zayn & Kevin Owens"], "key": "pair-kevin-owens-sami-zayn", "est": "undercard"},
+      {"name": "The Bloodline", "aliases": ["Bloodline"], "wiki": "The Bloodline (professional wrestling)", "est": "undercard"},
+      {"name": "Cody Rhodes & Jey Uso", "aliases": ["Jey Uso & Cody Rhodes"], "key": "pair-cody-rhodes-jey-uso", "est": "midcarder"},
+      {"name": "Alpha Academy", "aliases": [], "key": "team-alpha-academy", "est": "midcarder", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "Awesome Truth", "aliases": ["The Miz & R-Truth", "R-Truth & The Miz", "Miz & R-Truth"], "key": "team-awesome-truth", "est": "midcarder", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "Rey & Dominik Mysterio", "aliases": ["Rey Mysterio & Dominik Mysterio", "Dominik Mysterio & Rey Mysterio", "Dominik & Rey Mysterio"], "key": "pair-dominik-mysterio-rey-mysterio", "est": "midcarder"},
+      {"name": "#DIY", "aliases": ["DIY", "Johnny Gargano & Tommaso Ciampa", "Tommaso Ciampa & Johnny Gargano"], "key": "team-diy", "est": "midcarder", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "The Wyatt Sicks", "aliases": ["Wyatt Sicks"], "key": "team-wyatt-sicks", "est": "midcarder", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "AJ Styles & Omos", "aliases": ["Omos & AJ Styles"], "key": "pair-aj-styles-omos", "est": "main-eventer"},
+      {"name": "The Miz & John Morrison", "aliases": ["John Morrison & The Miz", "Miz & John Morrison", "John Morrison & Miz"], "key": "pair-john-morrison-the-miz", "est": "main-eventer"},
+      {"name": "A-Town Down Under", "aliases": ["A Town Down Under"], "key": "team-a-town-down-under", "est": "main-eventer", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "The Motor City Machine Guns", "aliases": ["Motor City Machine Guns", "MCMG"], "wiki": "The Motor City Machine Guns", "est": "main-eventer"},
+      {"name": "The War Raiders", "aliases": ["War Raiders", "The Viking Raiders", "Viking Raiders"], "key": "team-war-raiders", "est": "main-eventer", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "The Vision", "aliases": [], "key": "team-vision", "est": "main-eventer", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "The MFTs", "aliases": ["MFTs", "MFT", "My Family Tree"], "key": "team-mfts", "est": "main-eventer", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "The Hurt Business", "aliases": ["Hurt Business", "Cedric Alexander & Shelton Benjamin", "Shelton Benjamin & Cedric Alexander"], "wiki": "The Hurt Business", "est": "world-champion"},
+      {"name": "Shinsuke Nakamura & Cesaro", "aliases": ["Cesaro & Shinsuke Nakamura"], "key": "pair-cesaro-shinsuke-nakamura", "est": "world-champion"},
+      {"name": "AJ Styles & Dragon Lee", "aliases": ["Dragon Lee & AJ Styles"], "key": "pair-aj-styles-dragon-lee", "est": "world-champion"},
+      {"name": "Penta & Je'Von Evans", "aliases": ["Je'Von Evans & Penta", "Penta & Jevon Evans", "Jevon Evans & Penta", "Penta El Zero Miedo & Je'Von Evans", "Je'Von Evans & Penta El Zero Miedo", "Penta El Zero Miedo & Jevon Evans", "Jevon Evans & Penta El Zero Miedo"], "key": "pair-je-von-evans-penta", "est": "world-champion"},
+      {"name": "Seth Rollins & Murphy", "aliases": ["Murphy & Seth Rollins", "Seth Rollins & Buddy Murphy", "Buddy Murphy & Seth Rollins"], "key": "pair-murphy-seth-rollins", "est": "hall-of-famer"},
+      {"name": "Dolph Ziggler & Robert Roode", "aliases": ["Robert Roode & Dolph Ziggler", "Dolph Ziggler & Bobby Roode", "Bobby Roode & Dolph Ziggler", "The Dirty Dawgs", "Dirty Dawgs"], "key": "pair-dolph-ziggler-robert-roode", "est": "hall-of-famer"},
+      {"name": "Damian Priest & R-Truth", "aliases": ["R-Truth & Damian Priest"], "key": "pair-damian-priest-r-truth", "est": "hall-of-famer"}
+    ]
+  },
+  {
+    "id": "tag-titles-won-at-wrestlemania",
+    "text": "Name a team that won a WWE men's tag team championship at WrestleMania.",
+    "scope": "Men's World/WWE/Raw/SmackDown tag titles changing hands at WrestleMania I–42 (pre-show matches count). Teams, not one wrestler. Women's titles excluded.",
+    "explanation": "From Nikolai Volkoff & the Iron Sheik at the first WrestleMania to The New Day at WrestleMania 41. Demolition (IV, VI) and Edge & Christian (2000, X-Seven) won twice. The Bodydonnas (XII) and Carlito & Primo (25, unifying the titles) won in pre-show matches; Braun Strowman won with 10-year-old Nicholas at WrestleMania 34; at WrestleMania 40 Awesome Truth and A-Town Down Under split the titles in one ladder match. No men's tag title changed hands at WrestleMania 42.",
+    "category": "wrestlemania",
+    "themes": [
+      "wrestlemania",
+      "factions",
+      "championships"
+    ],
+    "difficulty": 2,
+    "cutoff": "2026-11-30",
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://www.wwe.com/titlehistory/world-tag-team-championship",
+        "title": "World Tag Team Championship (1971–2010) title history — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/titlehistory/raw-tag-team-championship",
+        "title": "World Tag Team Championship (2002–present; formerly WWE/Raw Tag Team Championship) title history — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/classics/titlehistory/wwe-tag-team-championship",
+        "title": "WWE Tag Team Championship (2016–present; formerly SmackDown Tag Team Championship) title history — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/1/results",
+        "title": "Full WrestleMania I results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/2/results",
+        "title": "Full WrestleMania 2 results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/4/results",
+        "title": "Full WrestleMania IV results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/6/results",
+        "title": "Full WrestleMania VI results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/7/results",
+        "title": "Full WrestleMania VII results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/11/results",
+        "title": "Full WrestleMania XI results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/14/results",
+        "title": "Full WrestleMania XIV results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/16/results",
+        "title": "Full WrestleMania 2000 results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/17/results",
+        "title": "Full WrestleMania X-Seven results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/33/article/wrestlemania-33-results",
+        "title": "WrestleMania 33 results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/wrestlemania-34",
+        "title": "WrestleMania 34 results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/wrestlemania-35",
+        "title": "WrestleMania 35 results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/wrestlemania-37",
+        "title": "WrestleMania 37 results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/the-usos-vs-kevin-owens-sami-zayn-results",
+        "title": "Kevin Owens & Sami Zayn def. The Usos (WrestleMania 39) — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/article/full-wrestlemania-results-2024",
+        "title": "Full WrestleMania 40 results — WWE.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/shows/wrestlemania/41-saturday/results",
+        "title": "Complete WrestleMania 41 Saturday results — WWE.com",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "verification": {
+      "method": "Reigns starting on WrestleMania dates found in the 3 WWE.com tag title histories; each confirmed on WWE.com results pages, except the WM XII and 25 pre-show wins (reign dates only)",
+      "date": "2026-12-08",
+      "by": "research-agent"
+    },
+    "answers": [
+      {"name": "Edge & Christian", "aliases": ["Christian & Edge"], "wiki": "Edge and Christian", "est": "jobber"},
+      {"name": "The Hardy Boyz", "aliases": ["Hardy Boys", "The Hardys"], "wiki": "The Hardy Boyz", "est": "jobber"},
+      {"name": "Braun Strowman & Nicholas", "aliases": ["Nicholas & Braun Strowman"], "key": "pair-braun-strowman-nicholas", "est": "undercard"},
+      {"name": "Kevin Owens & Sami Zayn", "aliases": ["Sami Zayn & Kevin Owens"], "key": "pair-kevin-owens-sami-zayn", "est": "undercard"},
+      {"name": "Demolition", "aliases": [], "wiki": "Demolition (professional wrestling)", "est": "undercard"},
+      {"name": "The British Bulldogs", "aliases": ["British Bulldogs"], "wiki": "The British Bulldogs", "est": "midcarder"},
+      {"name": "Owen Hart & Yokozuna", "aliases": ["Yokozuna & Owen Hart"], "key": "pair-owen-hart-yokozuna", "est": "midcarder"},
+      {"name": "Cactus Jack & Chainsaw Charlie", "aliases": ["Chainsaw Charlie & Cactus Jack", "Cactus Jack & Terry Funk", "Terry Funk & Cactus Jack"], "key": "pair-cactus-jack-chainsaw-charlie", "est": "midcarder"},
+      {"name": "The New Day", "aliases": ["New Day", "Kofi Kingston & Xavier Woods", "Xavier Woods & Kofi Kingston"], "wiki": "The New Day (professional wrestling)", "est": "midcarder"},
+      {"name": "The Iron Sheik & Nikolai Volkoff", "aliases": ["Nikolai Volkoff & The Iron Sheik", "Iron Sheik & Nikolai Volkoff", "Nikolai Volkoff & Iron Sheik"], "key": "pair-nikolai-volkoff-the-iron-sheik", "est": "main-eventer"},
+      {"name": "The Nasty Boys", "aliases": ["Nasty Boys"], "wiki": "The Nasty Boys", "est": "main-eventer"},
+      {"name": "AJ Styles & Omos", "aliases": ["Omos & AJ Styles"], "key": "pair-aj-styles-omos", "est": "main-eventer"},
+      {"name": "Awesome Truth", "aliases": ["The Miz & R-Truth", "R-Truth & The Miz", "Miz & R-Truth"], "key": "team-awesome-truth", "est": "main-eventer", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "The Bludgeon Brothers", "aliases": ["Bludgeon Brothers"], "key": "team-bludgeon-brothers", "est": "world-champion", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "Zack Ryder & Curt Hawkins", "aliases": ["Curt Hawkins & Zack Ryder", "The Edgeheads", "Edgeheads"], "key": "pair-curt-hawkins-zack-ryder", "est": "world-champion"},
+      {"name": "A-Town Down Under", "aliases": ["A Town Down Under"], "key": "team-a-town-down-under", "est": "world-champion", "note": "Wikipedia article title not verified (Wikipedia unreachable during research); using key"},
+      {"name": "The Bodydonnas", "aliases": ["Bodydonnas", "Skip & Zip", "Zip & Skip"], "wiki": "The Bodydonnas", "est": "hall-of-famer"},
+      {"name": "Carlito & Primo", "aliases": ["Primo & Carlito", "Carlito & Primo Colon", "Primo Colon & Carlito", "The Colons", "The Colóns", "Primo & Carlito Colon"], "key": "pair-carlito-primo", "est": "hall-of-famer"}
+    ]
+  }
+]

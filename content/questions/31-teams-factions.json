@@ -1,0 +1,47 @@
+[
+  {
+    "id": "factions-nation-of-domination-members",
+    "text": "Name a wrestler or manager who was a member of the Nation of Domination.",
+    "scope": "Any member of the WWF's Nation of Domination at any point, 1996–1998, including its manager/lawyer.",
+    "explanation": "The Nation began under Faarooq at Survivor Series 1996 with Clarence Mason and PG-13 (J.C. Ice and Wolfie D), adding Crush, D'Lo Brown and Savio Vega. Faarooq fired most of them in June 1997 and brought in Kama Mustafa (The Godfather) and Ahmed Johnson; Rocky Maivia (The Rock), Mark Henry and finally Owen Hart joined before The Rock took over and the group fell apart in late 1998.",
+    "category": "factions",
+    "themes": [
+      "factions",
+      "attitude-era"
+    ],
+    "difficulty": 2,
+    "cutoff": null,
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nation_of_Domination",
+        "title": "Nation of Domination — Members (Wikipedia)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wwe.com/article/by-any-means-necessary-an-oral-history-of-the-nation-of-domination",
+        "title": "By Any Means Necessary: An oral history of The Nation of Domination — WWE.com",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "verification": {
+      "method": "Members list (12 names with dates) checked entry by entry; cross-checked against WWE.com oral history",
+      "date": "2026-12-08",
+      "by": "research-agent"
+    },
+    "answers": [
+      {"name": "The Rock", "aliases": ["Rocky Maivia", "Rock", "Dwayne Johnson", "Dwayne The Rock Johnson"], "wiki": "Dwayne Johnson", "est": "jobber"},
+      {"name": "Faarooq", "aliases": ["Ron Simmons", "Farooq"], "wiki": "Ron Simmons", "est": "undercard"},
+      {"name": "Mark Henry", "aliases": ["Sexual Chocolate"], "wiki": "Mark Henry", "est": "undercard"},
+      {"name": "D'Lo Brown", "aliases": ["D-Lo Brown", "Dlo Brown"], "wiki": "D'Lo Brown", "est": "midcarder"},
+      {"name": "The Godfather", "aliases": ["Godfather", "Kama Mustafa", "Kama", "Papa Shango"], "wiki": "The Godfather (wrestler)", "est": "midcarder"},
+      {"name": "Owen Hart", "aliases": ["Black Hart"], "wiki": "Owen Hart", "est": "main-eventer"},
+      {"name": "Ahmed Johnson", "aliases": [], "wiki": "Ahmed Johnson", "est": "main-eventer"},
+      {"name": "Savio Vega", "aliases": [], "wiki": "Savio Vega", "est": "world-champion"},
+      {"name": "Crush", "aliases": ["Brian Adams"], "wiki": "Brian Adams (wrestler)", "est": "world-champion"},
+      {"name": "Clarence Mason", "aliases": [], "wiki": "Clarence Mason", "est": "hall-of-famer"},
+      {"name": "J.C. Ice", "aliases": ["JC Ice"], "wiki": "J.C. Ice", "est": "hall-of-famer"},
+      {"name": "Wolfie D", "aliases": [], "wiki": "Wolfie D", "est": "hall-of-famer"}
+    ]
+  }
+]
