@@ -13,7 +13,28 @@ import { sfx, setSound, soundOn } from '../../src/lib/sound';
 import { UI_ICONS } from '../../src/art/icons';
 
 type Q = { id: string; difficulty: number; text: string; scope: string; category: string; explanation: string; answers: { key: string; name: string; tier: TierKey }[]; sets: NameSet[] };
-declare const DEMO: { pool: Q[]; distractors: NameSet[] };
+declare const DEMO: { pool: Q[]; distractors: NameSet[]; lineup: Record<string, string[]> };
+
+// ---- which questions a show uses
+const BY_ID = new Map(DEMO.pool.map((q) => [q.id, q]));
+/** Show n's questions: the planned lineup when there is one, otherwise a seeded deal. */
+function dailyQuestions(n: number): Q[] {
+  const planned = DEMO.lineup[String(n)]?.map((id) => BY_ID.get(id));
+  return planned?.every(Boolean) ? (planned as Q[]) : dealShow(DEMO.pool, 'daily', n);
+}
+/** Dark Matches never use a question planned for show `today` or later, so they can't spoil a daily show. */
+function darkPool(today: number): Q[] {
+  const ahead = new Set(Object.entries(DEMO.lineup).filter(([n]) => Number(n) >= today).flatMap(([, ids]) => ids));
+  return DEMO.pool.filter((q) => !ahead.has(q.id));
+}
+/** A dark code's questions. The pool grows as shows air, so try the pool as it stood on each earlier day. */
+function darkQuestions(n: number, check: number): Q[] {
+  for (let d = showNumber(); d >= 1; d--) {
+    const qs = dealShow(darkPool(d), 'dark', n);
+    if (dealChecksum(qs) === check) return qs;
+  }
+  return dealShow(darkPool(showNumber()), 'dark', n);
+}
 
 interface Show {
   mode: ShowMode;
@@ -101,7 +122,7 @@ function home() {
     <button class="mbtn" id="tc"><b>Trophy Cabinet</b><span>${got} of ${TROPHIES.length} unlocked</span></button>
   </div>`);
   if (day) $('#see').onclick = () => replayDaily();
-  else $('#go').onclick = () => start({ mode: 'daily', kind: 'daily', n, questions: dealShow(DEMO.pool, 'daily', n), rival: resume ? c.lastDaily!.rival : undefined }, resume ? c.lastDaily!.results : undefined);
+  else $('#go').onclick = () => start({ mode: 'daily', kind: 'daily', n, questions: dailyQuestions(n), rival: resume ? c.lastDaily!.rival : undefined }, resume ? c.lastDaily!.results : undefined);
   $('#dk').onclick = () => darkMatch();
   $('#ch').onclick = () => challengeEntry();
   $('#cr').onclick = () => careerView();
@@ -110,14 +131,14 @@ function home() {
 
 function darkMatch() {
   const n = 1 + Math.floor(Math.random() * ((1 << 20) - 1));
-  start({ mode: 'dark', kind: 'dark', n, questions: dealShow(DEMO.pool, 'dark', n) });
+  start({ mode: 'dark', kind: 'dark', n, questions: dealShow(darkPool(showNumber()), 'dark', n) });
 }
 
 /** Re-open today's finished show (optionally against a challenger) without replaying it. */
 function replayDaily(rival?: Show['rival']) {
   const c = store.get(); const n = showNumber();
   if (!c.lastDaily || c.lastDaily.n !== n) return home();
-  show = { mode: 'daily', kind: 'daily', n, questions: dealShow(DEMO.pool, 'daily', n), rival: rival ?? c.lastDaily.rival, recorded: true };
+  show = { mode: 'daily', kind: 'daily', n, questions: dailyQuestions(n), rival: rival ?? c.lastDaily.rival, recorded: true };
   results.length = 0; results.push(...c.lastDaily.results); score = results.reduce((s, r) => s + r.points, 0); qi = 7; label(showLabel(show));
   final();
 }
@@ -136,7 +157,7 @@ function challengeEntry(prefill = '') {
     const today = showNumber();
     if (!c) { $('#cerr').textContent = "That code doesn't look right. It's 10 letters and numbers, like 7K2QX-M9D4A."; return; }
     if (c.kind === 'daily' && c.n > today) { $('#cerr').textContent = "That code is for a show that hasn't happened yet."; return; }
-    const questions = dealShow(DEMO.pool, c.kind, c.n);
+    const questions = c.kind === 'daily' ? dailyQuestions(c.n) : darkQuestions(c.n, c.check);
     const rival = { tiers: c.tiers, score: c.tiers.reduce((s, t) => s + TIER_BY_KEY[t].points, 0), mismatch: dealChecksum(questions) !== c.check };
     const career = store.get();
     if (c.kind === 'daily' && c.n === today && career.days[String(today)]) return replayDaily(rival);

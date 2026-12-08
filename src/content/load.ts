@@ -50,3 +50,11 @@ export function loadDistractors(): NameSet[] {
   const raw = JSON.parse(fs.readFileSync(file, 'utf8')) as { key: string; name: string; aliases?: string[] }[];
   return raw.map((d) => ({ entityKey: d.key, canonical: d.name, names: d.aliases ?? [] }));
 }
+
+/** The planned daily lineup (content/lineup.json), as date → question ids. Empty if there is none. */
+export function loadLineup(): Record<string, string[]> {
+  const file = path.join(CONTENT_DIR, 'lineup.json');
+  if (!fs.existsSync(file)) return {};
+  const raw = JSON.parse(fs.readFileSync(file, 'utf8')) as { shows: { date: string; questions: string[] }[] };
+  return Object.fromEntries(raw.shows.map((s) => [s.date, s.questions]));
+}

@@ -9,6 +9,7 @@ import { QUESTIONS_PER_SHOW } from '../../game/config';
 import { specialForDate, specialByKey } from '../../game/specials';
 import { addDays, dateForShowNumber, showNumberForDate, todayKey } from '../../game/time';
 import { snapshotQuestion, dateStr } from './content';
+import { loadLineup } from '../../content/load';
 
 interface Candidate {
   id: string;
@@ -117,6 +118,18 @@ export async function createDailyShow(
     const special = opts.special !== undefined ? specialByKey(opts.special) : specialForDate(dateKey);
     let ids = opts.questionIds;
     if (!ids) {
+      // The planned lineup wins when every question in it is verified and unused.
+      const planned = loadLineup()[dateKey];
+      if (planned?.length === QUESTIONS_PER_SHOW) {
+        const ok = await t.query<{ id: string }>(
+          `select q.id from questions q where q.id = any($1::text[]) and q.status = 'verified'
+           and not exists (select 1 from daily_question_usage u where u.question_id = q.id)`,
+          [planned],
+        );
+        if (ok.rows.length === planned.length) ids = planned;
+      }
+    }
+    if (!ids) {
       const cands = await candidates(t, 'daily', `and not exists (select 1 from daily_question_usage u where u.question_id = q.id)`);
       ids = curate(cands, `daily:${dateKey}`, special?.prefer ?? []).map((c) => c.id);
     }
@@ -192,7 +205,9 @@ export async function practiceCandidates(db: Db, theme?: string | null): Promise
   const where = `and (q.pool = 'practice' or exists (
       select 1 from daily_question_usage u join shows s on s.id = u.show_id where u.question_id = q.id and s.show_date < $1))
     ${theme ? 'and $2 = any(q.themes)' : ''}`;
-  return candidates(db, 'any', where, theme ? [today, theme] : [today]);
+  // Never a question planned for today or a later daily show.
+  const ahead = new Set(Object.entries(loadLineup()).filter(([d]) => d >= today).flatMap(([, ids]) => ids));
+  return (await candidates(db, 'any', where, theme ? [today, theme] : [today])).filter((c) => !ahead.has(c.id));
 }
 
 export async function createPracticeShow(db: Db, playerId: string, theme?: string | null): Promise<ShowRow> {
