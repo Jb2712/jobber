@@ -1044,5 +1044,800 @@
     "est": "undercard"
    }
   ]
+ },
+ {
+  "id": "won-feud-of-the-year-2005-2015",
+  "text": "Name someone involved in a Wrestling Observer Newsletter Feud of the Year from 2005 to 2015.",
+  "scope": "Everyone named in the winning Feud of the Year entries for 2005 through 2015, MMA rivalries included.",
+  "explanation": "Batista was in two winners, against Triple H (2005) and The Undertaker (2007), and Tanahashi vs. Okada won in 2012 and 2013.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Tito Ortiz",
+    "aliases": [],
+    "wiki": "Tito Ortiz",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ken Shamrock",
+    "aliases": [
+     "Shamrock"
+    ],
+    "wiki": "Ken Shamrock",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "El Generico",
+    "aliases": [
+     "Sami Zayn"
+    ],
+    "wiki": "Sami Zayn",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kevin Steen",
+    "aliases": [
+     "Kevin Owens"
+    ],
+    "wiki": "Kevin Owens",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Hiroshi Tanahashi",
+    "aliases": [
+     "Tanahashi"
+    ],
+    "wiki": "Hiroshi Tanahashi",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kazuchika Okada",
+    "aliases": [
+     "Okada"
+    ],
+    "wiki": "Kazuchika Okada",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jon Jones",
+    "aliases": [],
+    "wiki": "Jon Jones",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Daniel Cormier",
+    "aliases": [],
+    "wiki": "Daniel Cormier",
+    "est": "main-eventer"
+   },
+   {
+    "name": "José Aldo",
+    "aliases": [
+     "Jose Aldo"
+    ],
+    "wiki": "José Aldo",
+    "est": "world-champion"
+   },
+   {
+    "name": "Conor McGregor",
+    "aliases": [],
+    "wiki": "Conor McGregor",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "won-worst-feud-2007-2014",
+  "text": "Name a wrestler in a Wrestling Observer Newsletter Worst Feud of the Year from 2007 to 2014.",
+  "scope": "Wrestlers in the Worst Feud of the Year winners for 2007–2014. For 2013 (Big Show vs. The Authority), only Big Show counts.",
+  "explanation": "Kane was in four of them: against Big Daddy V (2007), Rey Mysterio (2008), Edge (2010) and John Cena (2012).",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2014-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Big Daddy V",
+    "aliases": [
+     "Viscera"
+    ],
+    "wiki": "Viscera (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Hornswoggle",
+    "aliases": [
+     "Dylan Postl"
+    ],
+    "wiki": "Hornswoggle",
+    "est": "undercard"
+   },
+   {
+    "name": "Chavo Guerrero",
+    "aliases": [
+     "Chavo",
+     "Chavo Guerrero Jr"
+    ],
+    "wiki": "Chavo Guerrero Jr.",
+    "est": "midcarder"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Kevin Nash",
+    "aliases": [
+     "Diesel"
+    ],
+    "wiki": "Kevin Nash",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brie Bella",
+    "aliases": [
+     "Brie"
+    ],
+    "wiki": "Brie Bella",
+    "est": "undercard"
+   },
+   {
+    "name": "Nikki Bella",
+    "aliases": [
+     "Nikki"
+    ],
+    "wiki": "Nikki Bella",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "won-best-brawler-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Best Brawler from 2005 to 2015.",
+  "scope": "Best Brawler winners in the Wrestling Observer Newsletter awards, 2005 to 2015. It is the Bruiser Brody Memorial Award.",
+  "explanation": "Kevin Steen won three years running, from 2010 to 2012, and Samoa Joe won in 2005 and 2006.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 5,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Samoa Joe",
+    "aliases": [],
+    "wiki": "Samoa Joe",
+    "est": "undercard"
+   },
+   {
+    "name": "Takeshi Morishima",
+    "aliases": [],
+    "wiki": "Takeshi Morishima",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Necro Butcher",
+    "aliases": [],
+    "wiki": "Necro Butcher",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kevin Steen",
+    "aliases": [
+     "Kevin Owens"
+    ],
+    "wiki": "Kevin Owens",
+    "est": "undercard"
+   },
+   {
+    "name": "Katsuyori Shibata",
+    "aliases": [],
+    "wiki": "Katsuyori Shibata",
+    "est": "midcarder"
+   },
+   {
+    "name": "Tomohiro Ishii",
+    "aliases": [],
+    "wiki": "Tomohiro Ishii",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "won-best-wrestling-maneuver-2005-2015",
+  "text": "Name a wrestler or team whose move won the Wrestling Observer Best Wrestling Maneuver award from 2005 to 2015.",
+  "scope": "The wrestlers or teams credited with the winning move each year from 2005 to 2015. Name the performer, not the move.",
+  "explanation": "Petey Williams won in 2005 for the Canadian Destroyer, and Kazuchika Okada's Rainmaker won in 2012 and 2013.",
+  "category": "finishers",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Petey Williams",
+    "aliases": [],
+    "wiki": "Petey Williams",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kenta",
+    "aliases": [
+     "KENTA",
+     "Hideo Itami",
+     "Kenta Kobayashi"
+    ],
+    "wiki": "Kenta (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Evan Bourne",
+    "aliases": [
+     "Matt Sydal"
+    ],
+    "wiki": "Matt Sydal",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Young Bucks",
+    "aliases": [
+     "Young Bucks"
+    ],
+    "wiki": "The Young Bucks",
+    "est": "undercard"
+   },
+   {
+    "name": "Ricochet",
+    "aliases": [],
+    "wiki": "Ricochet (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Kazuchika Okada",
+    "aliases": [
+     "Okada"
+    ],
+    "wiki": "Kazuchika Okada",
+    "est": "undercard"
+   },
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "jobber"
+   }
+  ]
+ },
+ {
+  "id": "pwi-match-of-the-year-wrestlers-2005-2015",
+  "text": "Name a wrestler who was in a PWI Match of the Year from 2005 to 2015.",
+  "scope": "Everyone who wrestled in Pro Wrestling Illustrated's Match of the Year winners for 2005 through 2015.",
+  "explanation": "Shawn Michaels was in six straight winners, from 2005 to 2010, including both of his WrestleMania matches with The Undertaker.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_Illustrated_awards",
+    "title": "Pro Wrestling Illustrated awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "jobber"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "undercard"
+   },
+   {
+    "name": "Vince McMahon",
+    "aliases": [
+     "Mr. McMahon",
+     "Vince McMahan",
+     "Vince MacMahon"
+    ],
+    "wiki": "Vince McMahon",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "undercard"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Bray Wyatt",
+    "aliases": [
+     "The Fiend",
+     "Wyatt"
+    ],
+    "wiki": "Bray Wyatt",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bayley",
+    "aliases": [
+     "Pamela Martinez"
+    ],
+    "wiki": "Bayley (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sasha Banks",
+    "aliases": [
+     "Mercedes Mone",
+     "The Boss"
+    ],
+    "wiki": "Mercedes Moné",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "pwi-feud-of-the-year-2005-2015",
+  "text": "Name someone involved in a PWI Feud of the Year from 2005 to 2015.",
+  "scope": "People named in the winners for 2005–2015. Groups (The Nexus, Aces & Eights, The Authority) count by name; WWE and TNA as companies don't.",
+  "explanation": "Edge was in the first two: against Matt Hardy (with Lita) in 2005 and against John Cena in 2006.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_Illustrated_awards",
+    "title": "Pro Wrestling Illustrated awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Lita",
+    "aliases": [],
+    "wiki": "Lita (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "midcarder"
+   },
+   {
+    "name": "Samoa Joe",
+    "aliases": [],
+    "wiki": "Samoa Joe",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "The Nexus",
+    "aliases": [
+     "Nexus"
+    ],
+    "wiki": "The Nexus (professional wrestling)",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Aces & Eights",
+    "aliases": [
+     "Aces and Eights"
+    ],
+    "wiki": "Aces & Eights",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "The Authority",
+    "aliases": [
+     "Authority"
+    ],
+    "wiki": "The Authority (professional wrestling)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Ambrose",
+     "Jon Moxley"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   }
+  ]
  }
 ]
