@@ -1,0 +1,239 @@
+[
+ {
+  "id": "wwe-diva-search-finalists-2004-2007",
+  "text": "Name a finalist from the WWE Diva Search between 2004 and 2007.",
+  "scope": "The final ten of the 2004 Diva Search and the eight televised contestants each year from 2005 to 2007.",
+  "explanation": "Michelle McCool finished seventh in 2004 but still earned a WWE contract, and went into the WWE Hall of Fame in 2025.",
+  "category": "womens",
+  "themes": [
+   "womens",
+   "ruthless-aggression"
+  ],
+  "difficulty": 4,
+  "cutoff": "2007-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Diva_Search",
+    "title": "WWE Diva Search (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Christy Hemme",
+    "aliases": [],
+    "wiki": "Christy Hemme",
+    "est": "midcarder"
+   },
+   {
+    "name": "Carmella DeCesare",
+    "aliases": [],
+    "wiki": "Carmella DeCesare",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Joy Giovanni",
+    "aliases": [],
+    "wiki": "Joy Giovanni",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Amy Weber",
+    "aliases": [],
+    "wiki": "Amy Weber",
+    "est": "world-champion"
+   },
+   {
+    "name": "Maria",
+    "aliases": [
+     "Maria Kanellis"
+    ],
+    "wiki": "Maria Kanellis",
+    "est": "undercard"
+   },
+   {
+    "name": "Tracie Wright",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Michelle McCool",
+    "aliases": [
+     "McCool"
+    ],
+    "wiki": "Michelle McCool",
+    "est": "undercard"
+   },
+   {
+    "name": "Chandra Costello",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Camille Anderson",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Julia Costello",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Ashley Massaro",
+    "aliases": [
+     "Ashley"
+    ],
+    "wiki": "Ashley Massaro",
+    "est": "undercard"
+   },
+   {
+    "name": "Leyla Milani",
+    "aliases": [],
+    "wiki": "Leyla Milani",
+    "est": "world-champion"
+   },
+   {
+    "name": "Elisabeth Rouffaer",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Kristal Marshall",
+    "aliases": [
+     "Kristal"
+    ],
+    "wiki": "Kristal Marshall",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Summer DeLin",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Cameron Haven",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Simona Fusco",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Leilene Ondrade",
+    "aliases": [
+     "Alexis Ondrade"
+    ],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Layla",
+    "aliases": [
+     "Layla El"
+    ],
+    "wiki": "Layla El",
+    "est": "undercard"
+   },
+   {
+    "name": "Jennifer England",
+    "aliases": [],
+    "wiki": "Jennifer England",
+    "est": "world-champion"
+   },
+   {
+    "name": "J.T. Tinney",
+    "aliases": [
+     "JT Tinney"
+    ],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Rosa Mendes",
+    "aliases": [
+     "Milena Roucka"
+    ],
+    "wiki": "Rosa Mendes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Erica Chevillar",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Rebecca DiPietro",
+    "aliases": [],
+    "wiki": "Rebecca DiPietro",
+    "est": "world-champion"
+   },
+   {
+    "name": "Maryse",
+    "aliases": [
+     "Maryse Ouellet"
+    ],
+    "wiki": "Maryse Ouellet",
+    "est": "undercard"
+   },
+   {
+    "name": "Amy Zidian",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Eve Torres",
+    "aliases": [
+     "Eve"
+    ],
+    "wiki": "Eve Torres",
+    "est": "undercard"
+   },
+   {
+    "name": "Brooke Gilbertsen",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Lena Yada",
+    "aliases": [],
+    "wiki": "Lena Yada",
+    "est": "world-champion"
+   },
+   {
+    "name": "Taryn Terrell",
+    "aliases": [],
+    "wiki": "Taryn Terrell",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jessica Hatch",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "J. Kim",
+    "aliases": [
+     "J Kim"
+    ],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Lyndy Frieson",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Naomi Kirk",
+    "aliases": [],
+    "est": "hall-of-famer"
+   }
+  ]
+ }
+]

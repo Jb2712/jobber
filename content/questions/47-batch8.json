@@ -1191,5 +1191,410 @@
     "est": "undercard"
    }
   ]
+ },
+ {
+  "id": "raw-guest-hosts-2009-2010",
+  "text": "Name someone who guest-hosted WWE Raw in 2009 or 2010.",
+  "scope": "Everyone who served as a Raw guest host from June 2009 to May 2010. Duos and groups count, and any member of one is accepted.",
+  "explanation": "Bob Barker's turn as host earned him Guest Host of the Year at the 2009 Slammy Awards.",
+  "category": "pg-era",
+  "themes": [],
+  "difficulty": 2,
+  "cutoff": "2010-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Raw_guest_hosts",
+    "title": "List of WWE Raw guest hosts (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "Ted DiBiase",
+    "aliases": [
+     "Million Dollar Man",
+     "Ted Dibiase Sr"
+    ],
+    "wiki": "Ted DiBiase",
+    "est": "midcarder"
+   },
+   {
+    "name": "Seth Green",
+    "aliases": [],
+    "wiki": "Seth Green",
+    "est": "main-eventer"
+   },
+   {
+    "name": "ZZ Top",
+    "aliases": [
+     "Billy Gibbons",
+     "Dusty Hill"
+    ],
+    "wiki": "ZZ Top",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shaquille O'Neal",
+    "aliases": [
+     "Shaq",
+     "Shaquille ONeal",
+     "Shaquille Oneal"
+    ],
+    "wiki": "Shaquille O'Neal",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeremy Piven",
+    "aliases": [],
+    "wiki": "Jeremy Piven",
+    "est": "world-champion"
+   },
+   {
+    "name": "Sgt. Slaughter",
+    "aliases": [
+     "Sgt Slaughter",
+     "Sergeant Slaughter"
+    ],
+    "wiki": "Sgt. Slaughter",
+    "est": "midcarder"
+   },
+   {
+    "name": "Freddie Prinze Jr.",
+    "aliases": [
+     "Freddie Prinze"
+    ],
+    "wiki": "Freddie Prinze Jr.",
+    "est": "world-champion"
+   },
+   {
+    "name": "Floyd Mayweather Jr.",
+    "aliases": [
+     "Floyd Mayweather",
+     "Mayweather"
+    ],
+    "wiki": "Floyd Mayweather Jr.",
+    "est": "undercard"
+   },
+   {
+    "name": "Dusty Rhodes",
+    "aliases": [
+     "The American Dream"
+    ],
+    "wiki": "Dusty Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bob Barker",
+    "aliases": [],
+    "wiki": "Bob Barker",
+    "est": "midcarder"
+   },
+   {
+    "name": "Trish Stratus",
+    "aliases": [],
+    "wiki": "Trish Stratus",
+    "est": "midcarder"
+   },
+   {
+    "name": "Cedric the Entertainer",
+    "aliases": [],
+    "wiki": "Cedric the Entertainer",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Al Sharpton",
+    "aliases": [
+     "Reverend Al Sharpton"
+    ],
+    "wiki": "Al Sharpton",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ben Roethlisberger",
+    "aliases": [],
+    "wiki": "Ben Roethlisberger",
+    "est": "world-champion"
+   },
+   {
+    "name": "Nancy O'Dell",
+    "aliases": [
+     "Nancy ODell"
+    ],
+    "wiki": "Nancy O'Dell",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Maria Menounos",
+    "aliases": [],
+    "wiki": "Maria Menounos",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Snoop Dogg",
+    "aliases": [
+     "Snoop Dog",
+     "Snoop"
+    ],
+    "wiki": "Snoop Dogg",
+    "est": "undercard"
+   },
+   {
+    "name": "Kyle Busch",
+    "aliases": [],
+    "wiki": "Kyle Busch",
+    "est": "world-champion"
+   },
+   {
+    "name": "Joey Logano",
+    "aliases": [],
+    "wiki": "Joey Logano",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Ozzy Osbourne",
+    "aliases": [
+     "Ozzy"
+    ],
+    "wiki": "Ozzy Osbourne",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sharon Osbourne",
+    "aliases": [],
+    "wiki": "Sharon Osbourne",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ricky Hatton",
+    "aliases": [],
+    "wiki": "Ricky Hatton",
+    "est": "world-champion"
+   },
+   {
+    "name": "Roddy Piper",
+    "aliases": [
+     "Rowdy Roddy Piper"
+    ],
+    "wiki": "Roddy Piper",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jesse Ventura",
+    "aliases": [
+     "The Body"
+    ],
+    "wiki": "Jesse Ventura",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Verne Troyer",
+    "aliases": [
+     "Mini-Me"
+    ],
+    "wiki": "Verne Troyer",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mark Cuban",
+    "aliases": [],
+    "wiki": "Mark Cuban",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Dennis Miller",
+    "aliases": [],
+    "wiki": "Dennis Miller",
+    "est": "world-champion"
+   },
+   {
+    "name": "Johnny Damon",
+    "aliases": [],
+    "wiki": "Johnny Damon",
+    "est": "world-champion"
+   },
+   {
+    "name": "Timbaland",
+    "aliases": [],
+    "wiki": "Timbaland",
+    "est": "world-champion"
+   },
+   {
+    "name": "Bret Hart",
+    "aliases": [
+     "Bret Hitman Hart",
+     "Bret The Hitman Hart",
+     "The Hitman",
+     "Brett Hart"
+    ],
+    "wiki": "Bret Hart",
+    "est": "undercard"
+   },
+   {
+    "name": "Mike Tyson",
+    "aliases": [
+     "Iron Mike"
+    ],
+    "wiki": "Mike Tyson",
+    "est": "undercard"
+   },
+   {
+    "name": "Jon Heder",
+    "aliases": [],
+    "wiki": "Jon Heder",
+    "est": "world-champion"
+   },
+   {
+    "name": "Don Johnson",
+    "aliases": [],
+    "wiki": "Don Johnson",
+    "est": "world-champion"
+   },
+   {
+    "name": "Dulé Hill",
+    "aliases": [
+     "Dule Hill"
+    ],
+    "wiki": "Dulé Hill",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "William Shatner",
+    "aliases": [],
+    "wiki": "William Shatner",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Carl Edwards",
+    "aliases": [],
+    "wiki": "Carl Edwards",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Jerry Springer",
+    "aliases": [],
+    "wiki": "Jerry Springer",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jewel",
+    "aliases": [],
+    "wiki": "Jewel (singer)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Ty Murray",
+    "aliases": [],
+    "wiki": "Ty Murray",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Cheech & Chong",
+    "aliases": [
+     "Cheech and Chong",
+     "Cheech Marin",
+     "Tommy Chong"
+    ],
+    "wiki": "Cheech & Chong",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Criss Angel",
+    "aliases": [],
+    "wiki": "Criss Angel",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Stone Cold Steve Austin",
+    "aliases": [
+     "Steve Austin",
+     "Stone Cold",
+     "Steve Williams"
+    ],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "undercard"
+   },
+   {
+    "name": "Pete Rose",
+    "aliases": [],
+    "wiki": "Pete Rose",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rob Corddry",
+    "aliases": [],
+    "wiki": "Rob Corddry",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Clark Duke",
+    "aliases": [],
+    "wiki": "Clark Duke",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Craig Robinson",
+    "aliases": [],
+    "wiki": "Craig Robinson (actor)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "David Otunga",
+    "aliases": [],
+    "wiki": "David Otunga",
+    "est": "world-champion"
+   },
+   {
+    "name": "David Hasselhoff",
+    "aliases": [],
+    "wiki": "David Hasselhoff",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Will Forte",
+    "aliases": [],
+    "wiki": "Will Forte",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kristen Wiig",
+    "aliases": [],
+    "wiki": "Kristen Wiig",
+    "est": "world-champion"
+   },
+   {
+    "name": "Ryan Phillippe",
+    "aliases": [],
+    "wiki": "Ryan Phillippe",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Wayne Brady",
+    "aliases": [],
+    "wiki": "Wayne Brady",
+    "est": "world-champion"
+   },
+   {
+    "name": "Flavor Flav",
+    "aliases": [],
+    "wiki": "Flavor Flav",
+    "est": "main-eventer"
+   }
+  ]
  }
 ]

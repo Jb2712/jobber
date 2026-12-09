@@ -1,0 +1,1241 @@
+[
+ {
+  "id": "survivor-series-2005-team-raw-vs-team-smackdown",
+  "text": "Name a wrestler in the Team Raw vs. Team SmackDown elimination match at Survivor Series 2005.",
+  "scope": "The ten wrestlers on Team Raw and Team SmackDown in the traditional elimination match at Survivor Series 2005.",
+  "explanation": "Randy Orton was the sole survivor for a third straight year. Then The Undertaker emerged from a burning casket.",
+  "category": "events",
+  "themes": [
+   "ruthless-aggression"
+  ],
+  "difficulty": 3,
+  "cutoff": "2005-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Survivor_Series_(2005)",
+    "title": "Survivor Series (2005) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "Bobby Lashley",
+    "aliases": [
+     "Lashley"
+    ],
+    "wiki": "Bobby Lashley",
+    "est": "midcarder"
+   },
+   {
+    "name": "JBL",
+    "aliases": [
+     "John Bradshaw Layfield",
+     "Bradshaw"
+    ],
+    "wiki": "John \"Bradshaw\" Layfield",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "jobber"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "Carlito",
+    "aliases": [],
+    "wiki": "Carlito (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Masters",
+    "aliases": [],
+    "wiki": "Chris Masters",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "survivor-series-2009-mens-elimination-matches",
+  "text": "Name a wrestler in one of the two men's elimination matches at Survivor Series 2009.",
+  "scope": "The twenty wrestlers in Team Miz vs. Team Morrison and Team Kingston vs. Team Orton at Survivor Series 2009.",
+  "explanation": "Kofi Kingston was the sole survivor against Randy Orton's team. Team Miz finished with three survivors: The Miz, Drew McIntyre and Sheamus.",
+  "category": "events",
+  "themes": [],
+  "difficulty": 3,
+  "cutoff": "2009-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Survivor_Series_(2009)",
+    "title": "Survivor Series (2009) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [
+     "Swagger",
+     "Jake Hager"
+    ],
+    "wiki": "Jake Hager",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Evan Bourne",
+    "aliases": [
+     "Matt Sydal"
+    ],
+    "wiki": "Matt Sydal",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Finlay",
+    "aliases": [
+     "Fit Finlay"
+    ],
+    "wiki": "Fit Finlay",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   },
+   {
+    "name": "Christian",
+    "aliases": [
+     "Christian Cage",
+     "Captain Charisma"
+    ],
+    "wiki": "Christian Cage",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "MVP",
+    "aliases": [
+     "Montel Vontavious Porter"
+    ],
+    "wiki": "Montel Vontavious Porter",
+    "est": "main-eventer"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "jobber"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ted DiBiase Jr.",
+    "aliases": [
+     "Ted DiBiase",
+     "Ted Dibiase Jr"
+    ],
+    "wiki": "Ted DiBiase Jr.",
+    "est": "main-eventer"
+   },
+   {
+    "name": "William Regal",
+    "aliases": [
+     "King Regal",
+     "Lord Steven Regal",
+     "Steven Regal"
+    ],
+    "wiki": "William Regal",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "survivor-series-2009-team-mickie-vs-team-michelle",
+  "text": "Name a Diva in the Team Mickie vs. Team Michelle elimination match at Survivor Series 2009.",
+  "scope": "The ten women on Team Mickie and Team Michelle in the women's elimination match at Survivor Series 2009.",
+  "explanation": "Melina and Mickie James were the survivors for Team Mickie.",
+  "category": "womens",
+  "themes": [
+   "womens"
+  ],
+  "difficulty": 3,
+  "cutoff": "2009-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Survivor_Series_(2009)",
+    "title": "Survivor Series (2009) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Mickie James",
+    "aliases": [],
+    "wiki": "Mickie James",
+    "est": "jobber"
+   },
+   {
+    "name": "Melina",
+    "aliases": [
+     "Melina Perez"
+    ],
+    "wiki": "Melina Perez",
+    "est": "undercard"
+   },
+   {
+    "name": "Eve Torres",
+    "aliases": [
+     "Eve"
+    ],
+    "wiki": "Eve Torres",
+    "est": "midcarder"
+   },
+   {
+    "name": "Gail Kim",
+    "aliases": [],
+    "wiki": "Gail Kim",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kelly Kelly",
+    "aliases": [
+     "Barbie Blank"
+    ],
+    "wiki": "Kelly Kelly",
+    "est": "undercard"
+   },
+   {
+    "name": "Michelle McCool",
+    "aliases": [
+     "McCool"
+    ],
+    "wiki": "Michelle McCool",
+    "est": "undercard"
+   },
+   {
+    "name": "Beth Phoenix",
+    "aliases": [
+     "Glamazon"
+    ],
+    "wiki": "Beth Phoenix",
+    "est": "undercard"
+   },
+   {
+    "name": "Alicia Fox",
+    "aliases": [
+     "Foxy"
+    ],
+    "wiki": "Alicia Fox",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jillian Hall",
+    "aliases": [
+     "Jillian"
+    ],
+    "wiki": "Jillian Hall",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Layla",
+    "aliases": [
+     "Layla El"
+    ],
+    "wiki": "Layla El",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "iwgp-heavyweight-champions-2005-2015",
+  "text": "Name an IWGP Heavyweight Champion from 2005 to 2015.",
+  "scope": "Wrestlers who held New Japan Pro-Wrestling's IWGP Heavyweight Championship at any point from 2005 to 2015.",
+  "explanation": "Brock Lesnar won the title in a three-way match in October 2005.",
+  "category": "championships",
+  "themes": [
+   "championships"
+  ],
+  "difficulty": 5,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_IWGP_Heavyweight_Champions",
+    "title": "List of IWGP Heavyweight Champions (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Hiroyoshi Tenzan",
+    "aliases": [
+     "Tenzan"
+    ],
+    "wiki": "Hiroyoshi Tenzan",
+    "est": "world-champion"
+   },
+   {
+    "name": "Satoshi Kojima",
+    "aliases": [
+     "Kojima"
+    ],
+    "wiki": "Satoshi Kojima",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kazuyuki Fujita",
+    "aliases": [],
+    "wiki": "Kazuyuki Fujita",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "jobber"
+   },
+   {
+    "name": "Hiroshi Tanahashi",
+    "aliases": [
+     "Tanahashi"
+    ],
+    "wiki": "Hiroshi Tanahashi",
+    "est": "midcarder"
+   },
+   {
+    "name": "Yuji Nagata",
+    "aliases": [
+     "Nagata"
+    ],
+    "wiki": "Yuji Nagata",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shinsuke Nakamura",
+    "aliases": [
+     "Nakamura",
+     "Shinsuke"
+    ],
+    "wiki": "Shinsuke Nakamura",
+    "est": "undercard"
+   },
+   {
+    "name": "Keiji Muto",
+    "aliases": [
+     "The Great Muta",
+     "Great Muta"
+    ],
+    "wiki": "Keiji Muto",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Manabu Nakanishi",
+    "aliases": [],
+    "wiki": "Manabu Nakanishi",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Togi Makabe",
+    "aliases": [
+     "Makabe"
+    ],
+    "wiki": "Togi Makabe",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kazuchika Okada",
+    "aliases": [
+     "Okada"
+    ],
+    "wiki": "Kazuchika Okada",
+    "est": "midcarder"
+   },
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "summerslam-main-eventers-2005-2015",
+  "text": "Name a wrestler who competed in a SummerSlam main event from 2005 to 2015.",
+  "scope": "Wrestlers in the main event of SummerSlam from 2005 to 2015, including the 2010 seven-on-seven tag and the cash-in matches that followed in 2011 and 2013.",
+  "explanation": "John Cena was in six of these eleven main events.",
+  "category": "events",
+  "themes": [],
+  "difficulty": 2,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/SummerSlam",
+    "title": "SummerSlam (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Hulk Hogan",
+    "aliases": [
+     "Hogan",
+     "Hollywood Hogan",
+     "Terry Bollea",
+     "Hulkster"
+    ],
+    "wiki": "Hulk Hogan",
+    "est": "undercard"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Bret Hart",
+    "aliases": [
+     "Bret Hitman Hart",
+     "Bret The Hitman Hart",
+     "The Hitman",
+     "Brett Hart"
+    ],
+    "wiki": "Bret Hart",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "midcarder"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Wade Barrett",
+    "aliases": [
+     "King Barrett",
+     "Bad News Barrett"
+    ],
+    "wiki": "Wade Barrett",
+    "est": "midcarder"
+   },
+   {
+    "name": "Darren Young",
+    "aliases": [],
+    "wiki": "Darren Young",
+    "est": "world-champion"
+   },
+   {
+    "name": "David Otunga",
+    "aliases": [],
+    "wiki": "David Otunga",
+    "est": "world-champion"
+   },
+   {
+    "name": "Heath Slater",
+    "aliases": [],
+    "wiki": "Heath Slater",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Justin Gabriel",
+    "aliases": [
+     "PJ Black"
+    ],
+    "wiki": "Justin Gabriel",
+    "est": "world-champion"
+   },
+   {
+    "name": "Michael Tarver",
+    "aliases": [],
+    "wiki": "Michael Tarver",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Skip Sheffield",
+    "aliases": [
+     "Ryback"
+    ],
+    "wiki": "Ryback",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [
+     "Alberto Delrio",
+     "Del Rio",
+     "Alberto El Patron"
+    ],
+    "wiki": "Alberto Del Rio",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "survivor-series-2013-shield-and-real-americans-match",
+  "text": "Name a wrestler in The Shield and The Real Americans vs. Rhodes, Goldust, Rey Mysterio and The Usos at Survivor Series 2013.",
+  "scope": "The ten men in the five-on-five elimination match at Survivor Series 2013.",
+  "explanation": "Roman Reigns eliminated four of the five opponents and was the sole survivor.",
+  "category": "events",
+  "themes": [
+   "factions"
+  ],
+  "difficulty": 3,
+  "cutoff": "2013-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Survivor_Series_(2013)",
+    "title": "Survivor Series (2013) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Ambrose",
+     "Jon Moxley"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "undercard"
+   },
+   {
+    "name": "Antonio Cesaro",
+    "aliases": [
+     "Cesaro",
+     "Claudio Castagnoli"
+    ],
+    "wiki": "Claudio Castagnoli",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [
+     "Swagger",
+     "Jake Hager"
+    ],
+    "wiki": "Jake Hager",
+    "est": "midcarder"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "undercard"
+   },
+   {
+    "name": "Goldust",
+    "aliases": [
+     "Dustin Rhodes"
+    ],
+    "wiki": "Dustin Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Jey Uso",
+    "aliases": [
+     "Main Event Jey Uso",
+     "Yeet"
+    ],
+    "wiki": "Jey Uso",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jimmy Uso",
+    "aliases": [],
+    "wiki": "Jimmy Uso",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "survivor-series-2013-true-divas",
+  "text": "Name a member of the True Divas team at Survivor Series 2013.",
+  "scope": "The seven women on the True Divas team in the elimination match against the Total Divas cast at Survivor Series 2013.",
+  "explanation": "The True Divas lost to the cast of the Total Divas reality show.",
+  "category": "womens",
+  "themes": [
+   "womens"
+  ],
+  "difficulty": 4,
+  "cutoff": "2013-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Survivor_Series_(2013)",
+    "title": "Survivor Series (2013) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "AJ Lee",
+    "aliases": [
+     "A.J. Lee",
+     "AJ Mendez"
+    ],
+    "wiki": "AJ Lee",
+    "est": "jobber"
+   },
+   {
+    "name": "Aksana",
+    "aliases": [],
+    "wiki": "Aksana (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Alicia Fox",
+    "aliases": [
+     "Foxy"
+    ],
+    "wiki": "Alicia Fox",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kaitlyn",
+    "aliases": [],
+    "wiki": "Kaitlyn (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Rosa Mendes",
+    "aliases": [],
+    "wiki": "Rosa Mendes",
+    "est": "world-champion"
+   },
+   {
+    "name": "Summer Rae",
+    "aliases": [],
+    "wiki": "Summer Rae",
+    "est": "midcarder"
+   },
+   {
+    "name": "Tamina",
+    "aliases": [
+     "Tamina Snuka"
+    ],
+    "wiki": "Tamina Snuka",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "raw-and-smackdown-theme-artists-2005-2015",
+  "text": "Name an artist whose song was used as the theme of Raw or SmackDown between 2005 and 2015.",
+  "scope": "Performers of the opening themes of Raw and SmackDown in use at any point from 2005 to 2015, including one-off themes for special episodes.",
+  "explanation": "Nickelback's 'Burn It to the Ground' opened Raw from November 2009 to July 2012.",
+  "category": "pg-era",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Raw",
+    "title": "WWE Raw (Wikipedia)",
+    "accessed": "2026-12-09"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_SmackDown",
+    "title": "WWE SmackDown (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Union Underground",
+    "aliases": [
+     "Union Underground",
+     "Across the Nation"
+    ],
+    "wiki": "The Union Underground",
+    "est": "world-champion"
+   },
+   {
+    "name": "Papa Roach",
+    "aliases": [
+     "To Be Loved"
+    ],
+    "wiki": "Papa Roach",
+    "est": "midcarder"
+   },
+   {
+    "name": "Nickelback",
+    "aliases": [
+     "Burn It to the Ground"
+    ],
+    "wiki": "Nickelback",
+    "est": "undercard"
+   },
+   {
+    "name": "Outasight",
+    "aliases": [
+     "Tonight Is the Night"
+    ],
+    "wiki": "Outasight",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "CFO$",
+    "aliases": [
+     "CFOS",
+     "The Night",
+     "This Life",
+     "Black and Blue"
+    ],
+    "wiki": "CFO$",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Drowning Pool",
+    "aliases": [
+     "Rise Up"
+    ],
+    "wiki": "Drowning Pool",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jim Johnston",
+    "aliases": [
+     "If You Rock Like Me"
+    ],
+    "wiki": "Jim Johnston (composer)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Divide the Day",
+    "aliases": [
+     "Let It Roll"
+    ],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Green Day",
+    "aliases": [
+     "Know Your Enemy"
+    ],
+    "wiki": "Green Day",
+    "est": "undercard"
+   },
+   {
+    "name": "7Lions",
+    "aliases": [
+     "Born 2 Run"
+    ],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Fall Out Boy",
+    "aliases": [
+     "Centuries"
+    ],
+    "wiki": "Fall Out Boy",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "bound-for-glory-main-eventers-2005-2015",
+  "text": "Name a wrestler who competed in the main event of TNA's Bound for Glory from 2005 to 2015.",
+  "scope": "Wrestlers in the main event of TNA's flagship show Bound for Glory from 2005 to 2015, under the ring name they used then.",
+  "explanation": "Sting headlined four Bound for Glorys in a row, from 2006 to 2009.",
+  "category": "events",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/TNA_Bound_for_Glory",
+    "title": "TNA Bound for Glory (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Jeff Jarrett",
+    "aliases": [
+     "Double J"
+    ],
+    "wiki": "Jeff Jarrett",
+    "est": "undercard"
+   },
+   {
+    "name": "Rhino",
+    "aliases": [
+     "Rhyno"
+    ],
+    "wiki": "Rhyno",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sting",
+    "aliases": [
+     "Steve Borden"
+    ],
+    "wiki": "Sting (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "undercard"
+   },
+   {
+    "name": "Samoa Joe",
+    "aliases": [],
+    "wiki": "Samoa Joe",
+    "est": "undercard"
+   },
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mr. Anderson",
+    "aliases": [
+     "Ken Anderson",
+     "Mr. Kennedy"
+    ],
+    "wiki": "Ken Anderson (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bobby Roode",
+    "aliases": [
+     "Glorious",
+     "Robert Roode"
+    ],
+    "wiki": "Bobby Roode",
+    "est": "midcarder"
+   },
+   {
+    "name": "Austin Aries",
+    "aliases": [],
+    "wiki": "Austin Aries",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bully Ray",
+    "aliases": [
+     "Bubba Ray Dudley"
+    ],
+    "wiki": "Bully Ray",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Great Muta",
+    "aliases": [
+     "Great Muta",
+     "Keiji Muto"
+    ],
+    "wiki": "Keiji Muto",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Tajiri",
+    "aliases": [],
+    "wiki": "Yoshihiro Tajiri",
+    "est": "world-champion"
+   },
+   {
+    "name": "James Storm",
+    "aliases": [],
+    "wiki": "James Storm",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Great Sanada",
+    "aliases": [
+     "Great Sanada",
+     "Seiya Sanada",
+     "Sanada"
+    ],
+    "wiki": "Seiya Sanada",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Ethan Carter III",
+    "aliases": [
+     "EC3"
+    ],
+    "wiki": "Ethan Carter III",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Drew Galloway",
+    "aliases": [
+     "Drew McIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   }
+  ]
+ }
+]
