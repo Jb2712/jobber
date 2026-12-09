@@ -24,6 +24,21 @@ export interface Db {
 type Global = typeof globalThis & { __jobberDb?: Promise<Db> };
 const g = globalThis as Global;
 
+/**
+ * Pulls the postgres:// address out of DATABASE_URL. Providers' copy buttons often include extra text
+ * (`psql '…'`, `DATABASE_URL="…"`, surrounding quotes); without this, pg treats the value as a relative
+ * path and fails with the unhelpful "getaddrinfo ENOTFOUND base".
+ */
+export function databaseUrlFrom(raw: string): string {
+  const m = raw.match(/postgres(?:ql)?:\/\/[^\s'"`]+/);
+  if (!m) {
+    throw new Error(
+      'DATABASE_URL does not contain a postgresql:// address. Paste only the connection string, starting with postgresql:// (see docs/DEPLOY.md).',
+    );
+  }
+  return m[0];
+}
+
 async function createPg(url: string): Promise<Db> {
   const { Pool } = await import('pg');
   const pool = new Pool({
@@ -106,7 +121,13 @@ export async function migrate(db: Db): Promise<string[]> {
 
 export function createDb(): Promise<Db> {
   const url = process.env.DATABASE_URL;
-  if (url) return createPg(url);
+  if (url) {
+    try {
+      return createPg(databaseUrlFrom(url));
+    } catch (e) {
+      return Promise.reject(e);
+    }
+  }
   // Serverless hosts have a read-only disk, so the local fallback can't work there.
   if (process.env.VERCEL) return Promise.reject(new Error('DATABASE_URL is not set. Add it in the hosting settings (see docs/DEPLOY.md).'));
   return createPglite(process.env.PGLITE_DIR || `${process.cwd()}/.data/pglite`);
