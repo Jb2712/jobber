@@ -1157,6 +1157,20 @@
     ],
     "wiki": "Charlotte Flair",
     "est": "jobber"
+   },
+   {
+    "name": "Mickie James",
+    "aliases": [],
+    "wiki": "Mickie James",
+    "est": "undercard"
+   },
+   {
+    "name": "Jillian Hall",
+    "aliases": [
+     "Jillian"
+    ],
+    "wiki": "Jillian Hall",
+    "est": "main-eventer"
    }
   ]
  },
@@ -2152,7 +2166,7 @@
  {
   "id": "wwf-champions-1980s",
   "text": "Name a wrestler who held the WWF Championship in the 1980s.",
-  "scope": "Anyone who held the WWF (World Heavyweight) Championship between 1980 and 1989.",
+  "scope": "Anyone WWE recognises as holding the WWF (World Heavyweight) Championship between 1980 and 1989.",
   "explanation": "Bob Backlund's long reign ended in December 1983 against the Iron Sheik, who lost to Hulk Hogan weeks later. André the Giant's 1988 reign lasted mere seconds.",
   "category": "championships",
   "themes": [
@@ -2185,8 +2199,7 @@
    {
     "name": "The Iron Sheik",
     "aliases": [
-     "Iron Sheik",
-     "Sheik"
+     "Iron Sheik"
     ],
     "wiki": "The Iron Sheik",
     "est": "midcarder"

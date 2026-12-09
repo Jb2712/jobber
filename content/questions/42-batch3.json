@@ -67,7 +67,9 @@
    },
    {
     "name": "Seth Rollins",
-    "aliases": [],
+    "aliases": [
+     "Seth Freakin Rollins"
+    ],
     "wiki": "Seth Rollins",
     "est": "undercard"
    },
@@ -96,6 +98,24 @@
     "aliases": [],
     "wiki": "Shinsuke Nakamura",
     "est": "main-eventer"
+   },
+   {
+    "name": "Riddle",
+    "aliases": [
+     "Matt Riddle"
+    ],
+    "wiki": "Matt Riddle",
+    "est": "midcarder"
+   },
+   {
+    "name": "Finn Bálor",
+    "aliases": [
+     "Finn Balor",
+     "Prince Devitt",
+     "Balor"
+    ],
+    "wiki": "Finn Bálor",
+    "est": "undercard"
    }
   ]
  },
@@ -194,7 +214,9 @@
    },
    {
     "name": "Big E",
-    "aliases": [],
+    "aliases": [
+     "Big E Langston"
+    ],
     "wiki": "Big E",
     "est": "main-eventer"
    },
@@ -253,21 +275,26 @@
     "est": "midcarder"
    },
    {
-    "name": "Rey Mysterio",
-    "aliases": [],
-    "wiki": "Rey Mysterio",
-    "est": "undercard"
-   },
-   {
-    "name": "Sami Zayn",
-    "aliases": [],
-    "wiki": "Sami Zayn",
-    "est": "midcarder"
-   },
-   {
     "name": "Bobby Lashley",
     "aliases": [],
     "wiki": "Bobby Lashley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Luke Harper",
+    "aliases": [
+     "Brodie Lee",
+     "Harper"
+    ],
+    "wiki": "Brodie Lee",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Zack Ryder",
+    "aliases": [
+     "Matt Cardona"
+    ],
+    "wiki": "Zack Ryder",
     "est": "midcarder"
    }
   ]
@@ -1255,7 +1282,7 @@
  {
   "id": "light-heavyweight-champions",
   "text": "Name a wrestler who held the WWF Light Heavyweight Championship.",
-  "scope": "Holders of the WWF Light Heavyweight Championship, 1997–2001.",
+  "scope": "Holders of the WWF Light Heavyweight Championship from Taka Michinoku's December 1997 tournament win to 2001 (not the earlier J-Crown reigns in Japan).",
   "explanation": "Taka Michinoku won the first WWF Light Heavyweight title in 1997. Gillberg, a Goldberg parody, held it for over a year.",
   "category": "attitude-era",
   "themes": [
@@ -1331,6 +1358,28 @@
     "aliases": [],
     "wiki": "Sean Waltman",
     "est": "midcarder"
+   },
+   {
+    "name": "Scotty 2 Hotty",
+    "aliases": [
+     "Scotty Too Hotty"
+    ],
+    "wiki": "Scotty 2 Hotty",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jerry Lynn",
+    "aliases": [],
+    "wiki": "Jerry Lynn",
+    "est": "world-champion"
+   },
+   {
+    "name": "Tajiri",
+    "aliases": [
+     "Yoshihiro Tajiri"
+    ],
+    "wiki": "Yoshihiro Tajiri",
+    "est": "main-eventer"
    }
   ]
  },
@@ -1733,10 +1782,126 @@
     "est": "world-champion"
    },
    {
-    "name": "Kevin Nash",
-    "aliases": [],
-    "wiki": "Kevin Nash",
+    "name": "Hacksaw Jim Duggan",
+    "aliases": [
+     "Jim Duggan",
+     "Hacksaw",
+     "Hacksaw Duggan"
+    ],
+    "wiki": "Jim Duggan",
     "est": "midcarder"
+   },
+   {
+    "name": "Kensuke Sasaki",
+    "aliases": [],
+    "wiki": "Kensuke Sasaki",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "One Man Gang",
+    "aliases": [],
+    "wiki": "One Man Gang",
+    "est": "world-champion"
+   },
+   {
+    "name": "Steve McMichael",
+    "aliases": [
+     "Mongo"
+    ],
+    "wiki": "Steve McMichael",
+    "est": "world-champion"
+   },
+   {
+    "name": "Curt Hennig",
+    "aliases": [
+     "Mr. Perfect",
+     "Mr Perfect"
+    ],
+    "wiki": "Curt Hennig",
+    "est": "midcarder"
+   },
+   {
+    "name": "Roddy Piper",
+    "aliases": [
+     "Rowdy Roddy Piper"
+    ],
+    "wiki": "Roddy Piper",
+    "est": "undercard"
+   },
+   {
+    "name": "Sid Vicious",
+    "aliases": [
+     "Sid Eudy",
+     "Sycho Sid",
+     "Sid",
+     "Sid Justice"
+    ],
+    "wiki": "Sycho Sid",
+    "est": "midcarder"
+   },
+   {
+    "name": "Terry Funk",
+    "aliases": [
+     "Funk"
+    ],
+    "wiki": "Terry Funk",
+    "est": "midcarder"
+   },
+   {
+    "name": "Gen. Rection",
+    "aliases": [
+     "General Rection",
+     "Hugh Morrus"
+    ],
+    "wiki": "Hugh Morrus",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Chris Kanyon",
+    "aliases": [
+     "Kanyon"
+    ],
+    "wiki": "Chris Kanyon",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Tajiri",
+    "aliases": [
+     "Yoshihiro Tajiri"
+    ],
+    "wiki": "Yoshihiro Tajiri",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rhyno",
+    "aliases": [
+     "Rhino"
+    ],
+    "wiki": "Rhyno",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "jobber"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "David Flair",
+    "aliases": [],
+    "wiki": "David Flair",
+    "est": "world-champion"
    }
   ]
  },

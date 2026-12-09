@@ -1,0 +1,518 @@
+[
+ {
+  "id": "royal-rumble-winners-crowned-at-wrestlemania-2005-2015",
+  "text": "Name a Royal Rumble winner from 2005 to 2015 who won a world title at that year's WrestleMania.",
+  "scope": "Men's Royal Rumble winners from 2005 to 2015 who won the WWE or World Heavyweight Championship at that year's WrestleMania.",
+  "explanation": "Roman Reigns came closest to joining them: Seth Rollins cashed in Money in the Bank during his WrestleMania 31 main event and pinned him.",
+  "category": "royal-rumble",
+  "themes": [
+   "royal-rumble",
+   "wrestlemania"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Royal_Rumble_match",
+    "title": "Royal Rumble match (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "main-eventer"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   }
+  ]
+ },
+ {
+  "id": "money-in-the-bank-cash-in-victims-2006-2015",
+  "text": "Name a world champion who lost the title to a Money in the Bank cash-in from 2006 to 2015.",
+  "scope": "Champions who lost the WWE or World Heavyweight title to a successful cash-in, 2006–2015, including Brock Lesnar at WrestleMania 31.",
+  "explanation": "Edge set the template at New Year's Revolution 2006, cashing in on John Cena moments after Cena survived an Elimination Chamber match.",
+  "category": "championships",
+  "themes": [
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Money_in_the_Bank_ladder_match",
+    "title": "Money in the Bank ladder match (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [
+     "Alberto Delrio",
+     "Del Rio",
+     "Alberto El Patron"
+    ],
+    "wiki": "Alberto Del Rio",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "hall-of-fame-class-of-2007",
+  "text": "Name a member of the WWE Hall of Fame class of 2007.",
+  "scope": "Inductees at the 2007 WWE Hall of Fame ceremony, including both Wild Samoans.",
+  "explanation": "Dusty Rhodes headlined the class in Detroit, inducted by his sons Cody Rhodes and Goldust.",
+  "category": "hall-of-fame",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2007-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame",
+    "title": "WWE Hall of Fame (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Dusty Rhodes",
+    "aliases": [
+     "The American Dream"
+    ],
+    "wiki": "Dusty Rhodes",
+    "est": "undercard"
+   },
+   {
+    "name": "Jerry Lawler",
+    "aliases": [
+     "Jerry The King Lawler",
+     "The King"
+    ],
+    "wiki": "Jerry Lawler",
+    "est": "undercard"
+   },
+   {
+    "name": "Jim Ross",
+    "aliases": [
+     "Good Ol JR"
+    ],
+    "wiki": "Jim Ross",
+    "est": "undercard"
+   },
+   {
+    "name": "Curt Hennig",
+    "aliases": [
+     "Mr. Perfect",
+     "Mr Perfect"
+    ],
+    "wiki": "Curt Hennig",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mr. Fuji",
+    "aliases": [
+     "Mr Fuji",
+     "Fuji"
+    ],
+    "wiki": "Mr. Fuji",
+    "est": "midcarder"
+   },
+   {
+    "name": "Nick Bockwinkel",
+    "aliases": [],
+    "wiki": "Nick Bockwinkel",
+    "est": "world-champion"
+   },
+   {
+    "name": "The Sheik",
+    "aliases": [],
+    "wiki": "The Sheik (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Afa",
+    "aliases": [
+     "Afa Anoa'i"
+    ],
+    "wiki": "Afa Anoa'i",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sika",
+    "aliases": [
+     "Sika Anoa'i"
+    ],
+    "wiki": "Sika Anoa'i",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "hall-of-fame-class-of-2008",
+  "text": "Name a member of the WWE Hall of Fame class of 2008.",
+  "scope": "Inductees at the 2008 WWE Hall of Fame ceremony, including both Brisco Brothers.",
+  "explanation": "Ric Flair headlined the class in Orlando, inducted by Triple H. The Rock inducted both his father, Rocky Johnson, and his grandfather, Peter Maivia.",
+  "category": "hall-of-fame",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2008-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame",
+    "title": "WWE Hall of Fame (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "undercard"
+   },
+   {
+    "name": "Rocky Johnson",
+    "aliases": [],
+    "wiki": "Rocky Johnson",
+    "est": "midcarder"
+   },
+   {
+    "name": "Peter Maivia",
+    "aliases": [
+     "High Chief Peter Maivia"
+    ],
+    "wiki": "Peter Maivia",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mae Young",
+    "aliases": [],
+    "wiki": "Mae Young",
+    "est": "midcarder"
+   },
+   {
+    "name": "Gordon Solie",
+    "aliases": [],
+    "wiki": "Gordon Solie",
+    "est": "world-champion"
+   },
+   {
+    "name": "Eddie Graham",
+    "aliases": [],
+    "wiki": "Eddie Graham",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Jack Brisco",
+    "aliases": [],
+    "wiki": "Jack Brisco",
+    "est": "world-champion"
+   },
+   {
+    "name": "Gerald Brisco",
+    "aliases": [
+     "Jerry Brisco"
+    ],
+    "wiki": "Gerald Brisco",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "wrestlemania-venues-2005-2015",
+  "text": "Name a venue that hosted WrestleMania between 2005 and 2015.",
+  "scope": "Arenas and stadiums that hosted WrestleMania 21 to WrestleMania 31, by their name at the time or their current name.",
+  "explanation": "Sun Life Stadium drew the era's biggest crowd, 78,363, for The Rock vs. John Cena at WrestleMania XXVIII.",
+  "category": "events",
+  "themes": [
+   "wrestlemania"
+  ],
+  "difficulty": 5,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania",
+    "title": "WrestleMania (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Staples Center",
+    "aliases": [
+     "Crypto.com Arena",
+     "Staples Centre"
+    ],
+    "wiki": "Crypto.com Arena",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Allstate Arena",
+    "aliases": [
+     "Rosemont Horizon"
+    ],
+    "wiki": "Allstate Arena",
+    "est": "world-champion"
+   },
+   {
+    "name": "Ford Field",
+    "aliases": [],
+    "wiki": "Ford Field",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Florida Citrus Bowl",
+    "aliases": [
+     "Citrus Bowl",
+     "Orlando Citrus Bowl",
+     "Camping World Stadium"
+    ],
+    "wiki": "Camping World Stadium",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Reliant Stadium",
+    "aliases": [
+     "NRG Stadium"
+    ],
+    "wiki": "NRG Stadium",
+    "est": "world-champion"
+   },
+   {
+    "name": "University of Phoenix Stadium",
+    "aliases": [
+     "State Farm Stadium"
+    ],
+    "wiki": "State Farm Stadium",
+    "est": "world-champion"
+   },
+   {
+    "name": "Georgia Dome",
+    "aliases": [],
+    "wiki": "Georgia Dome",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sun Life Stadium",
+    "aliases": [
+     "Hard Rock Stadium"
+    ],
+    "wiki": "Hard Rock Stadium",
+    "est": "world-champion"
+   },
+   {
+    "name": "MetLife Stadium",
+    "aliases": [],
+    "wiki": "MetLife Stadium",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mercedes-Benz Superdome",
+    "aliases": [
+     "Superdome",
+     "Louisiana Superdome",
+     "Caesars Superdome"
+    ],
+    "wiki": "Caesars Superdome",
+    "est": "midcarder"
+   },
+   {
+    "name": "Levi's Stadium",
+    "aliases": [
+     "Levis Stadium"
+    ],
+    "wiki": "Levi's Stadium",
+    "est": "main-eventer"
+   }
+  ]
+ }
+]

@@ -834,7 +834,8 @@
     "name": "British Bulldog",
     "aliases": [
      "Davey Boy Smith",
-     "Bulldog"
+     "Bulldog",
+     "The British Bulldog"
     ],
     "wiki": "Davey Boy Smith",
     "est": "midcarder"
@@ -1009,6 +1010,15 @@
     ],
     "wiki": "Rob Van Dam",
     "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
    }
   ]
  },
@@ -1023,17 +1033,17 @@
   ],
   "difficulty": 4,
   "cutoff": "2015-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
-    "url": "https://en.wikipedia.org/wiki/Tough_Enough",
-    "title": "Tough Enough (Wikipedia)",
-    "accessed": "2026-12-08"
+    "url": "https://en.wikipedia.org/wiki/WWE_Tough_Enough",
+    "title": "WWE Tough Enough (Wikipedia)",
+    "accessed": "2026-12-09"
    }
   ],
   "verification": {
-   "method": "pending",
-   "date": "2026-12-08",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
    "by": "content-team"
   },
   "answers": [
@@ -1054,9 +1064,9 @@
     "est": "main-eventer"
    },
    {
-    "name": "Linda Miller",
+    "name": "Linda Miles",
     "aliases": [],
-    "wiki": "Linda Miller (wrestler)",
+    "wiki": "Linda Miles",
     "est": "hall-of-famer"
    },
    {
@@ -1679,12 +1689,6 @@
     "est": "midcarder"
    },
    {
-    "name": "Salvatore Bellomo",
-    "aliases": [],
-    "wiki": "Salvatore Bellomo",
-    "est": "hall-of-famer"
-   },
-   {
     "name": "Don Muraco",
     "aliases": [],
     "wiki": "Don Muraco",
@@ -1795,6 +1799,12 @@
     ],
     "wiki": "Rhyno",
     "est": "main-eventer"
+   },
+   {
+    "name": "Steve Corino",
+    "aliases": [],
+    "wiki": "Steve Corino",
+    "est": "world-champion"
    }
   ]
  },

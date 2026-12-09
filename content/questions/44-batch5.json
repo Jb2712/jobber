@@ -1,0 +1,2036 @@
+[
+ {
+  "id": "wrestlemania-main-eventers-2010s",
+  "text": "Name a wrestler who competed in the main event of a WrestleMania in the 2010s.",
+  "scope": "Main event participants at WrestleMania XXVI (2010) through WrestleMania 35 (2019).",
+  "explanation": "Roman Reigns main-evented four WrestleManias in a row, from WrestleMania 31 to WrestleMania 34.",
+  "category": "wrestlemania",
+  "themes": [
+   "wrestlemania"
+  ],
+  "difficulty": 2,
+  "cutoff": "2019-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WrestleMania_main_events",
+    "title": "List of WrestleMania main events (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "jobber"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "midcarder"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "midcarder"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Becky Lynch",
+    "aliases": [
+     "The Man",
+     "Becky"
+    ],
+    "wiki": "Becky Lynch",
+    "est": "undercard"
+   },
+   {
+    "name": "Charlotte Flair",
+    "aliases": [
+     "Charlotte",
+     "Ashley Fliehr"
+    ],
+    "wiki": "Charlotte Flair",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ronda Rousey",
+    "aliases": [
+     "Rowdy Ronda",
+     "Ronda"
+    ],
+    "wiki": "Ronda Rousey",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "john-cena-wrestlemania-opponents",
+  "text": "Name a wrestler John Cena faced in a match at WrestleMania between 2004 and 2015.",
+  "scope": "Cena's opponents at WrestleMania XX through WrestleMania 31, including multi-person matches.",
+  "explanation": "Cena's two matches with The Rock headlined WrestleMania XXVIII and 29, billed as 'Once in a Lifetime' and then 'Twice in a Lifetime'.",
+  "category": "personalities",
+  "themes": [
+   "wrestlemania",
+   "ruthless-aggression"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/John_Cena",
+    "title": "John Cena (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "JBL",
+    "aliases": [
+     "John Bradshaw Layfield",
+     "Bradshaw"
+    ],
+    "wiki": "John \"Bradshaw\" Layfield",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "midcarder"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "jobber"
+   },
+   {
+    "name": "Bray Wyatt",
+    "aliases": [
+     "The Fiend",
+     "Wyatt"
+    ],
+    "wiki": "Bray Wyatt",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rusev",
+    "aliases": [
+     "Miro"
+    ],
+    "wiki": "Miro (wrestler)",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "wrestlemania-money-in-the-bank-participants",
+  "text": "Name a wrestler who competed in a Money in the Bank ladder match at WrestleMania.",
+  "scope": "Everyone in the Money in the Bank ladder matches at WrestleMania 21 (2005) through WrestleMania XXVI (2010).",
+  "explanation": "The match debuted at WrestleMania 21 and stayed on the WrestleMania card until 2010, when Money in the Bank became its own pay-per-view.",
+  "category": "stipulations",
+  "themes": [
+   "wrestlemania",
+   "ruthless-aggression"
+  ],
+  "difficulty": 3,
+  "cutoff": "2010-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Money_in_the_Bank_ladder_match",
+    "title": "Money in the Bank ladder match (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [
+     "Benoit"
+    ],
+    "wiki": "Chris Benoit",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Christian",
+    "aliases": [
+     "Christian Cage",
+     "Captain Charisma"
+    ],
+    "wiki": "Christian Cage",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rob Van Dam",
+    "aliases": [
+     "RVD"
+    ],
+    "wiki": "Rob Van Dam",
+    "est": "undercard"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "midcarder"
+   },
+   {
+    "name": "Finlay",
+    "aliases": [
+     "Fit Finlay"
+    ],
+    "wiki": "Fit Finlay",
+    "est": "world-champion"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bobby Lashley",
+    "aliases": [
+     "Lashley"
+    ],
+    "wiki": "Bobby Lashley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mr. Kennedy",
+    "aliases": [
+     "Ken Kennedy",
+     "Mr Kennedy",
+     "Ken Anderson"
+    ],
+    "wiki": "Mr. Kennedy",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "midcarder"
+   },
+   {
+    "name": "King Booker",
+    "aliases": [
+     "Booker T"
+    ],
+    "wiki": "Booker T",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Carlito",
+    "aliases": [],
+    "wiki": "Carlito (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "MVP",
+    "aliases": [
+     "Montel Vontavious Porter"
+    ],
+    "wiki": "Montel Vontavious Porter",
+    "est": "main-eventer"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [
+     "Swagger",
+     "Jake Hager"
+    ],
+    "wiki": "Jake Hager",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "midcarder"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Evan Bourne",
+    "aliases": [
+     "Matt Sydal"
+    ],
+    "wiki": "Matt Sydal",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "survivor-series-2014-team-cena-vs-team-authority",
+  "text": "Name a wrestler in the Team Cena vs. Team Authority match at Survivor Series 2014.",
+  "scope": "The ten men in the traditional Survivor Series elimination match at Survivor Series 2014 (not Sting, who interfered).",
+  "explanation": "Sting made his WWE debut during the match, helping Dolph Ziggler win as the sole survivor and ousting The Authority.",
+  "category": "events",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2014-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Survivor_Series_(2014)",
+    "title": "Survivor Series (2014) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "Erick Rowan",
+    "aliases": [
+     "Rowan"
+    ],
+    "wiki": "Erick Rowan",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ryback",
+    "aliases": [],
+    "wiki": "Ryback",
+    "est": "midcarder"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "jobber"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Rusev",
+    "aliases": [
+     "Miro"
+    ],
+    "wiki": "Miro (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "Luke Harper",
+    "aliases": [
+     "Brodie Lee",
+     "Harper"
+    ],
+    "wiki": "Brodie Lee",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "hall-of-fame-class-of-2012",
+  "text": "Name a member of the WWE Hall of Fame class of 2012.",
+  "scope": "Inductees at the 2012 WWE Hall of Fame ceremony, including each member of the Four Horsemen and the celebrity inductee.",
+  "explanation": "Edge was inducted the year after a neck injury forced him to retire in April 2011.",
+  "category": "hall-of-fame",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2012-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2012)",
+    "title": "WWE Hall of Fame (2012) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Ron Simmons",
+    "aliases": [
+     "Faarooq"
+    ],
+    "wiki": "Ron Simmons",
+    "est": "undercard"
+   },
+   {
+    "name": "Mil Máscaras",
+    "aliases": [
+     "Mil Mascaras"
+    ],
+    "wiki": "Mil Máscaras",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Yokozuna",
+    "aliases": [
+     "Yokozona"
+    ],
+    "wiki": "Yokozuna (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "jobber"
+   },
+   {
+    "name": "Arn Anderson",
+    "aliases": [
+     "The Enforcer",
+     "Double A"
+    ],
+    "wiki": "Arn Anderson",
+    "est": "undercard"
+   },
+   {
+    "name": "Tully Blanchard",
+    "aliases": [
+     "Tully"
+    ],
+    "wiki": "Tully Blanchard",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Barry Windham",
+    "aliases": [
+     "Windham"
+    ],
+    "wiki": "Barry Windham",
+    "est": "main-eventer"
+   },
+   {
+    "name": "J. J. Dillon",
+    "aliases": [
+     "JJ Dillon"
+    ],
+    "wiki": "J. J. Dillon",
+    "est": "world-champion"
+   },
+   {
+    "name": "Mike Tyson",
+    "aliases": [
+     "Iron Mike"
+    ],
+    "wiki": "Mike Tyson",
+    "est": "jobber"
+   }
+  ]
+ },
+ {
+  "id": "hall-of-fame-class-of-2014",
+  "text": "Name a member of the WWE Hall of Fame class of 2014.",
+  "scope": "Inductees at the 2014 WWE Hall of Fame ceremony, including the celebrity inductee.",
+  "explanation": "The Ultimate Warrior was inducted on April 5, 2014, and died three days later.",
+  "category": "hall-of-fame",
+  "themes": [],
+  "difficulty": 3,
+  "cutoff": "2014-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2014)",
+    "title": "WWE Hall of Fame (2014) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Ultimate Warrior",
+    "aliases": [
+     "The Ultimate Warrior",
+     "Warrior"
+    ],
+    "wiki": "The Ultimate Warrior",
+    "est": "jobber"
+   },
+   {
+    "name": "Jake Roberts",
+    "aliases": [
+     "Jake the Snake",
+     "Jake The Snake Roberts",
+     "Jake The Snake"
+    ],
+    "wiki": "Jake Roberts",
+    "est": "undercard"
+   },
+   {
+    "name": "Scott Hall",
+    "aliases": [
+     "Razor Ramon"
+    ],
+    "wiki": "Scott Hall",
+    "est": "undercard"
+   },
+   {
+    "name": "Lita",
+    "aliases": [],
+    "wiki": "Lita (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Paul Bearer",
+    "aliases": [
+     "Bearer"
+    ],
+    "wiki": "Paul Bearer",
+    "est": "midcarder"
+   },
+   {
+    "name": "Carlos Colón",
+    "aliases": [
+     "Carlos Colon"
+    ],
+    "wiki": "Carlos Colón",
+    "est": "world-champion"
+   },
+   {
+    "name": "Mr. T",
+    "aliases": [
+     "Mr T",
+     "Laurence Tureaud"
+    ],
+    "wiki": "Mr. T",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "wrestlemania-host-cities-2005-2015",
+  "text": "Name a city that hosted a WrestleMania between 2005 and 2015.",
+  "scope": "Host cities of WrestleMania 21 (2005) through WrestleMania 31 (2015). The billed city is accepted too, like Chicago for Rosemont.",
+  "explanation": "Every WrestleMania from WrestleMania 23 in Detroit to WrestleMania 31 was held in a football stadium.",
+  "category": "events",
+  "themes": [
+   "wrestlemania"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania",
+    "title": "WrestleMania (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Los Angeles",
+    "aliases": [],
+    "wiki": "Los Angeles",
+    "est": "jobber"
+   },
+   {
+    "name": "Rosemont",
+    "aliases": [
+     "Chicago"
+    ],
+    "wiki": "Rosemont, Illinois",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Detroit",
+    "aliases": [],
+    "wiki": "Detroit",
+    "est": "undercard"
+   },
+   {
+    "name": "Orlando",
+    "aliases": [],
+    "wiki": "Orlando, Florida",
+    "est": "undercard"
+   },
+   {
+    "name": "Houston",
+    "aliases": [],
+    "wiki": "Houston",
+    "est": "undercard"
+   },
+   {
+    "name": "Glendale",
+    "aliases": [
+     "Phoenix"
+    ],
+    "wiki": "Glendale, Arizona",
+    "est": "midcarder"
+   },
+   {
+    "name": "Atlanta",
+    "aliases": [],
+    "wiki": "Atlanta",
+    "est": "undercard"
+   },
+   {
+    "name": "Miami Gardens",
+    "aliases": [
+     "Miami"
+    ],
+    "wiki": "Miami Gardens, Florida",
+    "est": "midcarder"
+   },
+   {
+    "name": "East Rutherford",
+    "aliases": [
+     "New Jersey",
+     "New York",
+     "MetLife"
+    ],
+    "wiki": "East Rutherford, New Jersey",
+    "est": "midcarder"
+   },
+   {
+    "name": "New Orleans",
+    "aliases": [],
+    "wiki": "New Orleans",
+    "est": "undercard"
+   },
+   {
+    "name": "Santa Clara",
+    "aliases": [
+     "Bay Area",
+     "San Francisco Bay Area"
+    ],
+    "wiki": "Santa Clara, California",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "wwe-champions-2005-2009",
+  "text": "Name a wrestler who held the WWE Championship between 2005 and 2009.",
+  "scope": "Anyone who held the WWE Championship at any point from 2005 to 2009 (not the World Heavyweight Championship).",
+  "explanation": "Edge became the first Money in the Bank winner to cash in, taking the WWE Championship from John Cena at New Year's Revolution 2006.",
+  "category": "ruthless-aggression",
+  "themes": [
+   "ruthless-aggression",
+   "championships"
+  ],
+  "difficulty": 2,
+  "cutoff": "2009-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Champions",
+    "title": "List of WWE Champions (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "JBL",
+    "aliases": [
+     "John Bradshaw Layfield",
+     "Bradshaw"
+    ],
+    "wiki": "John \"Bradshaw\" Layfield",
+    "est": "main-eventer"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Rob Van Dam",
+    "aliases": [
+     "RVD"
+    ],
+    "wiki": "Rob Van Dam",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "intercontinental-champions-2000s",
+  "text": "Name a wrestler who held the Intercontinental Championship in the 2000s.",
+  "scope": "Anyone who held the WWE Intercontinental Championship at any point from 2000 to 2009.",
+  "explanation": "Rey Mysterio beat JBL for the title in just 21 seconds at WrestleMania 25, and JBL quit on the spot.",
+  "category": "championships",
+  "themes": [
+   "championships",
+   "ruthless-aggression"
+  ],
+  "difficulty": 2,
+  "cutoff": "2009-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Intercontinental_Champions",
+    "title": "List of WWE Intercontinental Champions (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "jobber"
+   },
+   {
+    "name": "Chyna",
+    "aliases": [
+     "Joanie Laurer"
+    ],
+    "wiki": "Chyna",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [
+     "Benoit"
+    ],
+    "wiki": "Chris Benoit",
+    "est": "undercard"
+   },
+   {
+    "name": "Rikishi",
+    "aliases": [],
+    "wiki": "Rikishi (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Val Venis",
+    "aliases": [],
+    "wiki": "Val Venis",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Eddie Guerrero",
+    "aliases": [
+     "Eddie"
+    ],
+    "wiki": "Eddie Guerrero",
+    "est": "undercard"
+   },
+   {
+    "name": "Billy Gunn",
+    "aliases": [
+     "Mr. Ass",
+     "Bad Ass Billy Gunn"
+    ],
+    "wiki": "Billy Gunn",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Albert",
+    "aliases": [
+     "A-Train",
+     "Tensai",
+     "Prince Albert"
+    ],
+    "wiki": "A-Train (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Lance Storm",
+    "aliases": [],
+    "wiki": "Lance Storm",
+    "est": "world-champion"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Christian",
+    "aliases": [
+     "Christian Cage",
+     "Captain Charisma"
+    ],
+    "wiki": "Christian Cage",
+    "est": "midcarder"
+   },
+   {
+    "name": "Test",
+    "aliases": [],
+    "wiki": "Test (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "William Regal",
+    "aliases": [
+     "Steven Regal",
+     "King Regal",
+     "Lord Steven Regal"
+    ],
+    "wiki": "William Regal",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rob Van Dam",
+    "aliases": [
+     "RVD"
+    ],
+    "wiki": "Rob Van Dam",
+    "est": "undercard"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Carlito",
+    "aliases": [],
+    "wiki": "Carlito (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Umaga",
+    "aliases": [],
+    "wiki": "Umaga (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Santino Marella",
+    "aliases": [],
+    "wiki": "Santino Marella",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "midcarder"
+   },
+   {
+    "name": "JBL",
+    "aliases": [
+     "John Bradshaw Layfield",
+     "Bradshaw"
+    ],
+    "wiki": "John \"Bradshaw\" Layfield",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "us-champions-2003-2009",
+  "text": "Name a wrestler who held the United States Championship between 2003 and 2009.",
+  "scope": "Anyone who held the WWE United States Championship from its return in July 2003 to the end of 2009.",
+  "explanation": "Eddie Guerrero won a tournament final at Vengeance 2003 to become the first champion when SmackDown brought the title back.",
+  "category": "championships",
+  "themes": [
+   "championships",
+   "ruthless-aggression"
+  ],
+  "difficulty": 3,
+  "cutoff": "2009-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_United_States_Champions",
+    "title": "List of WWE United States Champions (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Eddie Guerrero",
+    "aliases": [
+     "Eddie"
+    ],
+    "wiki": "Eddie Guerrero",
+    "est": "jobber"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "midcarder"
+   },
+   {
+    "name": "Carlito",
+    "aliases": [
+     "Carlito Caribbean Cool"
+    ],
+    "wiki": "Carlito (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Orlando Jordan",
+    "aliases": [],
+    "wiki": "Orlando Jordan",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [
+     "Benoit"
+    ],
+    "wiki": "Chris Benoit",
+    "est": "undercard"
+   },
+   {
+    "name": "JBL",
+    "aliases": [
+     "John Bradshaw Layfield",
+     "Bradshaw"
+    ],
+    "wiki": "John \"Bradshaw\" Layfield",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bobby Lashley",
+    "aliases": [
+     "Lashley"
+    ],
+    "wiki": "Bobby Lashley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Finlay",
+    "aliases": [
+     "Fit Finlay"
+    ],
+    "wiki": "Fit Finlay",
+    "est": "world-champion"
+   },
+   {
+    "name": "Mr. Kennedy",
+    "aliases": [
+     "Ken Kennedy",
+     "Mr Kennedy",
+     "Ken Anderson"
+    ],
+    "wiki": "Mr. Kennedy",
+    "est": "main-eventer"
+   },
+   {
+    "name": "MVP",
+    "aliases": [
+     "Montel Vontavious Porter"
+    ],
+    "wiki": "Montel Vontavious Porter",
+    "est": "midcarder"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "us-champions-2010-2015",
+  "text": "Name a wrestler who held the United States Championship between 2010 and 2015.",
+  "scope": "Anyone who held the WWE United States Championship at any point from 2010 to 2015.",
+  "explanation": "In 2015 John Cena defended the title in open challenges, and one of them brought Sami Zayn's main-roster debut.",
+  "category": "pg-era",
+  "themes": [
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_United_States_Champions",
+    "title": "List of WWE United States Champions (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "Bret Hart",
+    "aliases": [
+     "Bret Hitman Hart",
+     "Bret The Hitman Hart",
+     "The Hitman",
+     "Brett Hart"
+    ],
+    "wiki": "Bret Hart",
+    "est": "undercard"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "midcarder"
+   },
+   {
+    "name": "Zack Ryder",
+    "aliases": [
+     "Matt Cardona"
+    ],
+    "wiki": "Zack Ryder",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [
+     "Swagger",
+     "Jake Hager"
+    ],
+    "wiki": "Jake Hager",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Santino Marella",
+    "aliases": [],
+    "wiki": "Santino Marella",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Antonio Cesaro",
+    "aliases": [
+     "Cesaro",
+     "Claudio Castagnoli"
+    ],
+    "wiki": "Claudio Castagnoli",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Jon Moxley",
+     "Ambrose"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "undercard"
+   },
+   {
+    "name": "Rusev",
+    "aliases": [
+     "Miro"
+    ],
+    "wiki": "Miro (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [
+     "Alberto El Patron",
+     "Alberto Delrio",
+     "Del Rio"
+    ],
+    "wiki": "Alberto Del Rio",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "the-authority-members",
+  "text": "Name a member of The Authority.",
+  "scope": "Anyone listed as a member of The Authority (2013–2016), including The Shield, the New Age Outlaws and J&J Security while they were aligned with it.",
+  "explanation": "The Authority formed at SummerSlam 2013, when Triple H turned on Daniel Bryan and Randy Orton cashed in Money in the Bank.",
+  "category": "factions",
+  "themes": [
+   "factions"
+  ],
+  "difficulty": 2,
+  "cutoff": "2016-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Authority_(professional_wrestling)",
+    "title": "The Authority (professional wrestling) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "Stephanie McMahon",
+    "aliases": [
+     "Stephanie"
+    ],
+    "wiki": "Stephanie McMahon",
+    "est": "jobber"
+   },
+   {
+    "name": "Vince McMahon",
+    "aliases": [
+     "Mr. McMahon",
+     "Vince",
+     "Vince McMahan",
+     "Vince MacMahon"
+    ],
+    "wiki": "Vince McMahon",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Jon Moxley",
+     "Ambrose"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "midcarder"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "Scott Armstrong",
+    "aliases": [],
+    "wiki": "Scott Armstrong (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Billy Gunn",
+    "aliases": [
+     "Mr. Ass",
+     "Bad Ass Billy Gunn"
+    ],
+    "wiki": "Billy Gunn",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Road Dogg",
+    "aliases": [
+     "Jesse James",
+     "Brian James"
+    ],
+    "wiki": "Road Dogg",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "midcarder"
+   },
+   {
+    "name": "Joey Mercury",
+    "aliases": [],
+    "wiki": "Joey Mercury",
+    "est": "world-champion"
+   },
+   {
+    "name": "Jamie Noble",
+    "aliases": [],
+    "wiki": "Jamie Noble",
+    "est": "world-champion"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "wwe-diva-search-winners",
+  "text": "Name a winner of the WWE Diva Search.",
+  "scope": "Winners of WWE's Diva Search competition from 2003 to 2007.",
+  "explanation": "Eve Torres, the 2007 winner, went on to become a three-time Divas Champion.",
+  "category": "womens",
+  "themes": [
+   "womens",
+   "ruthless-aggression"
+  ],
+  "difficulty": 4,
+  "cutoff": "2007-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Diva_Search",
+    "title": "WWE Diva Search (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Jaime Koeppe",
+    "aliases": [],
+    "wiki": "Jaime Koeppe",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Christy Hemme",
+    "aliases": [],
+    "wiki": "Christy Hemme",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ashley Massaro",
+    "aliases": [
+     "Ashley"
+    ],
+    "wiki": "Ashley Massaro",
+    "est": "undercard"
+   },
+   {
+    "name": "Layla",
+    "aliases": [
+     "Layla El"
+    ],
+    "wiki": "Layla El",
+    "est": "midcarder"
+   },
+   {
+    "name": "Eve Torres",
+    "aliases": [
+     "Eve"
+    ],
+    "wiki": "Eve Torres",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "la-familia-members",
+  "text": "Name a member of La Familia.",
+  "scope": "Members of Edge and Vickie Guerrero's WWE faction La Familia (2007–2009).",
+  "explanation": "Edge and Vickie Guerrero's on-screen wedding on SmackDown in 2008 was wrecked by footage of Edge with the wedding planner, Alicia Fox.",
+  "category": "factions",
+  "themes": [
+   "factions",
+   "ruthless-aggression"
+  ],
+  "difficulty": 4,
+  "cutoff": "2009-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/La_Familia_(professional_wrestling)",
+    "title": "La Familia (professional wrestling) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Vickie Guerrero",
+    "aliases": [
+     "Vickie"
+    ],
+    "wiki": "Vickie Guerrero",
+    "est": "undercard"
+   },
+   {
+    "name": "Chavo Guerrero",
+    "aliases": [
+     "Chavo",
+     "Chavo Guerrero Jr"
+    ],
+    "wiki": "Chavo Guerrero Jr.",
+    "est": "midcarder"
+   },
+   {
+    "name": "Curt Hawkins",
+    "aliases": [
+     "Brian Myers"
+    ],
+    "wiki": "Brian Myers",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Zack Ryder",
+    "aliases": [
+     "Matt Cardona"
+    ],
+    "wiki": "Zack Ryder",
+    "est": "undercard"
+   },
+   {
+    "name": "Bam Neely",
+    "aliases": [],
+    "wiki": "Bam Neely",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "paul-heyman-clients-2012-2014",
+  "text": "Name a wrestler Paul Heyman represented on WWE television between 2012 and 2014.",
+  "scope": "Wrestlers Paul Heyman managed or 'advocated' for on WWE TV from his 2012 return to the end of 2014.",
+  "explanation": "Heyman returned to WWE in 2012 as Brock Lesnar's advocate and soon became CM Punk's mouthpiece as well.",
+  "category": "managers",
+  "themes": [],
+  "difficulty": 3,
+  "cutoff": "2014-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Paul_Heyman",
+    "title": "Paul Heyman (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-08",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "jobber"
+   },
+   {
+    "name": "Curtis Axel",
+    "aliases": [
+     "Michael McGillicutty"
+    ],
+    "wiki": "Curtis Axel",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ryback",
+    "aliases": [],
+    "wiki": "Ryback",
+    "est": "undercard"
+   },
+   {
+    "name": "Cesaro",
+    "aliases": [
+     "Antonio Cesaro",
+     "Claudio Castagnoli"
+    ],
+    "wiki": "Claudio Castagnoli",
+    "est": "midcarder"
+   }
+  ]
+ }
+]
