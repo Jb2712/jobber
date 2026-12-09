@@ -1,0 +1,2207 @@
+[
+ {
+  "id": "nxt-season-2-rookies",
+  "text": "Name a rookie from season 2 of NXT (2010).",
+  "scope": "The eight rookies of the second season of the original competition-style NXT, which aired in 2010.",
+  "explanation": "Kaval won the season, with LayCool (Layla and Michelle McCool) as his pros.",
+  "category": "nxt",
+  "themes": [
+   "nxt"
+  ],
+  "difficulty": 4,
+  "cutoff": "2010-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_NXT_seasons_1–5",
+    "title": "WWE NXT seasons 1–5 (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Kaval",
+    "aliases": [
+     "Low Ki"
+    ],
+    "wiki": "Low Ki",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Michael McGillicutty",
+    "aliases": [
+     "Curtis Axel",
+     "McGillicutty"
+    ],
+    "wiki": "Curtis Axel",
+    "est": "undercard"
+   },
+   {
+    "name": "Alex Riley",
+    "aliases": [],
+    "wiki": "Alex Riley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Husky Harris",
+    "aliases": [
+     "Bray Wyatt",
+     "Windham Rotunda"
+    ],
+    "wiki": "Bray Wyatt",
+    "est": "undercard"
+   },
+   {
+    "name": "Percy Watson",
+    "aliases": [],
+    "wiki": "Percy Watson",
+    "est": "world-champion"
+   },
+   {
+    "name": "Lucky Cannon",
+    "aliases": [],
+    "wiki": "Lucky Cannon",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Eli Cottonwood",
+    "aliases": [],
+    "wiki": "Eli Cottonwood",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Titus O'Neil",
+    "aliases": [
+     "Titus ONeil"
+    ],
+    "wiki": "Titus O'Neil",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "nxt-pros-seasons-1-2",
+  "text": "Name a WWE Pro who mentored a rookie in season 1 or 2 of NXT (2010).",
+  "scope": "The main-roster pros listed for the rookies of the first two seasons of the original competition-style NXT.",
+  "explanation": "The Miz was a pro in both seasons, mentoring Daniel Bryan in season 1 and Alex Riley in season 2.",
+  "category": "nxt",
+  "themes": [
+   "nxt"
+  ],
+  "difficulty": 4,
+  "cutoff": "2010-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_NXT_seasons_1–5",
+    "title": "WWE NXT seasons 1–5 (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Christian",
+    "aliases": [
+     "Christian Cage",
+     "Captain Charisma"
+    ],
+    "wiki": "Christian Cage",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "William Regal",
+    "aliases": [
+     "King Regal",
+     "Lord Steven Regal",
+     "Steven Regal"
+    ],
+    "wiki": "William Regal",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Carlito",
+    "aliases": [],
+    "wiki": "Carlito (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "jobber"
+   },
+   {
+    "name": "Layla",
+    "aliases": [
+     "Layla El"
+    ],
+    "wiki": "Layla El",
+    "est": "world-champion"
+   },
+   {
+    "name": "Michelle McCool",
+    "aliases": [
+     "McCool"
+    ],
+    "wiki": "Michelle McCool",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "undercard"
+   },
+   {
+    "name": "MVP",
+    "aliases": [
+     "Montel Vontavious Porter"
+    ],
+    "wiki": "Montel Vontavious Porter",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "main-eventer"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Zack Ryder",
+    "aliases": [
+     "Matt Cardona"
+    ],
+    "wiki": "Zack Ryder",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "tough-enough-2011-2015-contestants",
+  "text": "Name a contestant from the 2011 or 2015 revival of Tough Enough.",
+  "scope": "The 14 contestants of season 5 (2011, hosted by Steve Austin) and the 14 of season 6 (2015). Ring names they used later are accepted.",
+  "explanation": "Ariane Andrew was cut in the first episode of the 2011 season but later signed with WWE and wrestled as Cameron.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 5,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WWE_Tough_Enough",
+    "title": "WWE Tough Enough (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Andy Leavine",
+    "aliases": [],
+    "wiki": "Andy Leavine",
+    "est": "world-champion"
+   },
+   {
+    "name": "Luke Robinson",
+    "aliases": [],
+    "wiki": "Luke Robinson (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Jeremiah Riggs",
+    "aliases": [],
+    "wiki": "Jeremiah Riggs",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Christina Crawford",
+    "aliases": [],
+    "wiki": "Christina Crawford (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "A.J. Kirsch",
+    "aliases": [
+     "AJ Kirsch"
+    ],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Martin Casaus",
+    "aliases": [],
+    "wiki": "Martin Casaus",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Ivelisse",
+    "aliases": [
+     "Ivelisse Vélez",
+     "Ivelisse Velez"
+    ],
+    "wiki": "Ivelisse Vélez",
+    "est": "world-champion"
+   },
+   {
+    "name": "Eric Watts",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Ryan Howe",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Rima Fakih",
+    "aliases": [],
+    "wiki": "Rima Fakih",
+    "est": "world-champion"
+   },
+   {
+    "name": "Mickael Zaki",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Michelle Deighton",
+    "aliases": [],
+    "wiki": "Michelle Deighton",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Matt Cross",
+    "aliases": [
+     "Matt Capiccioni"
+    ],
+    "wiki": "Matt Capiccioni",
+    "est": "world-champion"
+   },
+   {
+    "name": "Cameron",
+    "aliases": [
+     "Ariane Andrew"
+    ],
+    "wiki": "Cameron (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Josh Bredl",
+    "aliases": [
+     "Joshua Bredl"
+    ],
+    "wiki": "Josh Bredl",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sara Lee",
+    "aliases": [],
+    "wiki": "Sara Lee (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mandy Rose",
+    "aliases": [
+     "Amanda Saccomanno"
+    ],
+    "wiki": "Mandy Rose",
+    "est": "undercard"
+   },
+   {
+    "name": "ZZ Loupe",
+    "aliases": [
+     "Zamariah Loupe",
+     "ZZ Loupe"
+    ],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Tanner Saraceno",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "GiGi Piscina",
+    "aliases": [
+     "Giorgia Piscina"
+    ],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Chelsea Green",
+    "aliases": [],
+    "wiki": "Chelsea Green",
+    "est": "undercard"
+   },
+   {
+    "name": "Mada Abdelhamid",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Velveteen Dream",
+    "aliases": [
+     "Patrick Clark"
+    ],
+    "wiki": "Velveteen Dream",
+    "est": "midcarder"
+   },
+   {
+    "name": "Gabi Castrovinci",
+    "aliases": [],
+    "wiki": "Gabi Castrovinci",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Sonya Deville",
+    "aliases": [
+     "Daria Berenato"
+    ],
+    "wiki": "Sonya Deville",
+    "est": "undercard"
+   },
+   {
+    "name": "Dianna Dahlgren",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Alex Frekey",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Hank Avery",
+    "aliases": [],
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "slammy-breakout-star-nominees-2008-2015",
+  "text": "Name a nominee for the Slammy Award for Breakout Star of the Year between 2008 and 2015.",
+  "scope": "Nominees at the 2008, 2009, 2013, 2014 and 2015 Slammys. Members of nominated groups count; valets and managers do not.",
+  "explanation": "Vladimir Kozlov won the first one in 2008. Dean Ambrose won in 2014, a year after The Shield took the award as a group.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Slammy_Award",
+    "title": "Slammy Award (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Vladimir Kozlov",
+    "aliases": [],
+    "wiki": "Vladimir Kozlov",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   },
+   {
+    "name": "Evan Bourne",
+    "aliases": [
+     "Matt Sydal"
+    ],
+    "wiki": "Matt Sydal",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ted DiBiase Jr.",
+    "aliases": [
+     "Ted DiBiase",
+     "Ted Dibiase Jr"
+    ],
+    "wiki": "Ted DiBiase Jr.",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "undercard"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Yoshi Tatsu",
+    "aliases": [],
+    "wiki": "Yoshi Tatsu",
+    "est": "world-champion"
+   },
+   {
+    "name": "Abraham Washington",
+    "aliases": [],
+    "wiki": "Abraham Washington",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Ambrose",
+     "Jon Moxley"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "undercard"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "jobber"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Bray Wyatt",
+    "aliases": [
+     "The Fiend",
+     "Wyatt"
+    ],
+    "wiki": "Bray Wyatt",
+    "est": "undercard"
+   },
+   {
+    "name": "Luke Harper",
+    "aliases": [
+     "Brodie Lee",
+     "Harper"
+    ],
+    "wiki": "Brodie Lee",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Erick Rowan",
+    "aliases": [
+     "Rowan"
+    ],
+    "wiki": "Erick Rowan",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Big E",
+    "aliases": [
+     "Big E Langston",
+     "Ettore Ewen"
+    ],
+    "wiki": "Big E",
+    "est": "midcarder"
+   },
+   {
+    "name": "Fandango",
+    "aliases": [],
+    "wiki": "Fandango (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rusev",
+    "aliases": [
+     "Miro"
+    ],
+    "wiki": "Miro (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Paige",
+    "aliases": [
+     "Saraya"
+    ],
+    "wiki": "Paige (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Adrian Neville",
+    "aliases": [
+     "Neville",
+     "PAC"
+    ],
+    "wiki": "Neville (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kevin Owens",
+    "aliases": [
+     "Kevin Steen"
+    ],
+    "wiki": "Kevin Owens",
+    "est": "undercard"
+   },
+   {
+    "name": "Charlotte Flair",
+    "aliases": [
+     "Charlotte",
+     "Ashley Fliehr"
+    ],
+    "wiki": "Charlotte Flair",
+    "est": "undercard"
+   },
+   {
+    "name": "Tyler Breeze",
+    "aliases": [],
+    "wiki": "Tyler Breeze",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Braun Strowman",
+    "aliases": [
+     "Strowman",
+     "Braun"
+    ],
+    "wiki": "Braun Strowman",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "wrestlemania-30-divas-invitational",
+  "text": "Name a Diva in the 14-woman Divas Championship match at WrestleMania XXX (2014).",
+  "scope": "The champion and all 13 challengers in the Vickie Guerrero Invitational match for the WWE Divas Championship at WrestleMania XXX.",
+  "explanation": "AJ Lee kept the Divas Championship, winning the 14-woman match by submission.",
+  "category": "womens",
+  "themes": [
+   "womens",
+   "wrestlemania",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2014-04-06",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXX",
+    "title": "WrestleMania XXX (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "AJ Lee",
+    "aliases": [
+     "A.J. Lee",
+     "AJ Mendez"
+    ],
+    "wiki": "AJ Lee",
+    "est": "jobber"
+   },
+   {
+    "name": "Aksana",
+    "aliases": [],
+    "wiki": "Aksana (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Alicia Fox",
+    "aliases": [
+     "Foxy"
+    ],
+    "wiki": "Alicia Fox",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brie Bella",
+    "aliases": [
+     "Brie"
+    ],
+    "wiki": "Brie Bella",
+    "est": "undercard"
+   },
+   {
+    "name": "Cameron",
+    "aliases": [],
+    "wiki": "Cameron (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Emma",
+    "aliases": [],
+    "wiki": "Emma (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Eva Marie",
+    "aliases": [
+     "Natalie Eva Marie"
+    ],
+    "wiki": "Eva Marie",
+    "est": "midcarder"
+   },
+   {
+    "name": "Layla",
+    "aliases": [
+     "Layla El"
+    ],
+    "wiki": "Layla El",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Naomi",
+    "aliases": [
+     "Trinity Fatu"
+    ],
+    "wiki": "Naomi (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Natalya",
+    "aliases": [
+     "Nattie",
+     "Natalya Neidhart"
+    ],
+    "wiki": "Natalya Neidhart",
+    "est": "undercard"
+   },
+   {
+    "name": "Nikki Bella",
+    "aliases": [
+     "Nikki"
+    ],
+    "wiki": "Nikki Bella",
+    "est": "jobber"
+   },
+   {
+    "name": "Rosa Mendes",
+    "aliases": [],
+    "wiki": "Rosa Mendes",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Summer Rae",
+    "aliases": [],
+    "wiki": "Summer Rae",
+    "est": "midcarder"
+   },
+   {
+    "name": "Tamina",
+    "aliases": [
+     "Tamina Snuka"
+    ],
+    "wiki": "Tamina Snuka",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "divas-revolution-2015-teams",
+  "text": "Name a member of Team Bella, Team B.A.D. or Team PCB, the three women's teams of 2015.",
+  "scope": "The three members of each team as listed among the 2015 Slammy Award nominees for Rivalry of the Year.",
+  "explanation": "Their three-way feud was nominated for the 2015 Slammy for Rivalry of the Year, which went to The Undertaker vs. Brock Lesnar.",
+  "category": "womens",
+  "themes": [
+   "womens",
+   "factions",
+   "modern-wwe"
+  ],
+  "difficulty": 2,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Slammy_Award",
+    "title": "Slammy Award (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Nikki Bella",
+    "aliases": [
+     "Nikki"
+    ],
+    "wiki": "Nikki Bella",
+    "est": "jobber"
+   },
+   {
+    "name": "Brie Bella",
+    "aliases": [
+     "Brie"
+    ],
+    "wiki": "Brie Bella",
+    "est": "undercard"
+   },
+   {
+    "name": "Alicia Fox",
+    "aliases": [
+     "Foxy"
+    ],
+    "wiki": "Alicia Fox",
+    "est": "midcarder"
+   },
+   {
+    "name": "Naomi",
+    "aliases": [
+     "Trinity Fatu"
+    ],
+    "wiki": "Naomi (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Tamina",
+    "aliases": [
+     "Tamina Snuka"
+    ],
+    "wiki": "Tamina Snuka",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sasha Banks",
+    "aliases": [
+     "Mercedes Mone",
+     "The Boss"
+    ],
+    "wiki": "Mercedes Moné",
+    "est": "jobber"
+   },
+   {
+    "name": "Paige",
+    "aliases": [
+     "Saraya"
+    ],
+    "wiki": "Paige (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Charlotte Flair",
+    "aliases": [
+     "Charlotte",
+     "Ashley Fliehr"
+    ],
+    "wiki": "Charlotte Flair",
+    "est": "undercard"
+   },
+   {
+    "name": "Becky Lynch",
+    "aliases": [
+     "The Man",
+     "Becky"
+    ],
+    "wiki": "Becky Lynch",
+    "est": "jobber"
+   }
+  ]
+ },
+ {
+  "id": "slammy-surprise-return-nominees-2014-2015",
+  "text": "Name someone whose return was nominated for the Slammy for Surprise Return of the Year in 2014 or 2015.",
+  "scope": "The people who made the nominated returns in 2014 and 2015, not the people they confronted. Both Dudley Boyz count.",
+  "explanation": "The Ultimate Warrior won in 2014. Sting won in 2015 for showing up as Seth Rollins' statue and attacking him on Raw.",
+  "category": "personalities",
+  "themes": [
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Slammy_Award",
+    "title": "Slammy Award (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Ultimate Warrior",
+    "aliases": [
+     "The Ultimate Warrior",
+     "Warrior"
+    ],
+    "wiki": "The Ultimate Warrior",
+    "est": "undercard"
+   },
+   {
+    "name": "Hulk Hogan",
+    "aliases": [
+     "Hogan",
+     "Hollywood Hogan",
+     "Terry Bollea",
+     "Hulkster"
+    ],
+    "wiki": "Hulk Hogan",
+    "est": "undercard"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "jobber"
+   },
+   {
+    "name": "Sting",
+    "aliases": [
+     "Steve Borden"
+    ],
+    "wiki": "Sting (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bubba Ray Dudley",
+    "aliases": [
+     "Bully Ray"
+    ],
+    "wiki": "Bully Ray",
+    "est": "midcarder"
+   },
+   {
+    "name": "D-Von Dudley",
+    "aliases": [
+     "Devon"
+    ],
+    "wiki": "D-Von Dudley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [
+     "Alberto Delrio",
+     "Del Rio",
+     "Alberto El Patron"
+    ],
+    "wiki": "Alberto Del Rio",
+    "est": "midcarder"
+   },
+   {
+    "name": "Zeb Colter",
+    "aliases": [
+     "Dutch Mantel"
+    ],
+    "wiki": "Zeb Colter",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "wwe-console-games-2005-2015-non-svr",
+  "text": "Name a WWE console game released from 2005 to 2015 that is not a SmackDown vs. Raw game.",
+  "scope": "Console games on Wikipedia's primary and secondary WWE game lists released 2005–2015. The SmackDown vs. Raw series is excluded.",
+  "explanation": "WWE '12 came out in 2011, the year after SmackDown vs. Raw 2011, and WWE 2K14 followed in 2013.",
+  "category": "video-games",
+  "themes": [
+   "video-games"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_video_games",
+    "title": "List of WWE video games (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "WWE '12",
+    "aliases": [
+     "WWE 12"
+    ],
+    "wiki": "WWE '12",
+    "est": "jobber"
+   },
+   {
+    "name": "WWE '13",
+    "aliases": [
+     "WWE 13"
+    ],
+    "wiki": "WWE '13",
+    "est": "undercard"
+   },
+   {
+    "name": "WWE 2K14",
+    "aliases": [
+     "2K14"
+    ],
+    "wiki": "WWE 2K14",
+    "est": "undercard"
+   },
+   {
+    "name": "WWE 2K15",
+    "aliases": [
+     "2K15"
+    ],
+    "wiki": "WWE 2K15",
+    "est": "undercard"
+   },
+   {
+    "name": "WWE 2K16",
+    "aliases": [
+     "2K16"
+    ],
+    "wiki": "WWE 2K16",
+    "est": "undercard"
+   },
+   {
+    "name": "WWE WrestleMania 21",
+    "aliases": [
+     "WrestleMania 21 video game"
+    ],
+    "wiki": "WWE WrestleMania 21 (video game)",
+    "est": "world-champion"
+   },
+   {
+    "name": "WWE Day of Reckoning 2",
+    "aliases": [
+     "Day of Reckoning 2"
+    ],
+    "wiki": "WWE Day of Reckoning 2",
+    "est": "main-eventer"
+   },
+   {
+    "name": "WWE Legends of WrestleMania",
+    "aliases": [
+     "Legends of WrestleMania"
+    ],
+    "wiki": "WWE Legends of WrestleMania",
+    "est": "midcarder"
+   },
+   {
+    "name": "WWE All Stars",
+    "aliases": [
+     "All Stars"
+    ],
+    "wiki": "WWE All Stars",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "wrestlemania-28-team-johnny-vs-team-teddy",
+  "text": "Name a wrestler in the 12-man Team Johnny vs. Team Teddy match at WrestleMania XXVIII (2012).",
+  "scope": "The six wrestlers on each team. Managers, valets and the two general managers in their corners do not count.",
+  "explanation": "Team Johnny won, which made John Laurinaitis general manager of both Raw and SmackDown.",
+  "category": "wrestlemania",
+  "themes": [
+   "wrestlemania",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2012-04-01",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVIII",
+    "title": "WrestleMania XXVIII (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "David Otunga",
+    "aliases": [],
+    "wiki": "David Otunga",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "undercard"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [
+     "Swagger",
+     "Jake Hager"
+    ],
+    "wiki": "Jake Hager",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "undercard"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "jobber"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "undercard"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   },
+   {
+    "name": "The Great Khali",
+    "aliases": [
+     "Great Khali",
+     "Khali"
+    ],
+    "wiki": "The Great Khali",
+    "est": "midcarder"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   },
+   {
+    "name": "Santino Marella",
+    "aliases": [],
+    "wiki": "Santino Marella",
+    "est": "midcarder"
+   },
+   {
+    "name": "Zack Ryder",
+    "aliases": [
+     "Matt Cardona"
+    ],
+    "wiki": "Zack Ryder",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "wrestlemania-25-miss-wrestlemania-battle-royal",
+  "text": "Name a competitor in the 25-Diva \"Miss WrestleMania\" battle royal at WrestleMania 25 (2009).",
+  "scope": "All 25 entrants as listed on the WrestleMania 25 page, current and former Divas alike, including the winner, \"Santina\".",
+  "explanation": "Santino Marella, dressed as his \"twin sister\" Santina, won by last eliminating Beth Phoenix and was crowned Miss WrestleMania.",
+  "category": "womens",
+  "themes": [
+   "womens",
+   "wrestlemania",
+   "ruthless-aggression"
+  ],
+  "difficulty": 3,
+  "cutoff": "2009-04-05",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_25",
+    "title": "WrestleMania 25 (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Santino Marella",
+    "aliases": [
+     "Santina Marella",
+     "Santina"
+    ],
+    "wiki": "Santino Marella",
+    "est": "undercard"
+   },
+   {
+    "name": "Beth Phoenix",
+    "aliases": [
+     "Glamazon"
+    ],
+    "wiki": "Beth Phoenix",
+    "est": "undercard"
+   },
+   {
+    "name": "Alicia Fox",
+    "aliases": [
+     "Foxy"
+    ],
+    "wiki": "Alicia Fox",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brie Bella",
+    "aliases": [
+     "Brie"
+    ],
+    "wiki": "Brie Bella",
+    "est": "midcarder"
+   },
+   {
+    "name": "Eve Torres",
+    "aliases": [
+     "Eve"
+    ],
+    "wiki": "Eve Torres",
+    "est": "midcarder"
+   },
+   {
+    "name": "Gail Kim",
+    "aliases": [],
+    "wiki": "Gail Kim",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jackie Gayda",
+    "aliases": [],
+    "wiki": "Jackie Gayda",
+    "est": "world-champion"
+   },
+   {
+    "name": "Jillian Hall",
+    "aliases": [
+     "Jillian"
+    ],
+    "wiki": "Jillian Hall",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Joy Giovanni",
+    "aliases": [],
+    "wiki": "Joy Giovanni",
+    "est": "world-champion"
+   },
+   {
+    "name": "Katie Lea Burchill",
+    "aliases": [
+     "Katie Lea",
+     "Winter"
+    ],
+    "wiki": "Katarina Waters",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kelly Kelly",
+    "aliases": [
+     "Barbie Blank"
+    ],
+    "wiki": "Kelly Kelly",
+    "est": "undercard"
+   },
+   {
+    "name": "Layla",
+    "aliases": [
+     "Layla El"
+    ],
+    "wiki": "Layla El",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Maria",
+    "aliases": [
+     "Maria Kanellis"
+    ],
+    "wiki": "Maria Kanellis",
+    "est": "midcarder"
+   },
+   {
+    "name": "Maryse",
+    "aliases": [
+     "Maryse Ouellet"
+    ],
+    "wiki": "Maryse Ouellet",
+    "est": "midcarder"
+   },
+   {
+    "name": "Melina",
+    "aliases": [
+     "Melina Perez"
+    ],
+    "wiki": "Melina Perez",
+    "est": "midcarder"
+   },
+   {
+    "name": "Michelle McCool",
+    "aliases": [
+     "McCool"
+    ],
+    "wiki": "Michelle McCool",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mickie James",
+    "aliases": [],
+    "wiki": "Mickie James",
+    "est": "undercard"
+   },
+   {
+    "name": "Molly Holly",
+    "aliases": [],
+    "wiki": "Molly Holly",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Natalya",
+    "aliases": [
+     "Nattie",
+     "Natalya Neidhart"
+    ],
+    "wiki": "Natalya Neidhart",
+    "est": "midcarder"
+   },
+   {
+    "name": "Nikki Bella",
+    "aliases": [
+     "Nikki"
+    ],
+    "wiki": "Nikki Bella",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rosa Mendes",
+    "aliases": [],
+    "wiki": "Rosa Mendes",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sunny",
+    "aliases": [
+     "Tammy Lynn Sytch",
+     "Tammy Sytch"
+    ],
+    "wiki": "Tammy Lynn Sytch",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Taryn Terrell",
+    "aliases": [
+     "Tiffany"
+    ],
+    "wiki": "Taryn Terrell",
+    "est": "world-champion"
+   },
+   {
+    "name": "Torrie Wilson",
+    "aliases": [],
+    "wiki": "Torrie Wilson",
+    "est": "undercard"
+   },
+   {
+    "name": "Victoria",
+    "aliases": [],
+    "wiki": "Lisa Marie Varon",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "royal-rumble-2011-entrants",
+  "text": "Name an entrant in the 2011 Royal Rumble match, the first with 40 men.",
+  "scope": "All 40 entrants in the men's Royal Rumble match on January 30, 2011 in Boston, legends included.",
+  "explanation": "Alberto Del Rio won from #38 by last eliminating Santino Marella. The Miz, who was not even in the match, eliminated John Cena.",
+  "category": "royal-rumble",
+  "themes": [
+   "royal-rumble",
+   "modern-wwe"
+  ],
+  "difficulty": 2,
+  "cutoff": "2011-01-30",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Royal_Rumble_(2011)",
+    "title": "Royal Rumble (2011) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Justin Gabriel",
+    "aliases": [
+     "PJ Black"
+    ],
+    "wiki": "Justin Gabriel",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Zack Ryder",
+    "aliases": [
+     "Matt Cardona"
+    ],
+    "wiki": "Zack Ryder",
+    "est": "midcarder"
+   },
+   {
+    "name": "William Regal",
+    "aliases": [
+     "King Regal",
+     "Lord Steven Regal",
+     "Steven Regal"
+    ],
+    "wiki": "William Regal",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ted DiBiase Jr.",
+    "aliases": [
+     "Ted DiBiase",
+     "Ted Dibiase Jr"
+    ],
+    "wiki": "Ted DiBiase Jr.",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Yoshi Tatsu",
+    "aliases": [],
+    "wiki": "Yoshi Tatsu",
+    "est": "world-champion"
+   },
+   {
+    "name": "Husky Harris",
+    "aliases": [
+     "Bray Wyatt"
+    ],
+    "wiki": "Bray Wyatt",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Chavo Guerrero",
+    "aliases": [
+     "Chavo",
+     "Chavo Guerrero Jr"
+    ],
+    "wiki": "Chavo Guerrero Jr.",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "JTG",
+    "aliases": [],
+    "wiki": "JTG",
+    "est": "world-champion"
+   },
+   {
+    "name": "Michael McGillicutty",
+    "aliases": [
+     "Curtis Axel"
+    ],
+    "wiki": "Curtis Axel",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Chris Masters",
+    "aliases": [],
+    "wiki": "Chris Masters",
+    "est": "main-eventer"
+   },
+   {
+    "name": "David Otunga",
+    "aliases": [],
+    "wiki": "David Otunga",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Tyler Reks",
+    "aliases": [],
+    "wiki": "Gabbi Tuft",
+    "est": "world-champion"
+   },
+   {
+    "name": "Vladimir Kozlov",
+    "aliases": [],
+    "wiki": "Vladimir Kozlov",
+    "est": "main-eventer"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Great Khali",
+    "aliases": [
+     "Great Khali",
+     "Khali"
+    ],
+    "wiki": "The Great Khali",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mason Ryan",
+    "aliases": [],
+    "wiki": "Mason Ryan",
+    "est": "world-champion"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Hornswoggle",
+    "aliases": [
+     "Dylan Postl"
+    ],
+    "wiki": "Hornswoggle",
+    "est": "midcarder"
+   },
+   {
+    "name": "Tyson Kidd",
+    "aliases": [],
+    "wiki": "Tyson Kidd",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Heath Slater",
+    "aliases": [],
+    "wiki": "Heath Slater",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [
+     "Swagger",
+     "Jake Hager"
+    ],
+    "wiki": "Jake Hager",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "undercard"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Wade Barrett",
+    "aliases": [
+     "King Barrett",
+     "Bad News Barrett"
+    ],
+    "wiki": "Wade Barrett",
+    "est": "undercard"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "undercard"
+   },
+   {
+    "name": "Kevin Nash",
+    "aliases": [
+     "Diesel"
+    ],
+    "wiki": "Kevin Nash",
+    "est": "midcarder"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Alex Riley",
+    "aliases": [],
+    "wiki": "Alex Riley",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "Ezekiel Jackson",
+    "aliases": [
+     "Zeke"
+    ],
+    "wiki": "Ezekiel Jackson",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Santino Marella",
+    "aliases": [],
+    "wiki": "Santino Marella",
+    "est": "midcarder"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [
+     "Alberto Delrio",
+     "Del Rio",
+     "Alberto El Patron"
+    ],
+    "wiki": "Alberto Del Rio",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "jobber"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "survivor-series-2012-elimination-matches",
+  "text": "Name a wrestler in either 5-on-5 elimination match at Survivor Series 2012.",
+  "scope": "The ten men in each of the two traditional Survivor Series matches that night. People at ringside in support do not count.",
+  "explanation": "Dolph Ziggler was the sole survivor of Team Ziggler vs. Team Foley, finishing Randy Orton with a superkick.",
+  "category": "events",
+  "themes": [
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2012-11-18",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Survivor_Series_(2012)",
+    "title": "Survivor Series (2012) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Brodus Clay",
+    "aliases": [
+     "Tyrus"
+    ],
+    "wiki": "Brodus Clay",
+    "est": "midcarder"
+   },
+   {
+    "name": "Justin Gabriel",
+    "aliases": [
+     "PJ Black"
+    ],
+    "wiki": "Justin Gabriel",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "jobber"
+   },
+   {
+    "name": "Sin Cara",
+    "aliases": [],
+    "wiki": "Místico",
+    "est": "midcarder"
+   },
+   {
+    "name": "Tyson Kidd",
+    "aliases": [],
+    "wiki": "Tyson Kidd",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Darren Young",
+    "aliases": [],
+    "wiki": "Darren Young",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Titus O'Neil",
+    "aliases": [],
+    "wiki": "Titus O'Neil",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Primo",
+    "aliases": [],
+    "wiki": "Primo (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Epico",
+    "aliases": [],
+    "wiki": "Epico Colón",
+    "est": "world-champion"
+   },
+   {
+    "name": "Tensai",
+    "aliases": [
+     "A-Train",
+     "Lord Tensai"
+    ],
+    "wiki": "A-Train (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [
+     "Alberto Delrio",
+     "Del Rio",
+     "Alberto El Patron"
+    ],
+    "wiki": "Alberto Del Rio",
+    "est": "undercard"
+   },
+   {
+    "name": "Damien Sandow",
+    "aliases": [
+     "Sandow",
+     "Aron Rex"
+    ],
+    "wiki": "Damien Sandow",
+    "est": "midcarder"
+   },
+   {
+    "name": "David Otunga",
+    "aliases": [],
+    "wiki": "David Otunga",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "jobber"
+   },
+   {
+    "name": "Wade Barrett",
+    "aliases": [
+     "King Barrett",
+     "Bad News Barrett"
+    ],
+    "wiki": "Wade Barrett",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "jobber"
+   }
+  ]
+ },
+ {
+  "id": "survivor-series-2008-mens-elimination-matches",
+  "text": "Name a man in either men's 5-on-5 elimination match at Survivor Series 2008.",
+  "scope": "Team HBK vs. Team JBL and Team Orton vs. Team Batista. People at ringside in support do not count, and nor does the Divas match.",
+  "explanation": "Randy Orton and Cody Rhodes survived for Team Orton, and Shawn Michaels, Rey Mysterio and The Great Khali survived for Team HBK.",
+  "category": "events",
+  "themes": [
+   "ruthless-aggression"
+  ],
+  "difficulty": 3,
+  "cutoff": "2008-11-23",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Survivor_Series_(2008)",
+    "title": "Survivor Series (2008) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "jobber"
+   },
+   {
+    "name": "The Great Khali",
+    "aliases": [
+     "Great Khali",
+     "Khali"
+    ],
+    "wiki": "The Great Khali",
+    "est": "midcarder"
+   },
+   {
+    "name": "JTG",
+    "aliases": [],
+    "wiki": "JTG",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Shad Gaspard",
+    "aliases": [],
+    "wiki": "Shad Gaspard",
+    "est": "main-eventer"
+   },
+   {
+    "name": "JBL",
+    "aliases": [
+     "John Bradshaw Layfield",
+     "Bradshaw"
+    ],
+    "wiki": "John \"Bradshaw\" Layfield",
+    "est": "undercard"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "MVP",
+    "aliases": [
+     "Montel Vontavious Porter"
+    ],
+    "wiki": "Montel Vontavious Porter",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "jobber"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "undercard"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "midcarder"
+   },
+   {
+    "name": "William Regal",
+    "aliases": [
+     "King Regal",
+     "Lord Steven Regal",
+     "Steven Regal"
+    ],
+    "wiki": "William Regal",
+    "est": "midcarder"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "jobber"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "midcarder"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   }
+  ]
+ }
+]
