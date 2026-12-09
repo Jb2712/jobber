@@ -178,14 +178,22 @@ describe('play loop', () => {
 
 describe('archive and practice', () => {
   it('serves past shows from the Tape Library but never future ones', async () => {
-    const past = addDays(todayKey(), -2);
-    const future = addDays(todayKey(), 2);
-    const sp = await createDailyShow(db, past);
-    await createDailyShow(db, future);
-    const p = await newPlayer(db);
-    const s = await startPlay(db, p.id, { mode: 'archive', number: sp.number! });
-    expect(s.mode).toBe('archive');
-    await expect(startPlay(db, p.id, { mode: 'archive', number: showNumberForDate(future) })).rejects.toMatchObject({ code: 'not-found' });
+    // Pin the launch date so the past show always has a positive number, whatever today is.
+    const saved = process.env.NEXT_PUBLIC_LAUNCH_DATE;
+    process.env.NEXT_PUBLIC_LAUNCH_DATE = addDays(todayKey(), -10);
+    try {
+      const past = addDays(todayKey(), -2);
+      const future = addDays(todayKey(), 2);
+      const sp = await createDailyShow(db, past);
+      await createDailyShow(db, future);
+      const p = await newPlayer(db);
+      const s = await startPlay(db, p.id, { mode: 'archive', number: sp.number! });
+      expect(s.mode).toBe('archive');
+      await expect(startPlay(db, p.id, { mode: 'archive', number: showNumberForDate(future) })).rejects.toMatchObject({ code: 'not-found' });
+    } finally {
+      if (saved === undefined) delete process.env.NEXT_PUBLIC_LAUNCH_DATE;
+      else process.env.NEXT_PUBLIC_LAUNCH_DATE = saved;
+    }
   });
 
   it('Dark Matches never draw unaired daily questions', async () => {

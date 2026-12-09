@@ -29,11 +29,13 @@ Everything in the code is ready. What's left needs your accounts.
    |---|---|
    | `DATABASE_URL` | the Neon connection string from step 2 |
    | `SESSION_SECRET` | any random text of 32+ characters (use a password generator) |
-   | `NEXT_PUBLIC_SITE_URL` | `https://jobber.vercel.app` for now, or the address Vercel gives you |
+
+   The site uses Vercel's own address automatically. Add `NEXT_PUBLIC_SITE_URL` only if you later
+   connect your own domain (for example `https://jobber.gg`).
 
 4. Click **Deploy**. Each build first runs `npm run db:setup`, which creates the tables, imports the
    questions, and sets up the shows from show #1 to today. Then the site is built.
-5. If Vercel gave the site a different address than you entered, update `NEXT_PUBLIC_SITE_URL`, then go to
+5. To change a variable later: **Settings → Environment Variables**, edit it, then
    **Deployments → ⋯ → Redeploy**.
 
 Once that's done, anyone with the link can play. Search engines are kept out until you add

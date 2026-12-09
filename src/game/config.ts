@@ -12,7 +12,13 @@ export const BRAND = {
   shortPitch: '7 questions · 25 seconds each · rarer answers earn a bigger push',
   description:
     'A free daily wrestling trivia game. Seven questions, the same for everyone. Obvious answers keep you in the opener; obscure ones earn your main event.',
-  url: (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/$/, ''),
+  /** Set NEXT_PUBLIC_SITE_URL for a custom domain; on Vercel the project's own address is used otherwise. */
+  url: (
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    (process.env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL}`
+      : 'http://localhost:3000')
+  ).replace(/\/$/, ''),
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || '',
   /** Search engines stay out until ALLOW_INDEXING=true (a soft launch: the site works for anyone with the link). */
   indexable: process.env.ALLOW_INDEXING === 'true',
