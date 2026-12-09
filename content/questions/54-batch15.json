@@ -1,0 +1,1197 @@
+[
+ {
+  "id": "pwi-manager-of-the-year",
+  "text": "Name a winner of PWI's Manager of the Year award (1972–1999).",
+  "scope": "Every winner of Pro Wrestling Illustrated's Manager of the Year award, which was given from 1972 to 1999. Runners-up do not count.",
+  "explanation": "Bobby Heenan won a record four times, and Lou Albano, J. J. Dillon and Jim Cornette each won three times.",
+  "category": "managers",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "1999-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_Illustrated_awards",
+    "title": "Pro Wrestling Illustrated awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Bobby Heenan",
+    "aliases": [
+     "The Brain",
+     "Bobby The Brain Heenan",
+     "Heenan"
+    ],
+    "wiki": "Bobby Heenan",
+    "est": "jobber"
+   },
+   {
+    "name": "The Grand Wizard",
+    "aliases": [
+     "Grand Wizard",
+     "Ernie Roth"
+    ],
+    "wiki": "The Grand Wizard of Wrestling",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Lou Albano",
+    "aliases": [
+     "Captain Lou Albano"
+    ],
+    "wiki": "Lou Albano",
+    "est": "undercard"
+   },
+   {
+    "name": "George Cannon",
+    "aliases": [],
+    "wiki": "George Cannon (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Arnold Skaaland",
+    "aliases": [
+     "Golden Boy Arnold Skaaland"
+    ],
+    "wiki": "Arnold Skaaland",
+    "est": "world-champion"
+   },
+   {
+    "name": "Oliver Humperdink",
+    "aliases": [],
+    "wiki": "Oliver Humperdink",
+    "est": "world-champion"
+   },
+   {
+    "name": "J. J. Dillon",
+    "aliases": [
+     "JJ Dillon"
+    ],
+    "wiki": "J. J. Dillon",
+    "est": "midcarder"
+   },
+   {
+    "name": "Paul Ellering",
+    "aliases": [],
+    "wiki": "Paul Ellering",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jim Cornette",
+    "aliases": [],
+    "wiki": "Jim Cornette",
+    "est": "undercard"
+   },
+   {
+    "name": "Jimmy Hart",
+    "aliases": [
+     "Mouth of the South"
+    ],
+    "wiki": "Jimmy Hart",
+    "est": "jobber"
+   },
+   {
+    "name": "Teddy Long",
+    "aliases": [
+     "Theodore Long"
+    ],
+    "wiki": "Teddy Long",
+    "est": "midcarder"
+   },
+   {
+    "name": "Paul E. Dangerously",
+    "aliases": [
+     "Paul Heyman",
+     "Heyman"
+    ],
+    "wiki": "Paul Heyman",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sunny",
+    "aliases": [
+     "Tammy Lynn Sytch",
+     "Tammy Sytch"
+    ],
+    "wiki": "Tammy Lynn Sytch",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bill Alfonso",
+    "aliases": [],
+    "wiki": "Bill Alfonso",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Paul Bearer",
+    "aliases": [
+     "Bearer"
+    ],
+    "wiki": "Paul Bearer",
+    "est": "undercard"
+   },
+   {
+    "name": "Debra",
+    "aliases": [
+     "Debra Marshall",
+     "Debra McMichael"
+    ],
+    "wiki": "Debra McMichael",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "royal-rumble-2005-entrants",
+  "text": "Name an entrant in the 2005 Royal Rumble match.",
+  "scope": "All 30 entrants in the men's Royal Rumble match on January 30, 2005 in Fresno, California.",
+  "explanation": "Batista won by last eliminating John Cena in a restart: their first finish was a tie, and Vince McMahon tore both quadriceps getting into the ring.",
+  "category": "royal-rumble",
+  "themes": [
+   "royal-rumble",
+   "ruthless-aggression"
+  ],
+  "difficulty": 2,
+  "cutoff": "2005-01-30",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Royal_Rumble_(2005)",
+    "title": "Royal Rumble (2005) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Eddie Guerrero",
+    "aliases": [
+     "Eddie"
+    ],
+    "wiki": "Eddie Guerrero",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [
+     "Benoit"
+    ],
+    "wiki": "Chris Benoit",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Puder",
+    "aliases": [],
+    "wiki": "Daniel Puder",
+    "est": "world-champion"
+   },
+   {
+    "name": "Hardcore Holly",
+    "aliases": [
+     "Bob Holly"
+    ],
+    "wiki": "Hardcore Holly",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Hurricane",
+    "aliases": [
+     "Gregory Helms",
+     "Hurricane Helms",
+     "Hurricane"
+    ],
+    "wiki": "Gregory Helms",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kenzo Suzuki",
+    "aliases": [],
+    "wiki": "Kenzo Suzuki (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "jobber"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "midcarder"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Luther Reigns",
+    "aliases": [],
+    "wiki": "Luther Reigns",
+    "est": "world-champion"
+   },
+   {
+    "name": "Muhammad Hassan",
+    "aliases": [],
+    "wiki": "Muhammad Hassan (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Orlando Jordan",
+    "aliases": [],
+    "wiki": "Orlando Jordan",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Scotty 2 Hotty",
+    "aliases": [
+     "Scotty Too Hotty"
+    ],
+    "wiki": "Scotty 2 Hotty",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Charlie Haas",
+    "aliases": [],
+    "wiki": "Charlie Haas",
+    "est": "main-eventer"
+   },
+   {
+    "name": "René Duprée",
+    "aliases": [
+     "Rene Dupree",
+     "René Dupree"
+    ],
+    "wiki": "René Duprée",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Simon Dean",
+    "aliases": [],
+    "wiki": "Mike Bucci",
+    "est": "world-champion"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "undercard"
+   },
+   {
+    "name": "Jonathan Coachman",
+    "aliases": [],
+    "wiki": "Jonathan Coachman",
+    "est": "world-champion"
+   },
+   {
+    "name": "Mark Jindrak",
+    "aliases": [],
+    "wiki": "Mark Jindrak",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Viscera",
+    "aliases": [
+     "Mabel",
+     "Big Daddy V"
+    ],
+    "wiki": "Viscera (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Paul London",
+    "aliases": [],
+    "wiki": "Paul London",
+    "est": "main-eventer"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Snitsky",
+    "aliases": [
+     "Gene Snitsky"
+    ],
+    "wiki": "Snitsky",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "jobber"
+   },
+   {
+    "name": "Christian",
+    "aliases": [
+     "Christian Cage",
+     "Captain Charisma"
+    ],
+    "wiki": "Christian Cage",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "royal-rumble-2010-entrants",
+  "text": "Name an entrant in the 2010 Royal Rumble match.",
+  "scope": "All 30 entrants in the men's Royal Rumble match on January 31, 2010 in Atlanta, Beth Phoenix included.",
+  "explanation": "Edge, the 29th entrant, won by last eliminating John Cena. Beth Phoenix entered at #6, the second woman in a men's Rumble after Chyna.",
+  "category": "royal-rumble",
+  "themes": [
+   "royal-rumble",
+   "modern-wwe"
+  ],
+  "difficulty": 2,
+  "cutoff": "2010-01-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Royal_Rumble_(2010)",
+    "title": "Royal Rumble (2010) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "undercard"
+   },
+   {
+    "name": "Evan Bourne",
+    "aliases": [
+     "Matt Sydal"
+    ],
+    "wiki": "Matt Sydal",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "JTG",
+    "aliases": [],
+    "wiki": "JTG",
+    "est": "world-champion"
+   },
+   {
+    "name": "The Great Khali",
+    "aliases": [
+     "Great Khali",
+     "Khali"
+    ],
+    "wiki": "The Great Khali",
+    "est": "midcarder"
+   },
+   {
+    "name": "Beth Phoenix",
+    "aliases": [
+     "Glamazon"
+    ],
+    "wiki": "Beth Phoenix",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Zack Ryder",
+    "aliases": [
+     "Matt Cardona"
+    ],
+    "wiki": "Zack Ryder",
+    "est": "midcarder"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ted DiBiase Jr.",
+    "aliases": [
+     "Ted DiBiase",
+     "Ted Dibiase Jr"
+    ],
+    "wiki": "Ted DiBiase Jr.",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "undercard"
+   },
+   {
+    "name": "MVP",
+    "aliases": [
+     "Montel Vontavious Porter"
+    ],
+    "wiki": "Montel Vontavious Porter",
+    "est": "midcarder"
+   },
+   {
+    "name": "Carlito",
+    "aliases": [],
+    "wiki": "Carlito (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Yoshi Tatsu",
+    "aliases": [],
+    "wiki": "Yoshi Tatsu",
+    "est": "world-champion"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Masters",
+    "aliases": [],
+    "wiki": "Chris Masters",
+    "est": "main-eventer"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [
+     "Swagger",
+     "Jake Hager"
+    ],
+    "wiki": "Jake Hager",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "bragging-rights-2010-teams",
+  "text": "Name a member of Team Raw or Team SmackDown at Bragging Rights 2010.",
+  "scope": "The 14 men in the seven-on-seven Raw vs SmackDown elimination match on October 24, 2010. Alex Riley and Hornswoggle at ringside do not count.",
+  "explanation": "Edge speared and pinned The Miz to win it for SmackDown, after Rey Mysterio, attacked by his own teammate Alberto Del Rio, came back to pin CM Punk and Ezekiel Jackson.",
+  "category": "events",
+  "themes": [
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2010-10-24",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bragging_Rights_(2010)",
+    "title": "Bragging Rights (2010) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [
+     "Alberto Delrio",
+     "Del Rio",
+     "Alberto El Patron"
+    ],
+    "wiki": "Alberto Del Rio",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "jobber"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [
+     "Swagger",
+     "Jake Hager"
+    ],
+    "wiki": "Jake Hager",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "jobber"
+   },
+   {
+    "name": "Tyler Reks",
+    "aliases": [],
+    "wiki": "Gabbi Tuft",
+    "est": "world-champion"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "Ezekiel Jackson",
+    "aliases": [
+     "Zeke"
+    ],
+    "wiki": "Ezekiel Jackson",
+    "est": "main-eventer"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "jobber"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "undercard"
+   },
+   {
+    "name": "Santino Marella",
+    "aliases": [],
+    "wiki": "Santino Marella",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "no-way-out-2008-elimination-chambers",
+  "text": "Name a wrestler in either Elimination Chamber match at No Way Out 2008.",
+  "scope": "The six men in each of the two Elimination Chamber matches at No Way Out on February 17, 2008 in Las Vegas.",
+  "explanation": "Triple H won Raw's chamber by last eliminating Jeff Hardy, and The Undertaker won SmackDown's. Each became the No. 1 contender for a world title at WrestleMania XXIV.",
+  "category": "events",
+  "themes": [
+   "ruthless-aggression",
+   "wrestlemania"
+  ],
+  "difficulty": 3,
+  "cutoff": "2008-02-17",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/No_Way_Out_(2008)",
+    "title": "No Way Out (2008) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Umaga",
+    "aliases": [],
+    "wiki": "Umaga (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "JBL",
+    "aliases": [
+     "John Bradshaw Layfield",
+     "Bradshaw"
+    ],
+    "wiki": "John \"Bradshaw\" Layfield",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "jobber"
+   },
+   {
+    "name": "Finlay",
+    "aliases": [
+     "Fit Finlay"
+    ],
+    "wiki": "Fit Finlay",
+    "est": "main-eventer"
+   },
+   {
+    "name": "MVP",
+    "aliases": [
+     "Montel Vontavious Porter"
+    ],
+    "wiki": "Montel Vontavious Porter",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Great Khali",
+    "aliases": [
+     "Great Khali",
+     "Khali"
+    ],
+    "wiki": "The Great Khali",
+    "est": "midcarder"
+   },
+   {
+    "name": "Big Daddy V",
+    "aliases": [
+     "Viscera",
+     "Mabel"
+    ],
+    "wiki": "Viscera (wrestler)",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "elimination-chamber-2010-chambers",
+  "text": "Name a wrestler in either Elimination Chamber match at the 2010 Elimination Chamber event.",
+  "scope": "The six men in each of the two Elimination Chamber matches on February 21, 2010 in St. Louis, the first event of that name.",
+  "explanation": "Chris Jericho won the World Heavyweight title after Shawn Michaels hit The Undertaker with Sweet Chin Music. John Cena won the WWE title, then lost it to Batista straight afterwards.",
+  "category": "events",
+  "themes": [
+   "modern-wwe",
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2010-02-21",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elimination_Chamber_(2010)",
+    "title": "Elimination Chamber (2010) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "undercard"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ted DiBiase Jr.",
+    "aliases": [
+     "Ted DiBiase",
+     "Ted Dibiase Jr"
+    ],
+    "wiki": "Ted DiBiase Jr.",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "jobber"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "tna-lockdown-2010-lethal-lockdown",
+  "text": "Name a member of Team Hogan or Team Flair in the Lethal Lockdown match at TNA Lockdown 2010.",
+  "scope": "The eight wrestlers in the four-on-four Lethal Lockdown cage match at TNA Lockdown on April 18, 2010. Hogan and Flair themselves do not count.",
+  "explanation": "Team Hogan won the cage match that closed the show. Desmond Wolfe is better known to many fans as Nigel McGuinness.",
+  "category": "events",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2010-04-18",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/TNA_Lockdown_(2010)",
+    "title": "TNA Lockdown (2010) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Abyss",
+    "aliases": [],
+    "wiki": "Abyss (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "jobber"
+   },
+   {
+    "name": "Jeff Jarrett",
+    "aliases": [
+     "Double J"
+    ],
+    "wiki": "Jeff Jarrett",
+    "est": "undercard"
+   },
+   {
+    "name": "Rob Van Dam",
+    "aliases": [
+     "RVD"
+    ],
+    "wiki": "Rob Van Dam",
+    "est": "jobber"
+   },
+   {
+    "name": "Desmond Wolfe",
+    "aliases": [
+     "Nigel McGuinness"
+    ],
+    "wiki": "Nigel McGuinness",
+    "est": "main-eventer"
+   },
+   {
+    "name": "James Storm",
+    "aliases": [],
+    "wiki": "James Storm",
+    "est": "midcarder"
+   },
+   {
+    "name": "Robert Roode",
+    "aliases": [
+     "Bobby Roode"
+    ],
+    "wiki": "Bobby Roode",
+    "est": "undercard"
+   },
+   {
+    "name": "Sting",
+    "aliases": [
+     "Steve Borden"
+    ],
+    "wiki": "Sting (wrestler)",
+    "est": "jobber"
+   }
+  ]
+ }
+]
