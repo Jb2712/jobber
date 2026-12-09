@@ -1,0 +1,1701 @@
+[
+ {
+  "id": "pwi-wrestler-of-the-year-2005-2015",
+  "text": "Name a winner of the PWI Wrestler of the Year award from 2005 to 2015.",
+  "scope": "Winners of Pro Wrestling Illustrated's Wrestler of the Year award for 2005 through 2015. Runners-up do not count.",
+  "explanation": "John Cena (2006, 2007), Randy Orton (2009, 2010) and CM Punk (2011, 2012) each won it two years in a row.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_Illustrated_awards",
+    "title": "Pro Wrestling Illustrated awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "midcarder"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "pwi-woman-of-the-year-2005-2015",
+  "text": "Name a winner of the PWI Woman of the Year award from 2005 to 2015.",
+  "scope": "Winners of Pro Wrestling Illustrated's Woman of the Year award for 2005 through 2015. Runners-up do not count.",
+  "explanation": "AJ Lee won three years running, from 2012 to 2014, and Trish Stratus won in 2005 and 2006.",
+  "category": "womens",
+  "themes": [
+   "womens",
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_Illustrated_awards",
+    "title": "Pro Wrestling Illustrated awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Trish Stratus",
+    "aliases": [],
+    "wiki": "Trish Stratus",
+    "est": "jobber"
+   },
+   {
+    "name": "Candice Michelle",
+    "aliases": [],
+    "wiki": "Candice Michelle",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Awesome Kong",
+    "aliases": [
+     "Kharma",
+     "Kia Stevens"
+    ],
+    "wiki": "Kia Stevens",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mickie James",
+    "aliases": [],
+    "wiki": "Mickie James",
+    "est": "undercard"
+   },
+   {
+    "name": "Michelle McCool",
+    "aliases": [
+     "McCool"
+    ],
+    "wiki": "Michelle McCool",
+    "est": "midcarder"
+   },
+   {
+    "name": "AJ Lee",
+    "aliases": [
+     "A.J. Lee",
+     "AJ Mendez"
+    ],
+    "wiki": "AJ Lee",
+    "est": "undercard"
+   },
+   {
+    "name": "Sasha Banks",
+    "aliases": [
+     "Mercedes Mone",
+     "The Boss"
+    ],
+    "wiki": "Mercedes Moné",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "pwi-most-popular-wrestler-2005-2015",
+  "text": "Name a winner of the PWI Most Popular Wrestler of the Year award from 2005 to 2015.",
+  "scope": "Winners of Pro Wrestling Illustrated's Most Popular Wrestler of the Year award for 2005 through 2015. Runners-up do not count.",
+  "explanation": "John Cena won it three times in this span (2005, 2007 and 2012). Jeff Hardy won in 2008 and 2009.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_Illustrated_awards",
+    "title": "Pro Wrestling Illustrated awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Samoa Joe",
+    "aliases": [],
+    "wiki": "Samoa Joe",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Ambrose",
+     "Jon Moxley"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "pwi-most-hated-wrestler-2005-2015",
+  "text": "Name a winner of the PWI Most Hated Wrestler of the Year award from 2005 to 2015.",
+  "scope": "Winners for 2005 through 2015, including the two groups that won (The Nexus in 2010, The Authority in 2013). Runners-up do not count.",
+  "explanation": "Triple H and Stephanie McMahon shared the award in 2014, a year after The Authority won it as a group.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_Illustrated_awards",
+    "title": "Pro Wrestling Illustrated awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Nexus",
+    "aliases": [
+     "Nexus"
+    ],
+    "wiki": "The Nexus (professional wrestling)",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Authority",
+    "aliases": [
+     "Authority"
+    ],
+    "wiki": "The Authority (professional wrestling)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Stephanie McMahon",
+    "aliases": [],
+    "wiki": "Stephanie McMahon",
+    "est": "midcarder"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "pwi-comeback-of-the-year-2005-2015",
+  "text": "Name a winner of the PWI Comeback of the Year award from 2005 to 2015.",
+  "scope": "Winners of Pro Wrestling Illustrated's Comeback of the Year award for 2005 through 2015. Runners-up do not count.",
+  "explanation": "Sting won it three times in this span: 2006, 2011 and 2014.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_Illustrated_awards",
+    "title": "Pro Wrestling Illustrated awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Road Warrior Animal",
+    "aliases": [
+     "Animal"
+    ],
+    "wiki": "Road Warrior Animal",
+    "est": "world-champion"
+   },
+   {
+    "name": "Sting",
+    "aliases": [
+     "Steve Borden"
+    ],
+    "wiki": "Sting (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jerry Lynn",
+    "aliases": [],
+    "wiki": "Jerry Lynn",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Rob Van Dam",
+    "aliases": [
+     "RVD"
+    ],
+    "wiki": "Rob Van Dam",
+    "est": "midcarder"
+   },
+   {
+    "name": "Goldust",
+    "aliases": [
+     "Dustin Rhodes"
+    ],
+    "wiki": "Dustin Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "pwi-most-improved-wrestler-2005-2015",
+  "text": "Name a winner of the PWI Most Improved Wrestler of the Year award from 2005 to 2015.",
+  "scope": "Winners of Pro Wrestling Illustrated's Most Improved Wrestler of the Year award for 2005 through 2015. Runners-up do not count.",
+  "explanation": "Batista won Most Improved in 2005, the same year he was PWI Wrestler of the Year.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_Illustrated_awards",
+    "title": "Pro Wrestling Illustrated awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "Bobby Lashley",
+    "aliases": [
+     "Lashley"
+    ],
+    "wiki": "Bobby Lashley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Candice Michelle",
+    "aliases": [],
+    "wiki": "Candice Michelle",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "D'Angelo Dinero",
+    "aliases": [
+     "Elijah Burke",
+     "DAngelo Dinero"
+    ],
+    "wiki": "D'Angelo Dinero",
+    "est": "world-champion"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ryback",
+    "aliases": [],
+    "wiki": "Ryback",
+    "est": "midcarder"
+   },
+   {
+    "name": "Magnus",
+    "aliases": [
+     "Nick Aldis"
+    ],
+    "wiki": "Nick Aldis",
+    "est": "world-champion"
+   },
+   {
+    "name": "Rusev",
+    "aliases": [
+     "Miro"
+    ],
+    "wiki": "Miro (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "pwi-inspirational-wrestler-2005-2015",
+  "text": "Name a winner of the PWI Inspirational Wrestler of the Year award from 2005 to 2015.",
+  "scope": "Winners of Pro Wrestling Illustrated's Inspirational Wrestler of the Year award for 2005 through 2015. Runners-up do not count.",
+  "explanation": "Ric Flair (2008), Ricky Steamboat (2009) and Shawn Michaels (2010) won it in consecutive years.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 5,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_Illustrated_awards",
+    "title": "Pro Wrestling Illustrated awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Chris Candido",
+    "aliases": [],
+    "wiki": "Chris Candido",
+    "est": "world-champion"
+   },
+   {
+    "name": "Matt Cappotelli",
+    "aliases": [],
+    "wiki": "Matt Cappotelli",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Jeff Jarrett",
+    "aliases": [
+     "Double J"
+    ],
+    "wiki": "Jeff Jarrett",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ricky Steamboat",
+    "aliases": [
+     "The Dragon"
+    ],
+    "wiki": "Ricky Steamboat",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rosita",
+    "aliases": [
+     "Thea Trinidad",
+     "Zelina Vega"
+    ],
+    "wiki": "Thea Trinidad",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Jerry Lawler",
+    "aliases": [
+     "Jerry The King Lawler",
+     "The King"
+    ],
+    "wiki": "Jerry Lawler",
+    "est": "midcarder"
+   },
+   {
+    "name": "Darren Young",
+    "aliases": [],
+    "wiki": "Darren Young",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Bayley",
+    "aliases": [
+     "Pamela Martinez"
+    ],
+    "wiki": "Bayley (wrestler)",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "pwi-rookie-of-the-year-2005-2015",
+  "text": "Name a winner of the PWI Rookie of the Year award from 2005 to 2015.",
+  "scope": "Winners of Pro Wrestling Illustrated's Rookie of the Year award for 2005 through 2015. Runners-up do not count.",
+  "explanation": "Bobby Lashley won in 2005 and Charlotte in 2014. The 2009 winner was Mike Sydal, not Matt Sydal (Evan Bourne).",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 5,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_Illustrated_awards",
+    "title": "Pro Wrestling Illustrated awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Bobby Lashley",
+    "aliases": [
+     "Lashley"
+    ],
+    "wiki": "Bobby Lashley",
+    "est": "undercard"
+   },
+   {
+    "name": "The Boogeyman",
+    "aliases": [
+     "Boogeyman"
+    ],
+    "wiki": "The Boogeyman (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Hornswoggle",
+    "aliases": [
+     "Dylan Postl"
+    ],
+    "wiki": "Hornswoggle",
+    "est": "midcarder"
+   },
+   {
+    "name": "Joe Hennig",
+    "aliases": [
+     "Curtis Axel",
+     "Michael McGillicutty"
+    ],
+    "wiki": "Curtis Axel",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mike Sydal",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "David Otunga",
+    "aliases": [],
+    "wiki": "David Otunga",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ace Hawkins",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Veda Scott",
+    "aliases": [],
+    "wiki": "Veda Scott",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Tim Zbyszko",
+    "aliases": [],
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Charlotte Flair",
+    "aliases": [
+     "Charlotte",
+     "Ashley Fliehr"
+    ],
+    "wiki": "Charlotte Flair",
+    "est": "undercard"
+   },
+   {
+    "name": "Moose",
+    "aliases": [
+     "Quinn Ojinnaka"
+    ],
+    "wiki": "Quinn Ojinnaka",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "pwi-500-number-ones-2005-2015",
+  "text": "Name a wrestler ranked No. 1 in the PWI 500 between 2005 and 2015.",
+  "scope": "The wrestler at No. 1 in Pro Wrestling Illustrated's annual PWI 500 list for each year from 2005 to 2015.",
+  "explanation": "John Cena was No. 1 three times in this span (2006, 2007 and 2013), and A.J. Styles topped the 2010 list.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/PWI_500",
+    "title": "PWI 500 (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "main-eventer"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "midcarder"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "pwi-female-number-ones-2008-2015",
+  "text": "Name a wrestler ranked No. 1 in PWI's yearly list of top female wrestlers from 2008 to 2015.",
+  "scope": "The woman at No. 1 in Pro Wrestling Illustrated's annual Female 50 list in each year from its start in 2008 to 2015.",
+  "explanation": "The list began in 2008 with Awesome Kong at No. 1, and Nikki Bella topped it in 2015.",
+  "category": "womens",
+  "themes": [
+   "womens",
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/PWI_500",
+    "title": "PWI 500 (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Awesome Kong",
+    "aliases": [
+     "Kharma",
+     "Kia Stevens"
+    ],
+    "wiki": "Kia Stevens",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mickie James",
+    "aliases": [],
+    "wiki": "Mickie James",
+    "est": "undercard"
+   },
+   {
+    "name": "Michelle McCool",
+    "aliases": [
+     "McCool"
+    ],
+    "wiki": "Michelle McCool",
+    "est": "midcarder"
+   },
+   {
+    "name": "Madison Eagles",
+    "aliases": [],
+    "wiki": "Madison Eagles",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Gail Kim",
+    "aliases": [],
+    "wiki": "Gail Kim",
+    "est": "undercard"
+   },
+   {
+    "name": "Cheerleader Melissa",
+    "aliases": [
+     "Raisha Saeed"
+    ],
+    "wiki": "Cheerleader Melissa",
+    "est": "world-champion"
+   },
+   {
+    "name": "Paige",
+    "aliases": [
+     "Saraya"
+    ],
+    "wiki": "Paige (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Nikki Bella",
+    "aliases": [
+     "Nikki"
+    ],
+    "wiki": "Nikki Bella",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "unforgiven-2008-championship-scrambles",
+  "text": "Name a wrestler in one of the three Championship Scramble matches at Unforgiven 2008.",
+  "scope": "The five men in each Championship Scramble that night: for the ECW title, the WWE title and the vacant World Heavyweight title.",
+  "explanation": "Matt Hardy won the ECW Championship, Triple H kept the WWE Championship and Chris Jericho won the vacant World Heavyweight Championship.",
+  "category": "events",
+  "themes": [
+   "ruthless-aggression",
+   "championships"
+  ],
+  "difficulty": 4,
+  "cutoff": "2008-09-07",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Unforgiven_(2008)",
+    "title": "Unforgiven (2008) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Chavo Guerrero",
+    "aliases": [
+     "Chavo",
+     "Chavo Guerrero Jr"
+    ],
+    "wiki": "Chavo Guerrero Jr.",
+    "est": "midcarder"
+   },
+   {
+    "name": "Finlay",
+    "aliases": [
+     "Fit Finlay"
+    ],
+    "wiki": "Fit Finlay",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "midcarder"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "The Brian Kendrick",
+    "aliases": [
+     "Brian Kendrick"
+    ],
+    "wiki": "Brian Kendrick",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "MVP",
+    "aliases": [
+     "Montel Vontavious Porter"
+    ],
+    "wiki": "Montel Vontavious Porter",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "JBL",
+    "aliases": [
+     "John Bradshaw Layfield",
+     "Bradshaw"
+    ],
+    "wiki": "John \"Bradshaw\" Layfield",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "wrestlemania-31-intercontinental-ladder-match",
+  "text": "Name a wrestler in the seven-man Intercontinental Championship ladder match at WrestleMania 31.",
+  "scope": "All seven men in the ladder match for the WWE Intercontinental Championship at WrestleMania 31 (March 29, 2015).",
+  "explanation": "Daniel Bryan won the Intercontinental Championship from Bad News Barrett.",
+  "category": "wrestlemania",
+  "themes": [
+   "wrestlemania",
+   "modern-wwe",
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-03-29",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_31",
+    "title": "WrestleMania 31 (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "jobber"
+   },
+   {
+    "name": "Bad News Barrett",
+    "aliases": [
+     "Wade Barrett",
+     "King Barrett"
+    ],
+    "wiki": "Wade Barrett",
+    "est": "undercard"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Ambrose",
+     "Jon Moxley"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "undercard"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "undercard"
+   },
+   {
+    "name": "Luke Harper",
+    "aliases": [
+     "Brodie Lee",
+     "Harper"
+    ],
+    "wiki": "Brodie Lee",
+    "est": "midcarder"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   },
+   {
+    "name": "Stardust",
+    "aliases": [
+     "Cody Rhodes"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "royal-rumble-2008-entrants",
+  "text": "Name an entrant in the 2008 Royal Rumble match at Madison Square Garden.",
+  "scope": "All 30 entrants in the men's Royal Rumble match on January 27, 2008, surprise legends included.",
+  "explanation": "John Cena came back early from a torn pectoral muscle as the surprise No. 30 entrant and won by last eliminating Triple H.",
+  "category": "royal-rumble",
+  "themes": [
+   "royal-rumble",
+   "ruthless-aggression"
+  ],
+  "difficulty": 2,
+  "cutoff": "2008-01-27",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Royal_Rumble_(2008)",
+    "title": "Royal Rumble (2008) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Santino Marella",
+    "aliases": [],
+    "wiki": "Santino Marella",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Great Khali",
+    "aliases": [
+     "Great Khali",
+     "Khali"
+    ],
+    "wiki": "The Great Khali",
+    "est": "midcarder"
+   },
+   {
+    "name": "Hardcore Holly",
+    "aliases": [
+     "Bob Holly"
+    ],
+    "wiki": "Hardcore Holly",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Tommy Dreamer",
+    "aliases": [],
+    "wiki": "Tommy Dreamer",
+    "est": "midcarder"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "Hornswoggle",
+    "aliases": [
+     "Dylan Postl"
+    ],
+    "wiki": "Hornswoggle",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chuck Palumbo",
+    "aliases": [],
+    "wiki": "Chuck Palumbo",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jamie Noble",
+    "aliases": [],
+    "wiki": "Jamie Noble",
+    "est": "main-eventer"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Umaga",
+    "aliases": [],
+    "wiki": "Umaga (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Snitsky",
+    "aliases": [
+     "Gene Snitsky"
+    ],
+    "wiki": "Snitsky",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jimmy Snuka",
+    "aliases": [
+     "Superfly Jimmy Snuka",
+     "Superfly Snuka",
+     "Superfly"
+    ],
+    "wiki": "Jimmy Snuka",
+    "est": "midcarder"
+   },
+   {
+    "name": "Roddy Piper",
+    "aliases": [
+     "Rowdy Roddy Piper"
+    ],
+    "wiki": "Roddy Piper",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Carlito",
+    "aliases": [],
+    "wiki": "Carlito (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mick Foley",
+    "aliases": [
+     "Mankind",
+     "Cactus Jack"
+    ],
+    "wiki": "Mick Foley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mr. Kennedy",
+    "aliases": [
+     "Ken Kennedy",
+     "Mr Kennedy",
+     "Ken Anderson"
+    ],
+    "wiki": "Ken Anderson (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Big Daddy V",
+    "aliases": [
+     "Viscera"
+    ],
+    "wiki": "Viscera (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chavo Guerrero",
+    "aliases": [
+     "Chavo",
+     "Chavo Guerrero Jr"
+    ],
+    "wiki": "Chavo Guerrero Jr.",
+    "est": "midcarder"
+   },
+   {
+    "name": "Finlay",
+    "aliases": [
+     "Fit Finlay"
+    ],
+    "wiki": "Fit Finlay",
+    "est": "midcarder"
+   },
+   {
+    "name": "D'Angelo Dinero",
+    "aliases": [
+     "Elijah Burke",
+     "DAngelo Dinero"
+    ],
+    "wiki": "D'Angelo Dinero",
+    "est": "world-champion"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   }
+  ]
+ },
+ {
+  "id": "wwe-triple-crown-completed-2005-2015",
+  "text": "Name a wrestler who completed the WWE Triple Crown between 2005 and 2015.",
+  "scope": "Wrestlers whose WWE Triple Crown (world title, Intercontinental title, tag title) was completed in 2005–2015, per Wikipedia's list.",
+  "explanation": "CM Punk holds the record for the fastest Triple Crown: 203 days, from June 2008 to January 2009.",
+  "category": "championships",
+  "themes": [
+   "championships",
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Triple_Crown_(professional_wrestling)",
+    "title": "Triple Crown (professional wrestling) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "midcarder"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Rob Van Dam",
+    "aliases": [
+     "RVD"
+    ],
+    "wiki": "Rob Van Dam",
+    "est": "midcarder"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "JBL",
+    "aliases": [
+     "John Bradshaw Layfield",
+     "Bradshaw"
+    ],
+    "wiki": "John \"Bradshaw\" Layfield",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "midcarder"
+   },
+   {
+    "name": "Christian",
+    "aliases": [
+     "Christian Cage",
+     "Captain Charisma"
+    ],
+    "wiki": "Christian Cage",
+    "est": "midcarder"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   }
+  ]
+ }
+]
