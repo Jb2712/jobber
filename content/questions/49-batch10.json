@@ -235,5 +235,474 @@
     "est": "hall-of-famer"
    }
   ]
+ },
+ {
+  "id": "nxt-takeover-main-eventers-2014-2015",
+  "text": "Name a wrestler who competed in an NXT TakeOver main event in 2014 or 2015.",
+  "scope": "Wrestlers in the main events of the NXT TakeOver specials held in 2014 and 2015, from the first TakeOver to TakeOver: London.",
+  "explanation": "Sami Zayn was in four of the first five TakeOver main events.",
+  "category": "nxt",
+  "themes": [
+   "nxt"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/NXT_TakeOver",
+    "title": "NXT TakeOver (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Adrian Neville",
+    "aliases": [
+     "Neville",
+     "PAC"
+    ],
+    "wiki": "Neville (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Tyson Kidd",
+    "aliases": [],
+    "wiki": "Tyson Kidd",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sami Zayn",
+    "aliases": [
+     "El Generico",
+     "Zayn"
+    ],
+    "wiki": "Sami Zayn",
+    "est": "undercard"
+   },
+   {
+    "name": "Tyler Breeze",
+    "aliases": [],
+    "wiki": "Tyler Breeze",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kevin Owens",
+    "aliases": [
+     "Kevin Steen"
+    ],
+    "wiki": "Kevin Owens",
+    "est": "undercard"
+   },
+   {
+    "name": "Finn Bálor",
+    "aliases": [
+     "Finn Balor",
+     "Prince Devitt",
+     "Balor"
+    ],
+    "wiki": "Finn Bálor",
+    "est": "undercard"
+   },
+   {
+    "name": "Bayley",
+    "aliases": [
+     "Pamela Martinez"
+    ],
+    "wiki": "Bayley (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Sasha Banks",
+    "aliases": [
+     "Mercedes Mone",
+     "Mercedes Moné",
+     "The Boss"
+    ],
+    "wiki": "Mercedes Moné",
+    "est": "jobber"
+   },
+   {
+    "name": "Samoa Joe",
+    "aliases": [],
+    "wiki": "Samoa Joe",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "wwe-draft-lottery-2005-picks",
+  "text": "Name a wrestler picked in WWE's 2005 draft lottery.",
+  "scope": "The ten picks made from June 6 to 30, 2005 (one pick was Muhammad Hassan and Daivari together). The post-draft trade does not count.",
+  "explanation": "John Cena was the first pick and took the WWE Championship to Raw. It was the first draft in which champions brought their titles to their new show.",
+  "category": "ruthless-aggression",
+  "themes": [
+   "ruthless-aggression",
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2005-06-30",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2005_WWE_Draft_Lottery",
+    "title": "2005 WWE Draft Lottery (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [
+     "Benoit"
+    ],
+    "wiki": "Chris Benoit",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Carlito",
+    "aliases": [
+     "Carlito Caribbean Cool"
+    ],
+    "wiki": "Carlito (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Muhammad Hassan",
+    "aliases": [],
+    "wiki": "Muhammad Hassan (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Daivari",
+    "aliases": [
+     "Khosrow Daivari",
+     "Shawn Daivari"
+    ],
+    "wiki": "Shawn Daivari",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rob Van Dam",
+    "aliases": [
+     "RVD"
+    ],
+    "wiki": "Rob Van Dam",
+    "est": "midcarder"
+   },
+   {
+    "name": "Christian",
+    "aliases": [
+     "Christian Cage",
+     "Captain Charisma"
+    ],
+    "wiki": "Christian Cage",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "ecw-one-night-stand-2005-winners",
+  "text": "Name a wrestler who won a match at ECW One Night Stand 2005.",
+  "scope": "Winners of the seven matches at the June 12, 2005 ECW reunion show at the Hammerstein Ballroom, tag partners included.",
+  "explanation": "The Dudley Boyz beat Tommy Dreamer and The Sandman in the last match of the night, with Mick Foley and Joey Styles on commentary.",
+  "category": "ecw",
+  "themes": [
+   "ruthless-aggression"
+  ],
+  "difficulty": 4,
+  "cutoff": "2005-06-12",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/ECW_One_Night_Stand_(2005)",
+    "title": "ECW One Night Stand (2005) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Lance Storm",
+    "aliases": [],
+    "wiki": "Lance Storm",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Super Crazy",
+    "aliases": [],
+    "wiki": "Super Crazy",
+    "est": "world-champion"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "jobber"
+   },
+   {
+    "name": "Sabu",
+    "aliases": [],
+    "wiki": "Sabu (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [
+     "Benoit"
+    ],
+    "wiki": "Chris Benoit",
+    "est": "undercard"
+   },
+   {
+    "name": "Mike Awesome",
+    "aliases": [],
+    "wiki": "Mike Awesome",
+    "est": "world-champion"
+   },
+   {
+    "name": "Bubba Ray Dudley",
+    "aliases": [
+     "Bully Ray"
+    ],
+    "wiki": "Bully Ray",
+    "est": "undercard"
+   },
+   {
+    "name": "D-Von Dudley",
+    "aliases": [
+     "Devon"
+    ],
+    "wiki": "D-Von Dudley",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "tna-immortal-members",
+  "text": "Name a member of TNA's Immortal stable (2010–2012).",
+  "scope": "Anyone listed as an Immortal member, including valet Karen Jarrett and referee Jackson James. Fortune's partnership with the group does not count.",
+  "explanation": "Eric Bischoff and Hulk Hogan led the group, which debuted at Bound for Glory on October 10, 2010.",
+  "category": "factions",
+  "themes": [
+   "factions"
+  ],
+  "difficulty": 3,
+  "cutoff": "2012-04-15",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Immortal_(professional_wrestling)",
+    "title": "Immortal (professional wrestling) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Hulk Hogan",
+    "aliases": [
+     "Hogan",
+     "Hollywood Hogan",
+     "Terry Bollea",
+     "Hulkster"
+    ],
+    "wiki": "Hulk Hogan",
+    "est": "jobber"
+   },
+   {
+    "name": "Eric Bischoff",
+    "aliases": [
+     "Bischoff"
+    ],
+    "wiki": "Eric Bischoff",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "jobber"
+   },
+   {
+    "name": "Jeff Jarrett",
+    "aliases": [
+     "Double J"
+    ],
+    "wiki": "Jeff Jarrett",
+    "est": "undercard"
+   },
+   {
+    "name": "Abyss",
+    "aliases": [],
+    "wiki": "Abyss (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Gunner",
+    "aliases": [],
+    "wiki": "Gunner (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Murphy",
+    "aliases": [],
+    "wiki": "Mikael Judas",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Jackson James",
+    "aliases": [
+     "Garett Bischoff"
+    ],
+    "wiki": "Garett Bischoff",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Rob Terry",
+    "aliases": [],
+    "wiki": "Rob Terry",
+    "est": "world-champion"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Karen Jarrett",
+    "aliases": [
+     "Karen Angle"
+    ],
+    "wiki": "Karen Jarrett",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "undercard"
+   },
+   {
+    "name": "Bully Ray",
+    "aliases": [
+     "Bubba Ray Dudley"
+    ],
+    "wiki": "Bully Ray",
+    "est": "midcarder"
+   },
+   {
+    "name": "Tommy Dreamer",
+    "aliases": [],
+    "wiki": "Tommy Dreamer",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Chris Harris",
+    "aliases": [],
+    "wiki": "Chris Harris (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Scott Steiner",
+    "aliases": [
+     "Big Poppa Pump"
+    ],
+    "wiki": "Scott Steiner",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mr. Anderson",
+    "aliases": [
+     "Mr Anderson",
+     "Ken Anderson",
+     "Mr. Kennedy"
+    ],
+    "wiki": "Ken Anderson (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "undercard"
+   }
+  ]
  }
 ]
