@@ -1,0 +1,1048 @@
+[
+ {
+  "id": "won-wrestler-of-the-year-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Wrestler of the Year from 2005 to 2015.",
+  "scope": "Wrestler of the Year winners in the Wrestling Observer Newsletter awards, 2005 to 2015.",
+  "explanation": "Hiroshi Tanahashi won three years running, from 2011 to 2013, and Chris Jericho won in 2008 and 2009.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Kenta Kobashi",
+    "aliases": [],
+    "wiki": "Kenta Kobashi",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Místico",
+    "aliases": [
+     "Mistico",
+     "Sin Cara"
+    ],
+    "wiki": "Místico",
+    "est": "main-eventer"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Hiroshi Tanahashi",
+    "aliases": [
+     "Tanahashi"
+    ],
+    "wiki": "Hiroshi Tanahashi",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shinsuke Nakamura",
+    "aliases": [
+     "Nakamura",
+     "Shinsuke"
+    ],
+    "wiki": "Shinsuke Nakamura",
+    "est": "midcarder"
+   },
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "won-best-on-interviews-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Best on Interviews from 2005 to 2015.",
+  "scope": "Best on Interviews winners in the Wrestling Observer Newsletter awards, 2005 to 2015. MMA fighters who won count too.",
+  "explanation": "Chris Jericho (2008, 2009), CM Punk (2011, 2012) and Paul Heyman (2013, 2014) each won it two years in a row.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Eddie Guerrero",
+    "aliases": [
+     "Eddie"
+    ],
+    "wiki": "Eddie Guerrero",
+    "est": "undercard"
+   },
+   {
+    "name": "Mick Foley",
+    "aliases": [
+     "Mankind",
+     "Cactus Jack"
+    ],
+    "wiki": "Mick Foley",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Chael Sonnen",
+    "aliases": [],
+    "wiki": "Chael Sonnen",
+    "est": "world-champion"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "Paul Heyman",
+    "aliases": [
+     "Heyman"
+    ],
+    "wiki": "Paul Heyman",
+    "est": "jobber"
+   },
+   {
+    "name": "Conor McGregor",
+    "aliases": [],
+    "wiki": "Conor McGregor",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "won-most-charismatic-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Most Charismatic from 2005 to 2015.",
+  "scope": "Most Charismatic winners in the Wrestling Observer Newsletter awards, 2005 to 2015.",
+  "explanation": "John Cena won five years in a row, from 2006 to 2010.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Eddie Guerrero",
+    "aliases": [
+     "Eddie"
+    ],
+    "wiki": "Eddie Guerrero",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "jobber"
+   },
+   {
+    "name": "Hiroshi Tanahashi",
+    "aliases": [
+     "Tanahashi"
+    ],
+    "wiki": "Hiroshi Tanahashi",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shinsuke Nakamura",
+    "aliases": [
+     "Nakamura",
+     "Shinsuke"
+    ],
+    "wiki": "Shinsuke Nakamura",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "won-most-overrated-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Most Overrated from 2005 to 2015.",
+  "scope": "Most Overrated winners in the Wrestling Observer Newsletter awards, 2005 to 2015.",
+  "explanation": "Kane 'won' it three times in this span: 2010, 2014 and 2015.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Jeff Jarrett",
+    "aliases": [
+     "Double J"
+    ],
+    "wiki": "Jeff Jarrett",
+    "est": "midcarder"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "The Great Khali",
+    "aliases": [
+     "Great Khali",
+     "Khali"
+    ],
+    "wiki": "The Great Khali",
+    "est": "undercard"
+   },
+   {
+    "name": "Vladimir Kozlov",
+    "aliases": [],
+    "wiki": "Vladimir Kozlov",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Crimson",
+    "aliases": [],
+    "wiki": "Crimson (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Ryback",
+    "aliases": [],
+    "wiki": "Ryback",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "won-most-underrated-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Most Underrated from 2005 to 2015.",
+  "scope": "Most Underrated winners in the Wrestling Observer Newsletter awards, 2005 to 2015.",
+  "explanation": "Shelton Benjamin won three years running (2005–2007), and Cesaro matched him from 2013 to 2015.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "undercard"
+   },
+   {
+    "name": "MVP",
+    "aliases": [
+     "Montel Vontavious Porter"
+    ],
+    "wiki": "Montel Vontavious Porter",
+    "est": "midcarder"
+   },
+   {
+    "name": "Evan Bourne",
+    "aliases": [
+     "Matt Sydal"
+    ],
+    "wiki": "Matt Sydal",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kaval",
+    "aliases": [
+     "Low Ki"
+    ],
+    "wiki": "Low Ki",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "undercard"
+   },
+   {
+    "name": "Tyson Kidd",
+    "aliases": [],
+    "wiki": "Tyson Kidd",
+    "est": "midcarder"
+   },
+   {
+    "name": "Cesaro",
+    "aliases": [
+     "Antonio Cesaro",
+     "Claudio Castagnoli"
+    ],
+    "wiki": "Claudio Castagnoli",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "won-best-non-wrestler-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Best Non-Wrestler from 2005 to 2015.",
+  "scope": "Best Non-Wrestler winners in the Wrestling Observer Newsletter awards, 2005 to 2015.",
+  "explanation": "Paul Heyman won three straight years, 2012 to 2014, and Vickie Guerrero won in 2009 and 2010.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Eric Bischoff",
+    "aliases": [
+     "Bischoff"
+    ],
+    "wiki": "Eric Bischoff",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jim Cornette",
+    "aliases": [],
+    "wiki": "Jim Cornette",
+    "est": "midcarder"
+   },
+   {
+    "name": "Larry Sweeney",
+    "aliases": [],
+    "wiki": "Larry Sweeney",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Vickie Guerrero",
+    "aliases": [
+     "Vickie"
+    ],
+    "wiki": "Vickie Guerrero",
+    "est": "undercard"
+   },
+   {
+    "name": "Ricardo Rodriguez",
+    "aliases": [],
+    "wiki": "Ricardo Rodriguez (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Paul Heyman",
+    "aliases": [
+     "Heyman"
+    ],
+    "wiki": "Paul Heyman",
+    "est": "jobber"
+   },
+   {
+    "name": "Dario Cueto",
+    "aliases": [],
+    "wiki": "Dario Cueto",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "won-best-tv-announcer-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Best Television Announcer from 2005 to 2015.",
+  "scope": "Best Television Announcer winners in the Wrestling Observer Newsletter awards, 2005 to 2015. The award is now named after Jim Ross.",
+  "explanation": "Jim Ross won it four times in this span (2006, 2007, 2009 and 2012), and William Regal won in 2013 and 2014.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Mike Tenay",
+    "aliases": [],
+    "wiki": "Mike Tenay",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jim Ross",
+    "aliases": [
+     "Good Ol JR"
+    ],
+    "wiki": "Jim Ross",
+    "est": "jobber"
+   },
+   {
+    "name": "Matt Striker",
+    "aliases": [],
+    "wiki": "Matt Striker",
+    "est": "midcarder"
+   },
+   {
+    "name": "Joe Rogan",
+    "aliases": [],
+    "wiki": "Joe Rogan",
+    "est": "midcarder"
+   },
+   {
+    "name": "William Regal",
+    "aliases": [
+     "King Regal",
+     "Lord Steven Regal",
+     "Steven Regal"
+    ],
+    "wiki": "William Regal",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mauro Ranallo",
+    "aliases": [],
+    "wiki": "Mauro Ranallo",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "won-worst-tv-announcer-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Worst Television Announcer from 2005 to 2015.",
+  "scope": "Worst Television Announcer winners in the Wrestling Observer Newsletter awards, 2005 to 2015.",
+  "explanation": "Michael Cole 'won' four years running, from 2009 to 2012, and JBL took it in 2014 and 2015.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Jonathan Coachman",
+    "aliases": [],
+    "wiki": "Jonathan Coachman",
+    "est": "midcarder"
+   },
+   {
+    "name": "Todd Grisham",
+    "aliases": [],
+    "wiki": "Todd Grisham",
+    "est": "midcarder"
+   },
+   {
+    "name": "Don West",
+    "aliases": [],
+    "wiki": "Don West (wrestling)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mike Adamle",
+    "aliases": [],
+    "wiki": "Mike Adamle",
+    "est": "midcarder"
+   },
+   {
+    "name": "Michael Cole",
+    "aliases": [],
+    "wiki": "Michael Cole (wrestling)",
+    "est": "jobber"
+   },
+   {
+    "name": "Taz",
+    "aliases": [
+     "Tazz"
+    ],
+    "wiki": "Taz (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "JBL",
+    "aliases": [
+     "John Bradshaw Layfield",
+     "Bradshaw"
+    ],
+    "wiki": "John \"Bradshaw\" Layfield",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "won-best-gimmick-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Best Gimmick from 2005 to 2015.",
+  "scope": "Best Gimmick winners in the Wrestling Observer Newsletter awards, 2005 to 2015. Groups count by name, and either Rusev or Lana counts for 2014.",
+  "explanation": "Santino Marella won in 2007 and 2008, and CM Punk in 2009 and 2011.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Mr. Kennedy",
+    "aliases": [
+     "Ken Kennedy",
+     "Mr Kennedy",
+     "Ken Anderson"
+    ],
+    "wiki": "Ken Anderson (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Latin American Xchange",
+    "aliases": [
+     "LAX"
+    ],
+    "wiki": "The Latin American Xchange",
+    "est": "world-champion"
+   },
+   {
+    "name": "Santino Marella",
+    "aliases": [],
+    "wiki": "Santino Marella",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [
+     "Alberto Delrio",
+     "Del Rio",
+     "Alberto El Patron"
+    ],
+    "wiki": "Alberto Del Rio",
+    "est": "midcarder"
+   },
+   {
+    "name": "Joseph Park",
+    "aliases": [
+     "Abyss"
+    ],
+    "wiki": "Abyss (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Wyatt Family",
+    "aliases": [
+     "Wyatt Family"
+    ],
+    "wiki": "The Wyatt Family",
+    "est": "undercard"
+   },
+   {
+    "name": "Rusev",
+    "aliases": [
+     "Miro"
+    ],
+    "wiki": "Miro (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Lana",
+    "aliases": [],
+    "wiki": "Lana (wrestling)",
+    "est": "midcarder"
+   },
+   {
+    "name": "The New Day",
+    "aliases": [
+     "New Day",
+     "Kofi Kingston & Xavier Woods",
+     "Xavier Woods & Kofi Kingston"
+    ],
+    "wiki": "The New Day (professional wrestling)",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "won-worst-gimmick-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Worst Gimmick from 2005 to 2015.",
+  "scope": "Worst Gimmick winners in the Wrestling Observer Newsletter awards, 2005 to 2015. Groups count by name; the performer behind a winning gimmick counts too.",
+  "explanation": "Aces & Eights 'won' in both 2012 and 2013, and Michael Cole took it in 2011.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Jillian Hall",
+    "aliases": [
+     "Jillian"
+    ],
+    "wiki": "Jillian Hall",
+    "est": "midcarder"
+   },
+   {
+    "name": "Vito",
+    "aliases": [
+     "Vito LoGrasso"
+    ],
+    "wiki": "Vito LoGrasso",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Black Reign",
+    "aliases": [
+     "Goldust",
+     "Dustin Rhodes"
+    ],
+    "wiki": "Dustin Rhodes",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Great Khali",
+    "aliases": [
+     "Great Khali",
+     "Khali"
+    ],
+    "wiki": "The Great Khali",
+    "est": "undercard"
+   },
+   {
+    "name": "Hornswoggle",
+    "aliases": [
+     "Dylan Postl"
+    ],
+    "wiki": "Hornswoggle",
+    "est": "undercard"
+   },
+   {
+    "name": "Orlando Jordan",
+    "aliases": [],
+    "wiki": "Orlando Jordan",
+    "est": "midcarder"
+   },
+   {
+    "name": "Michael Cole",
+    "aliases": [],
+    "wiki": "Michael Cole (wrestling)",
+    "est": "undercard"
+   },
+   {
+    "name": "Aces & Eights",
+    "aliases": [
+     "Aces and Eights"
+    ],
+    "wiki": "Aces & Eights",
+    "est": "midcarder"
+   },
+   {
+    "name": "Adam Rose",
+    "aliases": [],
+    "wiki": "Adam Rose (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Stardust",
+    "aliases": [
+     "Cody Rhodes"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "won-most-improved-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Most Improved from 2005 to 2015.",
+  "scope": "Most Improved winners in the Wrestling Observer Newsletter awards, 2005 to 2015.",
+  "explanation": "The Miz won in 2008 and 2009, and Bayley won in 2015.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Roderick Strong",
+    "aliases": [],
+    "wiki": "Roderick Strong",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Takeshi Morishima",
+    "aliases": [],
+    "wiki": "Takeshi Morishima",
+    "est": "world-champion"
+   },
+   {
+    "name": "MVP",
+    "aliases": [
+     "Montel Vontavious Porter"
+    ],
+    "wiki": "Montel Vontavious Porter",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "undercard"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "undercard"
+   },
+   {
+    "name": "Kazuchika Okada",
+    "aliases": [
+     "Okada"
+    ],
+    "wiki": "Kazuchika Okada",
+    "est": "midcarder"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "undercard"
+   },
+   {
+    "name": "Rusev",
+    "aliases": [
+     "Miro"
+    ],
+    "wiki": "Miro (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bayley",
+    "aliases": [
+     "Pamela Martinez"
+    ],
+    "wiki": "Bayley (wrestler)",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "won-best-flying-wrestler-2005-2015",
+  "text": "Name a winner of the Wrestling Observer Newsletter award for Best Flying Wrestler from 2005 to 2015.",
+  "scope": "Best Flying Wrestler winners in the Wrestling Observer Newsletter awards, 2005 to 2015.",
+  "explanation": "Kota Ibushi won four times in this span and Ricochet three times.",
+  "category": "personalities",
+  "themes": [
+   "ruthless-aggression",
+   "modern-wwe"
+  ],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wrestling_Observer_Newsletter_awards",
+    "title": "Wrestling Observer Newsletter awards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "undercard"
+   },
+   {
+    "name": "Místico",
+    "aliases": [
+     "Mistico",
+     "Sin Cara"
+    ],
+    "wiki": "Místico",
+    "est": "midcarder"
+   },
+   {
+    "name": "Evan Bourne",
+    "aliases": [
+     "Matt Sydal"
+    ],
+    "wiki": "Matt Sydal",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kota Ibushi",
+    "aliases": [],
+    "wiki": "Kota Ibushi",
+    "est": "undercard"
+   },
+   {
+    "name": "Ricochet",
+    "aliases": [],
+    "wiki": "Ricochet (wrestler)",
+    "est": "undercard"
+   }
+  ]
+ }
+]
