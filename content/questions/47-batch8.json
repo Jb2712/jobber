@@ -1,0 +1,1195 @@
+[
+ {
+  "id": "main-event-mafia-members",
+  "text": "Name a member of TNA's Main Event Mafia.",
+  "scope": "Members of the Main Event Mafia in TNA, in its 2008–2009 run or its 2013 revival.",
+  "explanation": "The group formed in October 2008. Sting, Kurt Angle and Samoa Joe all came back for the 2013 revival.",
+  "category": "factions",
+  "themes": [
+   "factions"
+  ],
+  "difficulty": 3,
+  "cutoff": "2013-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Main_Event_Mafia",
+    "title": "The Main Event Mafia (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "jobber"
+   },
+   {
+    "name": "Sting",
+    "aliases": [
+     "Steve Borden"
+    ],
+    "wiki": "Sting (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Kevin Nash",
+    "aliases": [
+     "Diesel"
+    ],
+    "wiki": "Kevin Nash",
+    "est": "undercard"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "undercard"
+   },
+   {
+    "name": "Scott Steiner",
+    "aliases": [
+     "Big Poppa Pump"
+    ],
+    "wiki": "Scott Steiner",
+    "est": "midcarder"
+   },
+   {
+    "name": "Christian Cage",
+    "aliases": [
+     "Christian"
+    ],
+    "wiki": "Christian Cage",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Samoa Joe",
+    "aliases": [],
+    "wiki": "Samoa Joe",
+    "est": "midcarder"
+   },
+   {
+    "name": "Traci Brooks",
+    "aliases": [
+     "Ms. Brooks"
+    ],
+    "wiki": "Traci Brooks",
+    "est": "world-champion"
+   },
+   {
+    "name": "Magnus",
+    "aliases": [
+     "Nick Aldis"
+    ],
+    "wiki": "Nick Aldis",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rampage Jackson",
+    "aliases": [
+     "Quinton Jackson",
+     "Quinton Rampage Jackson"
+    ],
+    "wiki": "Rampage Jackson",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "slammy-superstar-of-the-year-2008-2015",
+  "text": "Name a winner of the Slammy Award for Superstar of the Year from 2008 to 2015.",
+  "scope": "Wrestlers who won the Slammy Award for Superstar of the Year at the 2008 to 2015 Slammy Awards.",
+  "explanation": "John Cena won it three times. In 2009 he had to win a tournament for it, beating Randy Orton in the final.",
+  "category": "pg-era",
+  "themes": [],
+  "difficulty": 2,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Slammy_Award",
+    "title": "Slammy Award (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "undercard"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "slammy-diva-of-the-year-2008-2015",
+  "text": "Name a winner of the Slammy Award for Diva of the Year from 2008 to 2015.",
+  "scope": "Wrestlers who won the Slammy Award for Diva of the Year at the 2008 to 2015 Slammy Awards, including both Bella Twins for 2013.",
+  "explanation": "Michelle McCool earned the 2010 award by winning a battle royal of every Diva on the roster.",
+  "category": "womens",
+  "themes": [
+   "womens"
+  ],
+  "difficulty": 3,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Slammy_Award",
+    "title": "Slammy Award (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Beth Phoenix",
+    "aliases": [
+     "Glamazon"
+    ],
+    "wiki": "Beth Phoenix",
+    "est": "midcarder"
+   },
+   {
+    "name": "Maria",
+    "aliases": [
+     "Maria Kanellis"
+    ],
+    "wiki": "Maria Kanellis",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Michelle McCool",
+    "aliases": [
+     "McCool"
+    ],
+    "wiki": "Michelle McCool",
+    "est": "midcarder"
+   },
+   {
+    "name": "AJ Lee",
+    "aliases": [
+     "A.J. Lee",
+     "AJ Mendez"
+    ],
+    "wiki": "AJ Lee",
+    "est": "jobber"
+   },
+   {
+    "name": "Brie Bella",
+    "aliases": [
+     "Brie"
+    ],
+    "wiki": "Brie Bella",
+    "est": "undercard"
+   },
+   {
+    "name": "Nikki Bella",
+    "aliases": [
+     "Nikki"
+    ],
+    "wiki": "Nikki Bella",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "tna-x-division-champions-2005-2010",
+  "text": "Name a TNA X Division Champion from 2005 to 2010.",
+  "scope": "Wrestlers who held the TNA X Division Championship at any point from 2005 to 2010, under any ring name.",
+  "explanation": "Chris Sabin holds the records for most reigns, ten, and the longest combined time as champion.",
+  "category": "championships",
+  "themes": [
+   "championships"
+  ],
+  "difficulty": 4,
+  "cutoff": "2010-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_TNA_X_Division_Champions",
+    "title": "List of TNA X Division Champions (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "jobber"
+   },
+   {
+    "name": "Samoa Joe",
+    "aliases": [],
+    "wiki": "Samoa Joe",
+    "est": "undercard"
+   },
+   {
+    "name": "Christopher Daniels",
+    "aliases": [],
+    "wiki": "Christopher Daniels",
+    "est": "undercard"
+   },
+   {
+    "name": "Petey Williams",
+    "aliases": [],
+    "wiki": "Petey Williams",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Senshi",
+    "aliases": [
+     "Low Ki"
+    ],
+    "wiki": "Low Ki",
+    "est": "world-champion"
+   },
+   {
+    "name": "Chris Sabin",
+    "aliases": [],
+    "wiki": "Chris Sabin",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jay Lethal",
+    "aliases": [],
+    "wiki": "Jay Lethal",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "undercard"
+   },
+   {
+    "name": "Johnny Devine",
+    "aliases": [],
+    "wiki": "Johnny Devine",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Sheik Abdul Bashir",
+    "aliases": [
+     "Shawn Daivari",
+     "Daivari"
+    ],
+    "wiki": "Shawn Daivari",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Eric Young",
+    "aliases": [],
+    "wiki": "Eric Young",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Alex Shelley",
+    "aliases": [],
+    "wiki": "Alex Shelley",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Suicide",
+    "aliases": [],
+    "wiki": "Suicide (wrestling)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kazarian",
+    "aliases": [
+     "Frankie Kazarian"
+    ],
+    "wiki": "Frankie Kazarian",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Homicide",
+    "aliases": [],
+    "wiki": "Homicide (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Amazing Red",
+    "aliases": [],
+    "wiki": "Amazing Red",
+    "est": "world-champion"
+   },
+   {
+    "name": "Douglas Williams",
+    "aliases": [
+     "Doug Williams"
+    ],
+    "wiki": "Doug Williams (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Robbie E",
+    "aliases": [
+     "Robert Stone"
+    ],
+    "wiki": "Robert Stone (wrestler)",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "tna-knockouts-champions-2007-2015",
+  "text": "Name a TNA Knockouts Champion from 2007 to 2015.",
+  "scope": "Wrestlers who held TNA's women's title, the Knockouts Championship, from its creation in 2007 through 2015, under any ring name.",
+  "explanation": "Gail Kim became the first champion by winning a ten-woman gauntlet match. She holds the records for most reigns and longest combined reign.",
+  "category": "womens",
+  "themes": [
+   "womens",
+   "championships"
+  ],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_TNA_Knockouts_World_Champions",
+    "title": "List of TNA Knockouts World Champions (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Gail Kim",
+    "aliases": [],
+    "wiki": "Gail Kim",
+    "est": "jobber"
+   },
+   {
+    "name": "Awesome Kong",
+    "aliases": [
+     "Kharma",
+     "Kia Stevens"
+    ],
+    "wiki": "Kia Stevens",
+    "est": "undercard"
+   },
+   {
+    "name": "Taylor Wilde",
+    "aliases": [],
+    "wiki": "Taylor Wilde",
+    "est": "world-champion"
+   },
+   {
+    "name": "Angelina Love",
+    "aliases": [],
+    "wiki": "Angelina Love",
+    "est": "midcarder"
+   },
+   {
+    "name": "Tara",
+    "aliases": [
+     "Victoria",
+     "Lisa Marie Varon"
+    ],
+    "wiki": "Lisa Marie Varon",
+    "est": "midcarder"
+   },
+   {
+    "name": "ODB",
+    "aliases": [],
+    "wiki": "ODB (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Madison Rayne",
+    "aliases": [],
+    "wiki": "Madison Rayne",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mickie James",
+    "aliases": [],
+    "wiki": "Mickie James",
+    "est": "undercard"
+   },
+   {
+    "name": "Winter",
+    "aliases": [
+     "Katarina Waters",
+     "Katie Lea Burchill"
+    ],
+    "wiki": "Katarina Waters",
+    "est": "world-champion"
+   },
+   {
+    "name": "Velvet Sky",
+    "aliases": [],
+    "wiki": "Velvet Sky",
+    "est": "midcarder"
+   },
+   {
+    "name": "Miss Tessmacher",
+    "aliases": [
+     "Brooke Tessmacher",
+     "Brooke"
+    ],
+    "wiki": "Brooke Tessmacher",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Havok",
+    "aliases": [
+     "Jessicka Havok",
+     "Jessicka"
+    ],
+    "wiki": "Jessicka Havok",
+    "est": "world-champion"
+   },
+   {
+    "name": "Taryn Terrell",
+    "aliases": [],
+    "wiki": "Taryn Terrell",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "wwe-event-names-debuting-2005-2015",
+  "text": "Name a WWE pay-per-view whose name was used for the first time between 2005 and 2015.",
+  "scope": "Main-roster WWE pay-per-view and livestream event names first used from 2005 to 2015. Renamed events count; NXT events don't.",
+  "explanation": "2009 alone brought six new names: Extreme Rules, The Bash, Breaking Point, Hell in a Cell, Bragging Rights and TLC.",
+  "category": "events",
+  "themes": [],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_pay-per-view_and_livestreaming_supercards",
+    "title": "List of WWE pay-per-view and livestreaming supercards (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "New Year's Revolution",
+    "aliases": [
+     "New Years Revolution"
+    ],
+    "wiki": "New Year's Revolution (2005)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "One Night Stand",
+    "aliases": [
+     "ECW One Night Stand"
+    ],
+    "wiki": "ECW One Night Stand (2005)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Cyber Sunday",
+    "aliases": [],
+    "wiki": "Cyber Sunday (2006)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "December to Dismember",
+    "aliases": [],
+    "wiki": "December to Dismember (2006)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Night of Champions",
+    "aliases": [
+     "Vengeance: Night of Champions"
+    ],
+    "wiki": "Night of Champions (2008)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Extreme Rules",
+    "aliases": [],
+    "wiki": "Extreme Rules (2009)",
+    "est": "undercard"
+   },
+   {
+    "name": "Breaking Point",
+    "aliases": [],
+    "wiki": "WWE Breaking Point",
+    "est": "world-champion"
+   },
+   {
+    "name": "Hell in a Cell",
+    "aliases": [],
+    "wiki": "Hell in a Cell (2009)",
+    "est": "undercard"
+   },
+   {
+    "name": "Bragging Rights",
+    "aliases": [],
+    "wiki": "Bragging Rights (2009)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "TLC: Tables, Ladders & Chairs",
+    "aliases": [
+     "TLC",
+     "Tables, Ladders and Chairs",
+     "Tables Ladders and Chairs"
+    ],
+    "wiki": "TLC: Tables, Ladders & Chairs (2009)",
+    "est": "undercard"
+   },
+   {
+    "name": "The Bash",
+    "aliases": [],
+    "wiki": "WWE The Bash",
+    "est": "world-champion"
+   },
+   {
+    "name": "Elimination Chamber",
+    "aliases": [],
+    "wiki": "Elimination Chamber (2010)",
+    "est": "undercard"
+   },
+   {
+    "name": "Fatal 4-Way",
+    "aliases": [
+     "Fatal Four Way",
+     "Fatal 4 Way"
+    ],
+    "wiki": "WWE Fatal 4-Way",
+    "est": "world-champion"
+   },
+   {
+    "name": "Money in the Bank",
+    "aliases": [],
+    "wiki": "Money in the Bank (2010)",
+    "est": "jobber"
+   },
+   {
+    "name": "Over the Limit",
+    "aliases": [],
+    "wiki": "Over the Limit (2010)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Capitol Punishment",
+    "aliases": [],
+    "wiki": "WWE Capitol Punishment",
+    "est": "world-champion"
+   },
+   {
+    "name": "Battleground",
+    "aliases": [],
+    "wiki": "Battleground (2013)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Payback",
+    "aliases": [],
+    "wiki": "Payback (2013)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Fastlane",
+    "aliases": [
+     "Fast Lane"
+    ],
+    "wiki": "Fastlane (2015)",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Beast in the East",
+    "aliases": [
+     "Beast in the East"
+    ],
+    "wiki": "The Beast in the East",
+    "est": "world-champion"
+   },
+   {
+    "name": "Live from Madison Square Garden",
+    "aliases": [
+     "WWE Live from Madison Square Garden",
+     "Live from MSG"
+    ],
+    "wiki": "WWE Live from Madison Square Garden",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "nxt-season-3-rookies",
+  "text": "Name a rookie from the all-women third season of the original NXT (2010).",
+  "scope": "The six rookies who competed in season 3 of WWE's original NXT competition in 2010.",
+  "explanation": "Kaitlyn won the season with Vickie Guerrero as her pro, and Naomi finished runner-up.",
+  "category": "womens",
+  "themes": [
+   "womens",
+   "nxt"
+  ],
+  "difficulty": 4,
+  "cutoff": "2010-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/NXT_(season_3)",
+    "title": "NXT (season 3) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Kaitlyn",
+    "aliases": [],
+    "wiki": "Kaitlyn (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Naomi",
+    "aliases": [
+     "Trinity Fatu"
+    ],
+    "wiki": "Naomi (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "AJ Lee",
+    "aliases": [
+     "A.J. Lee",
+     "AJ Mendez"
+    ],
+    "wiki": "AJ Lee",
+    "est": "jobber"
+   },
+   {
+    "name": "Aksana",
+    "aliases": [],
+    "wiki": "Aksana (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Maxine",
+    "aliases": [
+     "Catrina"
+    ],
+    "wiki": "Catrina (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Jamie",
+    "aliases": [],
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "bragging-rights-2009-team-raw-vs-team-smackdown",
+  "text": "Name a wrestler in the 14-man Team Raw vs. Team SmackDown match at Bragging Rights 2009.",
+  "scope": "The fourteen wrestlers on Team Raw and Team SmackDown in the interbrand match that decided the 2009 Bragging Rights Trophy.",
+  "explanation": "Big Show turned on his own team, chokeslamming Kofi Kingston so Chris Jericho could pin him and win the trophy for SmackDown.",
+  "category": "events",
+  "themes": [],
+  "difficulty": 3,
+  "cutoff": "2009-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bragging_Rights_(2009)",
+    "title": "Bragging Rights (2009) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [
+     "Swagger",
+     "Jake Hager"
+    ],
+    "wiki": "Jake Hager",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Finlay",
+    "aliases": [
+     "Fit Finlay"
+    ],
+    "wiki": "Fit Finlay",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Tyson Kidd",
+    "aliases": [],
+    "wiki": "Tyson Kidd",
+    "est": "main-eventer"
+   },
+   {
+    "name": "David Hart Smith",
+    "aliases": [
+     "Davey Boy Smith Jr.",
+     "Harry Smith"
+    ],
+    "wiki": "Davey Boy Smith Jr.",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "hell-in-a-cell-competitors-2005-2015",
+  "text": "Name a wrestler who competed in a Hell in a Cell match from 2005 to 2015.",
+  "scope": "Everyone who took part in a Hell in a Cell match from 2005 to 2015, including Raw dark matches and handicap matches.",
+  "explanation": "The Undertaker was in seven of these matches, Randy Orton in six.",
+  "category": "stipulations",
+  "themes": [],
+  "difficulty": 2,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hell_in_a_Cell",
+    "title": "Hell in a Cell (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Mr. McMahon",
+    "aliases": [
+     "Vince McMahon"
+    ],
+    "wiki": "Vince McMahon",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shane McMahon",
+    "aliases": [
+     "Shane O Mac"
+    ],
+    "wiki": "Shane McMahon",
+    "est": "midcarder"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "undercard"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ted DiBiase Jr.",
+    "aliases": [
+     "Ted DiBiase",
+     "Ted Dibiase Jr"
+    ],
+    "wiki": "Ted DiBiase Jr.",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [
+     "Alberto Delrio",
+     "Del Rio",
+     "Alberto El Patron"
+    ],
+    "wiki": "Alberto Del Rio",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [
+     "Swagger",
+     "Jake Hager"
+    ],
+    "wiki": "Jake Hager",
+    "est": "world-champion"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ryback",
+    "aliases": [],
+    "wiki": "Ryback",
+    "est": "midcarder"
+   },
+   {
+    "name": "Paul Heyman",
+    "aliases": [
+     "Heyman"
+    ],
+    "wiki": "Paul Heyman",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "midcarder"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Ambrose",
+     "Jon Moxley"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "undercard"
+   },
+   {
+    "name": "Bray Wyatt",
+    "aliases": [
+     "The Fiend",
+     "Wyatt"
+    ],
+    "wiki": "Bray Wyatt",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   }
+  ]
+ }
+]

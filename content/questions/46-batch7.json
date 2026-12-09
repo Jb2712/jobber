@@ -514,5 +514,311 @@
     "est": "main-eventer"
    }
   ]
+ },
+ {
+  "id": "tna-world-champions-2007-2015",
+  "text": "Name a TNA World Heavyweight Champion from 2007 to 2015.",
+  "scope": "Wrestlers who held the TNA World Heavyweight Championship from its creation in May 2007 through 2015.",
+  "explanation": "Kurt Angle was crowned the first champion in May 2007, the night TNA's deal to use the NWA World title ended.",
+  "category": "championships",
+  "themes": [
+   "championships"
+  ],
+  "difficulty": 4,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_TNA_World_Champions",
+    "title": "List of TNA World Champions (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "jobber"
+   },
+   {
+    "name": "Sting",
+    "aliases": [
+     "Steve Borden"
+    ],
+    "wiki": "Sting (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Samoa Joe",
+    "aliases": [],
+    "wiki": "Samoa Joe",
+    "est": "undercard"
+   },
+   {
+    "name": "Mick Foley",
+    "aliases": [
+     "Mankind",
+     "Cactus Jack"
+    ],
+    "wiki": "Mick Foley",
+    "est": "midcarder"
+   },
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "undercard"
+   },
+   {
+    "name": "Rob Van Dam",
+    "aliases": [
+     "RVD"
+    ],
+    "wiki": "Rob Van Dam",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Mr. Anderson",
+    "aliases": [
+     "Ken Anderson",
+     "Mr. Kennedy"
+    ],
+    "wiki": "Ken Anderson (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "James Storm",
+    "aliases": [],
+    "wiki": "James Storm",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bobby Roode",
+    "aliases": [
+     "Robert Roode",
+     "Glorious"
+    ],
+    "wiki": "Bobby Roode",
+    "est": "midcarder"
+   },
+   {
+    "name": "Austin Aries",
+    "aliases": [],
+    "wiki": "Austin Aries",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bully Ray",
+    "aliases": [
+     "Bubba Ray Dudley"
+    ],
+    "wiki": "Bully Ray",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Sabin",
+    "aliases": [],
+    "wiki": "Chris Sabin",
+    "est": "world-champion"
+   },
+   {
+    "name": "Magnus",
+    "aliases": [
+     "Nick Aldis"
+    ],
+    "wiki": "Nick Aldis",
+    "est": "world-champion"
+   },
+   {
+    "name": "Eric Young",
+    "aliases": [],
+    "wiki": "Eric Young",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bobby Lashley",
+    "aliases": [
+     "Lashley"
+    ],
+    "wiki": "Bobby Lashley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ethan Carter III",
+    "aliases": [
+     "EC3"
+    ],
+    "wiki": "Ethan Carter III",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "roh-world-champions-2005-2015",
+  "text": "Name an ROH World Champion from 2005 to 2015.",
+  "scope": "Wrestlers who held the Ring of Honor World Championship at any point from 2005 to 2015, under any ring name.",
+  "explanation": "Jay Lethal holds the record for most successful defenses of the ROH World title, with 41.",
+  "category": "championships",
+  "themes": [
+   "championships"
+  ],
+  "difficulty": 5,
+  "cutoff": "2015-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_ROH_World_Champions",
+    "title": "List of ROH World Champions (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Austin Aries",
+    "aliases": [],
+    "wiki": "Austin Aries",
+    "est": "main-eventer"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "James Gibson",
+    "aliases": [
+     "Jamie Noble"
+    ],
+    "wiki": "Jamie Noble",
+    "est": "world-champion"
+   },
+   {
+    "name": "Bryan Danielson",
+    "aliases": [
+     "Daniel Bryan",
+     "American Dragon"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Homicide",
+    "aliases": [],
+    "wiki": "Homicide (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Takeshi Morishima",
+    "aliases": [],
+    "wiki": "Takeshi Morishima",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Nigel McGuinness",
+    "aliases": [],
+    "wiki": "Nigel McGuinness",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jerry Lynn",
+    "aliases": [],
+    "wiki": "Jerry Lynn",
+    "est": "world-champion"
+   },
+   {
+    "name": "Tyler Black",
+    "aliases": [
+     "Seth Rollins"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "midcarder"
+   },
+   {
+    "name": "Roderick Strong",
+    "aliases": [],
+    "wiki": "Roderick Strong",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Eddie Edwards",
+    "aliases": [],
+    "wiki": "Eddie Edwards",
+    "est": "world-champion"
+   },
+   {
+    "name": "Davey Richards",
+    "aliases": [],
+    "wiki": "Davey Richards",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kevin Steen",
+    "aliases": [
+     "Kevin Owens"
+    ],
+    "wiki": "Kevin Owens",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jay Briscoe",
+    "aliases": [],
+    "wiki": "Jay Briscoe",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Adam Cole",
+    "aliases": [
+     "Cole"
+    ],
+    "wiki": "Adam Cole",
+    "est": "midcarder"
+   },
+   {
+    "name": "Michael Elgin",
+    "aliases": [],
+    "wiki": "Michael Elgin",
+    "est": "world-champion"
+   },
+   {
+    "name": "Jay Lethal",
+    "aliases": [],
+    "wiki": "Jay Lethal",
+    "est": "main-eventer"
+   }
+  ]
  }
 ]

@@ -553,7 +553,7 @@
    {
     "name": "Victoria",
     "aliases": [],
-    "wiki": "Victoria (wrestler)",
+    "wiki": "Lisa Marie Varon",
     "est": "main-eventer"
    },
    {
@@ -611,22 +611,17 @@
   ],
   "difficulty": 4,
   "cutoff": "2007-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
-    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Cruiserweight_Champions",
-    "title": "List of WWE Cruiserweight Champions (Wikipedia)",
-    "accessed": "2026-12-08"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/WWE_Cruiserweight_Championship_(1996–2007)",
-    "title": "WWE Cruiserweight Championship (1996–2007) (Wikipedia)",
-    "accessed": "2026-12-08"
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Cruiserweight_Champions_(1996–2007)",
+    "title": "List of WWE Cruiserweight Champions (1996–2007) (Wikipedia)",
+    "accessed": "2026-12-09"
    }
   ],
   "verification": {
-   "method": "pending",
-   "date": "2026-12-08",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
    "by": "content-team"
   },
   "answers": [
@@ -720,6 +715,24 @@
     "aliases": [],
     "wiki": "Hornswoggle",
     "est": "undercard"
+   },
+   {
+    "name": "Jacqueline",
+    "aliases": [
+     "Jacqueline Moore",
+     "Miss Jacqueline"
+    ],
+    "wiki": "Jacqueline Moore",
+    "est": "world-champion"
+   },
+   {
+    "name": "Chavo Classic",
+    "aliases": [
+     "Chavo Guerrero Sr.",
+     "Chavo Guerrero Sr"
+    ],
+    "wiki": "Chavo Guerrero Sr.",
+    "est": "hall-of-famer"
    }
   ]
  },

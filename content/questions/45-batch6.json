@@ -247,7 +247,7 @@
   ],
   "difficulty": 3,
   "cutoff": "2013-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Total_Divas",
@@ -256,7 +256,7 @@
    }
   ],
   "verification": {
-   "method": "pending",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
    "date": "2026-12-09",
    "by": "content-team"
   },
@@ -330,7 +330,7 @@
   ],
   "difficulty": 3,
   "cutoff": "2010-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Shawn_Michaels",
@@ -339,7 +339,7 @@
    }
   ],
   "verification": {
-   "method": "pending",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
    "date": "2026-12-09",
    "by": "content-team"
   },
@@ -562,7 +562,7 @@
   ],
   "difficulty": 4,
   "cutoff": "2010-12-31",
-  "status": "draft",
+  "status": "verified",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Money_in_the_Bank_(2010)",
@@ -571,7 +571,7 @@
    }
   ],
   "verification": {
-   "method": "pending",
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
    "date": "2026-12-09",
    "by": "content-team"
   },
@@ -629,12 +629,13 @@
     "est": "midcarder"
    },
    {
-    "name": "R-Truth",
+    "name": "Randy Orton",
     "aliases": [
-     "Ron Killings"
+     "Orton",
+     "Randy Ortan"
     ],
-    "wiki": "R-Truth",
-    "est": "midcarder"
+    "wiki": "Randy Orton",
+    "est": "undercard"
    },
    {
     "name": "Ted DiBiase Jr.",
@@ -774,7 +775,7 @@
      "Mr Kennedy",
      "Ken Anderson"
     ],
-    "wiki": "Mr. Kennedy",
+    "wiki": "Ken Anderson (wrestler)",
     "est": "main-eventer"
    },
    {
