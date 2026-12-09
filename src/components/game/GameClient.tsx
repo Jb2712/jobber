@@ -504,8 +504,8 @@ function Results({ results: r }: { results: ResultsDTO }) {
           {r.comparison && (
             <p className="mt-2 text-sm text-cream-dim">
               {r.comparison.percentile !== null
-                ? `Better than ${r.comparison.percentile}% of ${r.comparison.players} players today · average ${r.comparison.average}`
-                : `${r.comparison.players} ${r.comparison.players === 1 ? 'player has' : 'players have'} finished today. Comparisons appear once 50 have played.`}
+                ? `Better than ${r.comparison.percentile}% of ${r.comparison.players} players ${r.mode === 'daily' ? 'today' : 'who played it on the day'} · average ${r.comparison.average}`
+                : `${r.comparison.players} ${r.comparison.players === 1 ? 'player has' : 'players have'} finished ${r.mode === 'daily' ? 'today' : 'this show on the day'}. Comparisons appear once 50 have played.`}
             </p>
           )}
           <div className="mt-5 flex flex-wrap justify-center gap-2">
