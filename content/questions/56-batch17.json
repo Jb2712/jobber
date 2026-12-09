@@ -1,0 +1,1198 @@
+[
+ {
+  "id": "royal-rumble-2006-entrants",
+  "text": "Name an entrant in the 2006 Royal Rumble match.",
+  "scope": "All 30 entrants in the men's Royal Rumble match on January 29, 2006 in Miami.",
+  "explanation": "Rey Mysterio, the second entrant, won by last eliminating Randy Orton, who had entered at #30.",
+  "category": "royal-rumble",
+  "themes": [
+   "royal-rumble",
+   "ruthless-aggression"
+  ],
+  "difficulty": 2,
+  "cutoff": "2006-01-29",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Royal_Rumble_(2006)",
+    "title": "Royal Rumble (2006) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "jobber"
+   },
+   {
+    "name": "Simon Dean",
+    "aliases": [],
+    "wiki": "Mike Bucci",
+    "est": "world-champion"
+   },
+   {
+    "name": "Psicosis",
+    "aliases": [],
+    "wiki": "Psicosis",
+    "est": "world-champion"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "Jonathan Coachman",
+    "aliases": [],
+    "wiki": "Jonathan Coachman",
+    "est": "world-champion"
+   },
+   {
+    "name": "Bobby Lashley",
+    "aliases": [
+     "Lashley"
+    ],
+    "wiki": "Bobby Lashley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Sylvan",
+    "aliases": [
+     "Sylvain Grenier"
+    ],
+    "wiki": "Sylvain Grenier",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Carlito",
+    "aliases": [],
+    "wiki": "Carlito (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [
+     "Benoit"
+    ],
+    "wiki": "Chris Benoit",
+    "est": "undercard"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "undercard"
+   },
+   {
+    "name": "Joey Mercury",
+    "aliases": [],
+    "wiki": "Joey Mercury",
+    "est": "world-champion"
+   },
+   {
+    "name": "Tatanka",
+    "aliases": [],
+    "wiki": "Tatanka (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Johnny Nitro",
+    "aliases": [
+     "John Morrison"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Trevor Murdoch",
+    "aliases": [],
+    "wiki": "Trevor Murdoch",
+    "est": "world-champion"
+   },
+   {
+    "name": "Eugene",
+    "aliases": [],
+    "wiki": "Eugene (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Road Warrior Animal",
+    "aliases": [
+     "Animal"
+    ],
+    "wiki": "Road Warrior Animal",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rob Van Dam",
+    "aliases": [
+     "RVD"
+    ],
+    "wiki": "Rob Van Dam",
+    "est": "undercard"
+   },
+   {
+    "name": "Orlando Jordan",
+    "aliases": [],
+    "wiki": "Orlando Jordan",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Chavo Guerrero",
+    "aliases": [
+     "Chavo",
+     "Chavo Guerrero Jr"
+    ],
+    "wiki": "Chavo Guerrero Jr.",
+    "est": "midcarder"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Super Crazy",
+    "aliases": [],
+    "wiki": "Super Crazy",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "jobber"
+   },
+   {
+    "name": "Chris Masters",
+    "aliases": [],
+    "wiki": "Chris Masters",
+    "est": "midcarder"
+   },
+   {
+    "name": "Viscera",
+    "aliases": [
+     "Mabel",
+     "Big Daddy V"
+    ],
+    "wiki": "Viscera (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "midcarder"
+   },
+   {
+    "name": "Goldust",
+    "aliases": [
+     "Dustin Rhodes"
+    ],
+    "wiki": "Dustin Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "jobber"
+   }
+  ]
+ },
+ {
+  "id": "royal-rumble-2013-entrants",
+  "text": "Name an entrant in the 2013 Royal Rumble match.",
+  "scope": "All 30 entrants in the men's Royal Rumble match on January 27, 2013 in Phoenix.",
+  "explanation": "John Cena won by last eliminating Ryback, becoming the fourth man to win more than one Royal Rumble match after his 2008 win.",
+  "category": "royal-rumble",
+  "themes": [
+   "royal-rumble",
+   "modern-wwe"
+  ],
+  "difficulty": 2,
+  "cutoff": "2013-01-27",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Royal_Rumble_(2013)",
+    "title": "Royal Rumble (2013) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "undercard"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   },
+   {
+    "name": "Santino Marella",
+    "aliases": [],
+    "wiki": "Santino Marella",
+    "est": "midcarder"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Titus O'Neil",
+    "aliases": [
+     "Titus ONeil"
+    ],
+    "wiki": "Titus O'Neil",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Goldust",
+    "aliases": [
+     "Dustin Rhodes"
+    ],
+    "wiki": "Dustin Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "David Otunga",
+    "aliases": [],
+    "wiki": "David Otunga",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Heath Slater",
+    "aliases": [],
+    "wiki": "Heath Slater",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "undercard"
+   },
+   {
+    "name": "Tensai",
+    "aliases": [
+     "A-Train",
+     "Lord Tensai"
+    ],
+    "wiki": "A-Train (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Brodus Clay",
+    "aliases": [
+     "Tyrus"
+    ],
+    "wiki": "Brodus Clay",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Darren Young",
+    "aliases": [],
+    "wiki": "Darren Young",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bo Dallas",
+    "aliases": [
+     "Uncle Howdy",
+     "Bo Rotundo"
+    ],
+    "wiki": "Bo Dallas",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Godfather",
+    "aliases": [
+     "Godfather",
+     "Kama Mustafa",
+     "Kama",
+     "Papa Shango"
+    ],
+    "wiki": "The Godfather (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Wade Barrett",
+    "aliases": [
+     "King Barrett",
+     "Bad News Barrett"
+    ],
+    "wiki": "Wade Barrett",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Damien Sandow",
+    "aliases": [
+     "Sandow",
+     "Aron Rex"
+    ],
+    "wiki": "Damien Sandow",
+    "est": "midcarder"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "Antonio Cesaro",
+    "aliases": [
+     "Cesaro",
+     "Claudio Castagnoli"
+    ],
+    "wiki": "Claudio Castagnoli",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Great Khali",
+    "aliases": [
+     "Great Khali",
+     "Khali"
+    ],
+    "wiki": "The Great Khali",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Zack Ryder",
+    "aliases": [
+     "Matt Cardona"
+    ],
+    "wiki": "Zack Ryder",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Jinder Mahal",
+    "aliases": [],
+    "wiki": "Jinder Mahal",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "Sin Cara",
+    "aliases": [],
+    "wiki": "Místico",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ryback",
+    "aliases": [],
+    "wiki": "Ryback",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "royal-rumble-2015-entrants",
+  "text": "Name an entrant in the 2015 Royal Rumble match.",
+  "scope": "All 30 entrants in the men's Royal Rumble match on January 25, 2015 in Philadelphia, surprise entrants included.",
+  "explanation": "Roman Reigns won by last eliminating Rusev, and was booed even after The Rock came out to back him. Daniel Bryan's early elimination angered the crowd.",
+  "category": "royal-rumble",
+  "themes": [
+   "royal-rumble",
+   "modern-wwe"
+  ],
+  "difficulty": 2,
+  "cutoff": "2015-01-25",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Royal_Rumble_(2015)",
+    "title": "Royal Rumble (2015) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bubba Ray Dudley",
+    "aliases": [
+     "Bully Ray"
+    ],
+    "wiki": "Bully Ray",
+    "est": "undercard"
+   },
+   {
+    "name": "Luke Harper",
+    "aliases": [
+     "Brodie Lee",
+     "Harper"
+    ],
+    "wiki": "Brodie Lee",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bray Wyatt",
+    "aliases": [
+     "The Fiend",
+     "Wyatt"
+    ],
+    "wiki": "Bray Wyatt",
+    "est": "jobber"
+   },
+   {
+    "name": "Erick Rowan",
+    "aliases": [
+     "Rowan"
+    ],
+    "wiki": "Erick Rowan",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Boogeyman",
+    "aliases": [
+     "Boogeyman"
+    ],
+    "wiki": "The Boogeyman (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sin Cara",
+    "aliases": [],
+    "wiki": "Cinta de Oro",
+    "est": "midcarder"
+   },
+   {
+    "name": "Zack Ryder",
+    "aliases": [
+     "Matt Cardona"
+    ],
+    "wiki": "Zack Ryder",
+    "est": "midcarder"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "jobber"
+   },
+   {
+    "name": "Fandango",
+    "aliases": [],
+    "wiki": "Fandango (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Tyson Kidd",
+    "aliases": [],
+    "wiki": "Tyson Kidd",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Stardust",
+    "aliases": [
+     "Cody Rhodes"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Diamond Dallas Page",
+    "aliases": [
+     "DDP"
+    ],
+    "wiki": "Diamond Dallas Page",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rusev",
+    "aliases": [
+     "Miro"
+    ],
+    "wiki": "Miro (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Goldust",
+    "aliases": [
+     "Dustin Rhodes"
+    ],
+    "wiki": "Dustin Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   },
+   {
+    "name": "Adam Rose",
+    "aliases": [],
+    "wiki": "Adam Rose (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Big E",
+    "aliases": [
+     "Big E Langston",
+     "Ettore Ewen"
+    ],
+    "wiki": "Big E",
+    "est": "midcarder"
+   },
+   {
+    "name": "Damien Mizdow",
+    "aliases": [
+     "Damien Sandow"
+    ],
+    "wiki": "Damien Sandow",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jack Swagger",
+    "aliases": [
+     "Swagger",
+     "Jake Hager"
+    ],
+    "wiki": "Jake Hager",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ryback",
+    "aliases": [],
+    "wiki": "Ryback",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Ambrose",
+     "Jon Moxley"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "undercard"
+   },
+   {
+    "name": "Titus O'Neil",
+    "aliases": [
+     "Titus ONeil"
+    ],
+    "wiki": "Titus O'Neil",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bad News Barrett",
+    "aliases": [
+     "Wade Barrett",
+     "King Barrett"
+    ],
+    "wiki": "Wade Barrett",
+    "est": "midcarder"
+   },
+   {
+    "name": "Cesaro",
+    "aliases": [
+     "Claudio Castagnoli",
+     "Antonio Cesaro"
+    ],
+    "wiki": "Claudio Castagnoli",
+    "est": "midcarder"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "no-way-out-2009-elimination-chambers",
+  "text": "Name a wrestler in either Elimination Chamber match at No Way Out 2009.",
+  "scope": "The six men in each of the two Elimination Chamber matches at No Way Out on February 15, 2009 in Seattle. Kofi Kingston, who never got in, does not count.",
+  "explanation": "Triple H won the WWE title from Edge in the first chamber. Edge then attacked Kofi Kingston, took his pod in the second chamber and won the World title from John Cena.",
+  "category": "events",
+  "themes": [
+   "ruthless-aggression",
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2009-02-15",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/No_Way_Out_(2009)",
+    "title": "No Way Out (2009) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "Vladimir Kozlov",
+    "aliases": [],
+    "wiki": "Vladimir Kozlov",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Mike Knox",
+    "aliases": [],
+    "wiki": "Mike Knox",
+    "est": "world-champion"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   }
+  ]
+ },
+ {
+  "id": "elimination-chamber-2011-chambers",
+  "text": "Name a wrestler in either Elimination Chamber match at the 2011 Elimination Chamber event.",
+  "scope": "The six men in each of the two Elimination Chamber matches on February 20, 2011 in Oakland, California.",
+  "explanation": "Edge kept the World Heavyweight title in the first chamber. John Cena won the second to earn a WWE title match against The Miz at WrestleMania XXVII.",
+  "category": "events",
+  "themes": [
+   "modern-wwe",
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2011-02-20",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elimination_Chamber_(2011)",
+    "title": "Elimination Chamber (2011) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "jobber"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "Wade Barrett",
+    "aliases": [
+     "King Barrett",
+     "Bad News Barrett"
+    ],
+    "wiki": "Wade Barrett",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "King Sheamus",
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "jobber"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   }
+  ]
+ },
+ {
+  "id": "elimination-chamber-2012-chambers",
+  "text": "Name a wrestler in either Elimination Chamber match at the 2012 Elimination Chamber event.",
+  "scope": "The six men in each of the two Elimination Chamber matches on February 19, 2012 in Milwaukee. Vickie Guerrero, at ringside with Ziggler, does not count.",
+  "explanation": "Both champions kept their titles: CM Punk the WWE Championship and Daniel Bryan the World Heavyweight Championship.",
+  "category": "events",
+  "themes": [
+   "modern-wwe",
+   "championships"
+  ],
+  "difficulty": 3,
+  "cutoff": "2012-02-19",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elimination_Chamber_(2012)",
+    "title": "Elimination Chamber (2012) (Wikipedia)",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-09",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "undercard"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "undercard"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "jobber"
+   },
+   {
+    "name": "Santino Marella",
+    "aliases": [],
+    "wiki": "Santino Marella",
+    "est": "midcarder"
+   },
+   {
+    "name": "Wade Barrett",
+    "aliases": [
+     "King Barrett",
+     "Bad News Barrett"
+    ],
+    "wiki": "Wade Barrett",
+    "est": "midcarder"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "The Great Khali",
+    "aliases": [
+     "Great Khali",
+     "Khali"
+    ],
+    "wiki": "The Great Khali",
+    "est": "midcarder"
+   }
+  ]
+ }
+]
