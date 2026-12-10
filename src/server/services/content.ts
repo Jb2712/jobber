@@ -3,6 +3,7 @@ import type { ContentQuestion } from '../../content/schema';
 import { buildCatalog, entityKeyOf, answerNameSets } from '../../content/catalog';
 import { resolveTiers, type Popularity } from '../../content/rarity';
 import { buildMatchIndex, type MatchIndex, type NameSet } from '../../game/matcher';
+import { buildDidYouMeanIndex, type DidYouMeanIndex } from '../../game/didyoumean';
 import type { CategoryKey, TierKey } from '../../game/config';
 
 export interface SnapshotAnswer {
@@ -145,6 +146,8 @@ interface CatalogCache {
   /** entity key -> all names known catalogue-wide (non-strict aliases) */
   names: Map<string, Set<string>>;
   indexes: Map<string, MatchIndex>;
+  /** Every name in the game, for "Did you mean …?" (built on first use). */
+  dym?: DidYouMeanIndex;
 }
 let catalogCache: CatalogCache | null = null;
 
@@ -182,6 +185,12 @@ export async function getCatalog(db: Db): Promise<CatalogCache> {
   const distractors: NameSet[] = [...names].map(([k, s]) => ({ entityKey: k, canonical: canonical.get(k) ?? k, names: [...s] }));
   catalogCache = { version, checkedAt: now, distractors, names, indexes: new Map() };
   return catalogCache;
+}
+
+/** "Did you mean …?" index over every name in the game; it never depends on the current question. */
+export async function didYouMeanIndex(db: Db): Promise<DidYouMeanIndex> {
+  const cat = await getCatalog(db);
+  return (cat.dym ??= buildDidYouMeanIndex(cat.distractors));
 }
 
 /** Match index for a snapshot (cached by a caller-provided key, e.g. "show:12:3"). */

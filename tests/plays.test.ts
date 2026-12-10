@@ -166,6 +166,25 @@ describe('play loop', () => {
     await expect(getResults(db, s.playId, p.id)).rejects.toMatchObject({ code: 'not-complete' });
   });
 
+  it('suggests what a misspelt name probably meant, the same way on every question', async () => {
+    const p = await newPlayer(db);
+    let s = await startPlay(db, p.id, { mode: 'daily' });
+    s = await revealQuestion(db, s.playId, p.id, 0);
+    // Question 14 is in the practice pool, so its names are never answers to a daily question.
+    const typo = 'Wrestler 14-5 hall-of-famr';
+    const first = await submitAnswer(db, s.playId, p.id, { position: 0, answer: typo, clientId: await rid() });
+    expect(first.result).toBe('incorrect');
+    expect(first.didYouMean).toEqual(['Wrestler 14-5 hall-of-famer']);
+    s = await skipQuestion(db, s.playId, p.id, 0);
+    s = await revealQuestion(db, s.playId, p.id, 1);
+    const second = await submitAnswer(db, s.playId, p.id, { position: 1, answer: typo, clientId: await rid() });
+    expect(second.didYouMean).toEqual(first.didYouMean);
+    // A correctly spelt name that just isn't on the list gets no suggestion.
+    const exact = await submitAnswer(db, s.playId, p.id, { position: 1, answer: 'Wrestler 14-5 hall-of-famer', clientId: await rid() });
+    expect(exact.reason).toBe('not-on-list');
+    expect(exact.didYouMean).toBeUndefined();
+  });
+
   it('only lets players dispute answers they actually submitted', async () => {
     const p = await newPlayer(db);
     let s = await startPlay(db, p.id, { mode: 'daily' });

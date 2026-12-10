@@ -24,7 +24,8 @@ import {
 import { matchAnswer } from '../../game/matcher';
 import { normalize, sanitizeInput } from '../../game/normalize';
 import { todayKey, showEndsAt } from '../../game/time';
-import { matchIndexFor, type QuestionSnapshot } from './content';
+import { didYouMeanIndex, matchIndexFor, type QuestionSnapshot } from './content';
+import { didYouMean } from '../../game/didyoumean';
 import { createPracticeShow, ensureDailyShow, getShow, getShowByNumber, type ShowRow } from './schedule';
 import { evaluateAchievementsForPlay } from './achievements';
 
@@ -293,6 +294,8 @@ export interface SubmitResult {
   tier?: TierKey;
   points?: number;
   fuzzy?: boolean;
+  /** For a name the game couldn't place: what the player probably meant (from every name in the game). */
+  didYouMean?: string[];
   state: PlayStateDTO;
 }
 
@@ -375,7 +378,14 @@ export async function submitAnswer(
     await t.query(`insert into attempts (play_id, position, client_id, raw, normalized, result, reason, entity_key) values ($1,$2,$3,$4,$5,'incorrect',$6,$7)`, [
       playId, position, clientId, raw, normalized, reason, m.kind === 'incorrect' && m.reason === 'not-on-list' ? m.entityKey ?? null : null,
     ]);
-    return { result: 'incorrect' as const, reason, typed: raw };
+    let suggestions: string[] = [];
+    if (m.reason === 'unknown' || m.reason === 'ambiguous') {
+      const tried = new Set(
+        (await t.query<{ normalized: string }>(`select normalized from attempts where play_id = $1 and position = $2`, [playId, position])).rows.map((r) => r.normalized),
+      );
+      suggestions = didYouMean(raw, await didYouMeanIndex(t)).filter((s) => !tried.has(normalize(s)));
+    }
+    return { result: 'incorrect' as const, reason, typed: raw, ...(suggestions.length ? { didYouMean: suggestions } : {}) };
   });
   const state = await getPlayState(db, playId, playerId);
   return { ...out, state };

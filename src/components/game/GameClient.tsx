@@ -284,6 +284,8 @@ function QuestionPanel({
   const cur = state.current!;
   const [value, setValue] = useState('');
   const [busy, setBusy] = useState(false);
+  /** "Did you mean …?" names for the last rejected answer. */
+  const [hints, setHints] = useState<string[]>([]);
   const [shake, setShake] = useState(0);
   const [now, setNow] = useState(() => Date.now() + offset);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -335,16 +337,17 @@ function QuestionPanel({
     }
   }, [secs, urgent, left, settle]);
 
-  const submit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    const a = value.trim();
+  const send = async (answer: string) => {
+    const a = answer.trim();
     if (!a || busy) return;
     setBusy(true);
+    setHints([]);
     try {
       const r = await onSubmit(a);
       if (r.result === 'incorrect') {
         setValue('');
         setShake((s) => s + 1);
+        setHints(r.didYouMean ?? []);
       }
     } catch {
       /* network error: keep the text so they can retry */
@@ -352,6 +355,11 @@ function QuestionPanel({
       setBusy(false);
       inputRef.current?.focus();
     }
+  };
+
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault();
+    void send(value);
   };
 
   return (
@@ -391,7 +399,10 @@ function QuestionPanel({
           ref={inputRef}
           className="field min-w-0 flex-1 text-lg"
           value={value}
-          onChange={(e) => setValue(e.target.value)}
+          onChange={(e) => {
+            setValue(e.target.value);
+            if (hints.length) setHints([]);
+          }}
           maxLength={60}
           autoComplete="off"
           autoCorrect="off"
@@ -405,6 +416,21 @@ function QuestionPanel({
           Lock in
         </button>
       </form>
+
+      {hints.length > 0 && left > 0 && (
+        <div className="mt-3 flex flex-wrap items-center gap-2" aria-live="polite">
+          <span className="font-display text-lg font-bold uppercase tracking-wide text-gold">Did you mean</span>
+          {hints.map((h, i) => (
+            <span key={h} className="flex items-center gap-2">
+              {i > 0 && <span className="text-sm text-cream-dim">or</span>}
+              <button type="button" className="btn btn-gold btn-sm" onClick={() => void send(h)} disabled={busy}>
+                {h}
+              </button>
+            </span>
+          ))}
+          <span className="font-display text-lg font-bold text-gold">?</span>
+        </div>
+      )}
 
       <div className="mt-3 flex items-start justify-between gap-3">
         <ul className="flex flex-wrap gap-1.5" aria-label="Rejected answers" aria-live="polite">
