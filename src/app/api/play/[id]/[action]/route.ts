@@ -1,4 +1,5 @@
 import { handle, int } from '@/server/http';
+import { recordShare } from '@/server/services/challenges';
 import { fileDispute, getPlayState, getResults, revealQuestion, skipQuestion, submitAnswer } from '@/server/services/plays';
 
 type Ctx = { params: Promise<{ id: string; action: string }> };
@@ -22,6 +23,8 @@ export async function POST(req: Request, { params }: Ctx) {
         return submitAnswer(db, id, player.id, { position, answer: body.answer, clientId: String(body.clientId ?? '').slice(0, 64) });
       case 'skip':
         return skipQuestion(db, id, player.id, position);
+      case 'challenge':
+        return recordShare(db, id, player.id, body.outcome, body.method);
       case 'dispute':
         return fileDispute(db, id, player.id, { position, text: body.text, comment: body.comment });
       default:

@@ -4,10 +4,12 @@ import { useReducedMotion } from '@/lib/useReducedMotion';
 import Link from 'next/link';
 import { ArenaCanvas, type Burst } from '@/components/arena/ArenaCanvas';
 import { Belt, Icon, TierChip, TierIcon } from '@/components/ui/PixelIcon';
-import { shareText, drawShareCard, type ShareInput } from '@/game/share';
+import { shareText, drawShareCard, challengeText, headToHead, type ShareInput } from '@/game/share';
 import { Countdown } from '@/components/site/Countdown';
 import { api, ApiError } from '@/lib/api';
 import { sfx } from '@/lib/sound';
+import { attribution } from '@/lib/attribution';
+import { copyText, shareChallenge } from '@/lib/challenge';
 import { BRAND, DEADLINE_GRACE_MS, MILESTONES, MAX_SCORE, QUESTIONS_PER_SHOW, TIER_BY_KEY, milestoneFor, milestoneIndex, stageProgress, type TierKey } from '@/game/config';
 import { padShowNumber, formatShowDate } from '@/game/time';
 import type { PlayStateDTO, ResultsDTO, SubmitResult } from '@/server/services/plays';
@@ -28,7 +30,18 @@ const REASONS: Record<string, string> = {
 const nextPending = (s: PlayStateDTO) => s.questions.find((q) => q.status === 'pending')?.position ?? s.position;
 const rid = () => Math.random().toString(36).slice(2, 12) + Date.now().toString(36);
 
-export function GameClient({ mode, number }: { mode: Mode; number?: number }) {
+/** A friend's "Beat my score" challenge, read on the server from their completed play. */
+export interface ChallengeProps {
+  code: string;
+  showNumber: number;
+  showDate: string;
+  score: number;
+  venue: string;
+  /** The visitor opened their own link. */
+  own: boolean;
+}
+
+export function GameClient({ mode, number, challenge }: { mode: Mode; number?: number; challenge?: ChallengeProps }) {
   const [state, setState] = useState<PlayStateDTO | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [outcome, setOutcome] = useState<Outcome>(null);
@@ -37,6 +50,7 @@ export function GameClient({ mode, number }: { mode: Mode; number?: number }) {
   const [hype, setHype] = useState(0.15);
   const [offset, setOffset] = useState(0);
   const reduced = useReducedMotion();
+  const challengeCode = challenge?.code;
 
   const accept = useCallback((s: PlayStateDTO) => {
     setOffset(new Date(s.serverNow).getTime() - Date.now());
@@ -44,10 +58,10 @@ export function GameClient({ mode, number }: { mode: Mode; number?: number }) {
   }, []);
 
   useEffect(() => {
-    api<PlayStateDTO>('/api/play/start', { body: { mode, number } })
+    api<PlayStateDTO>('/api/play/start', { body: { mode, number, challenge: challengeCode, src: attribution() } })
       .then(accept)
       .catch((e: ApiError) => setError(e.message));
-  }, [mode, number, accept]);
+  }, [mode, number, challengeCode, accept]);
 
   useEffect(() => {
     if (state?.status === 'complete' && !results && !outcome)
@@ -113,10 +127,21 @@ export function GameClient({ mode, number }: { mode: Mode; number?: number }) {
 
   const cur = state.current && state.current.status === 'active' ? state.current : null;
   const showLabel = state.show.number != null ? `${BRAND.name} #${padShowNumber(state.show.number)}` : 'Dark Match';
+  const vs = challenge && !challenge.own ? challenge : null;
+  const waiting = !results && !outcome && !cur && state.status !== 'complete';
+  const start = async () => {
+    try {
+      accept(await api<PlayStateDTO>(`/api/play/${state.playId}/reveal`, { body: { position: nextPending(state) } }));
+      sfx.bell();
+    } catch (e) {
+      setError((e as ApiError).message);
+    }
+  };
 
   return (
     <div className="mx-auto max-w-3xl px-3 pb-10">
-      <Scoreboard state={state} label={showLabel} />
+      {vs && waiting && <ChallengeIntro challenge={vs} state={state} onStart={start} />}
+      <Scoreboard state={state} label={showLabel} target={vs?.score} />
       <div className="relative -mx-3 aspect-[16/8] border-y-2 border-black bg-black sm:mx-0 sm:border-2">
         <ArenaCanvas state={scene} burst={burst} label={`${ms.venue}: your wrestler is ${ms.rank.toLowerCase()} with ${score} points`} />
         <div className="absolute top-2 left-2 bg-ink/85 px-2 py-1 font-pixel text-[0.625rem] uppercase text-gold">{ms.venue}</div>
@@ -124,7 +149,7 @@ export function GameClient({ mode, number }: { mode: Mode; number?: number }) {
       <MilestoneMeter score={score} />
 
       {results ? (
-        <Results results={results} />
+        <Results results={results} vs={vs} ownLink={!!challenge?.own} />
       ) : outcome ? (
         <OutcomePanel
           outcome={outcome}
@@ -172,29 +197,20 @@ export function GameClient({ mode, number }: { mode: Mode; number?: number }) {
         />
       ) : state.status === 'complete' ? (
         <p className="mt-8 text-center font-pixel text-sm text-cream-dim">Tallying the scorecards…</p>
-      ) : (
-        <Intro
-          state={state}
-          onStart={async () => {
-            try {
-              accept(await api<PlayStateDTO>(`/api/play/${state.playId}/reveal`, { body: { position: nextPending(state) } }));
-              sfx.bell();
-            } catch (e) {
-              setError((e as ApiError).message);
-            }
-          }}
-        />
+      ) : vs ? null : (
+        <Intro state={state} onStart={start} />
       )}
     </div>
   );
 }
 
-function Scoreboard({ state, label }: { state: PlayStateDTO; label: string }) {
+function Scoreboard({ state, label, target }: { state: PlayStateDTO; label: string; target?: number }) {
   return (
     <div className="flex items-center justify-between gap-3 pt-5 pb-3">
       <div>
         <p className="kicker">{label}</p>
         {state.show.title && <p className="font-display text-sm uppercase tracking-wider text-cream-dim">{state.show.title}</p>}
+        {target !== undefined && <p className="pixel-label mt-0.5 text-gold">Beat {target}</p>}
       </div>
       <ol className="flex gap-1" aria-label="Match card">
         {state.questions.map((q) => {
@@ -261,9 +277,53 @@ function Intro({ state, onStart }: { state: PlayStateDTO; onStart: () => void })
           onStart();
         }}
       >
-        <Icon name="play" size={20} /> {resumed ? 'Ring the bell' : 'Ring the bell'}
+        <Icon name="play" size={20} /> Ring the bell
       </button>
     </div>
+  );
+}
+
+/** The challenge landing: what to beat, on which card, and one button. Shown above the arena so it fits a phone screen. */
+function ChallengeIntro({ challenge: c, state, onStart }: { challenge: ChallengeProps; state: PlayStateDTO; onStart: () => void }) {
+  const [busy, setBusy] = useState(false);
+  const next = nextPending(state);
+  const replay = state.mode !== 'daily';
+  return (
+    <section className="slab mt-5 overflow-hidden text-center" aria-labelledby="ch-h">
+      <p className="kicker halftone-red bg-red px-4 py-2 text-cream">
+        {BRAND.name} #{padShowNumber(c.showNumber)} · You&rsquo;ve been challenged
+      </p>
+      <div className="px-4 pt-4 pb-5">
+        <h1 id="ch-h">
+          <span className="pixel-label block text-cream-dim">Your mate scored</span>
+          <span className="poster block text-6xl tabular-nums text-gold">
+            {c.score}
+            <span className="text-3xl text-cream-dim"> / {MAX_SCORE}</span>
+          </span>
+          <span className="block font-display text-lg font-bold uppercase tracking-wider text-cream">at {c.venue}</span>
+        </h1>
+        <p className="mx-auto mt-3 mb-4 max-w-md text-cream-dim">
+          {next > 0
+            ? `You're mid-show: match ${next + 1} of ${state.total} is next. The clock starts when the bell rings.`
+            : `Same ${state.total} wrestling questions, 25 seconds each. Rarer answers score more.`}
+        </p>
+        <button
+          className="btn btn-primary btn-xl"
+          disabled={busy}
+          onClick={() => {
+            setBusy(true);
+            onStart();
+          }}
+        >
+          <Icon name="play" size={20} /> Ring the bell
+        </button>
+        {replay && (
+          <p className="mt-4 text-xs text-muted">
+            Show #{padShowNumber(c.showNumber)} aired {formatShowDate(c.showDate, { weekday: 'short', day: 'numeric', month: 'short' })}. It&rsquo;s a replay, so today&rsquo;s show and your streak aren&rsquo;t touched.
+          </p>
+        )}
+      </div>
+    </section>
   );
 }
 
@@ -535,7 +595,87 @@ function ResultTiles({ input }: { input: ShareInput }) {
   );
 }
 
-function Results({ results: r }: { results: ResultsDTO }) {
+/** "Challenge a mate": share sheet on phones, copy the link elsewhere. "Link copied" only after a real copy. */
+function ChallengeButton({ playId, code, score, showNumber, label, xl = false }: { playId: string; code: string; score: number; showNumber: number; label: string; xl?: boolean }) {
+  const [status, setStatus] = useState<'idle' | 'busy' | 'copied' | 'failed'>('idle');
+  const [manual, setManual] = useState('');
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  return (
+    <div>
+      <button
+        className={`btn btn-primary ${xl ? 'btn-xl' : ''}`}
+        disabled={status === 'busy'}
+        onClick={async () => {
+          clearTimeout(timer.current);
+          setStatus('busy');
+          const text = challengeText(score, showNumber);
+          const r = await shareChallenge(playId, code, text);
+          if (r.outcome === 'copied') {
+            setStatus('copied');
+            timer.current = setTimeout(() => setStatus('idle'), 4000);
+          } else if (r.outcome === 'failed') {
+            setManual(`${text} ${r.url}`);
+            setStatus('failed');
+          } else setStatus('idle'); // shared, or the sheet was closed: nothing to say
+        }}
+      >
+        <Icon name="share" size={xl ? 20 : 16} /> {label}
+      </button>
+      <p role="status" className="mt-2 min-h-5 text-sm text-gold">
+        {status === 'copied' && (
+          <span className="inline-flex items-center gap-1.5">
+            <Icon name="check" size={14} /> Link copied. Paste it in the group chat.
+          </span>
+        )}
+      </p>
+      {status === 'failed' && (
+        <label className="mx-auto mt-1 block max-w-md text-left text-xs text-cream-dim">
+          Copying is blocked here. Select the link and copy it yourself:
+          <input readOnly value={manual} onFocus={(e) => e.currentTarget.select()} className="mt-1 w-full border-2 border-black bg-ink-3 px-2 py-1.5 text-sm text-cream" />
+        </label>
+      )}
+    </div>
+  );
+}
+
+function H2HSide({ who, score, winner }: { who: string; score: number; winner: boolean }) {
+  return (
+    <div className="min-w-0">
+      <div className="mb-1 flex h-9 items-end justify-center">{winner && <Belt tier="world-champion" size={56} label="Winner" />}</div>
+      <p className="pixel-label text-cream-dim">{who}</p>
+      <p className={`poster text-5xl tabular-nums sm:text-6xl ${winner ? 'text-gold' : 'text-cream'}`}>{score}</p>
+      <p className="font-display text-sm font-bold uppercase leading-tight tracking-wider text-cream-dim">{milestoneFor(score).venue}</p>
+    </div>
+  );
+}
+
+/** Both scores on the same card, the margin, and the way to pass it on. */
+function HeadToHead({ r, vs }: { r: ResultsDTO; vs: ChallengeProps }) {
+  const h = headToHead(r.score, vs.score);
+  return (
+    <div className="slab mb-5 overflow-hidden text-center" data-testid="head-to-head">
+      <div className={`${h.kind === 'loss' ? 'bg-ink-3' : 'halftone-red bg-red'} px-4 py-4`}>
+        <p className="kicker mb-1 text-cream">
+          {BRAND.name} #{padShowNumber(vs.showNumber)} · Head to head
+        </p>
+        <p className="poster text-5xl text-cream sm:text-6xl">{h.headline}</p>
+      </div>
+      <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 px-3 pt-4 pb-5">
+        <H2HSide who="You" score={r.score} winner={h.kind === 'win'} />
+        <span className="poster text-3xl text-red-hot">vs</span>
+        <H2HSide who="Your mate" score={vs.score} winner={h.kind === 'loss'} />
+      </div>
+      {r.challengeCode && r.show.number != null && (
+        <div className="border-t-2 border-black px-4 pt-5 pb-3">
+          <ChallengeButton playId={r.playId} code={r.challengeCode} score={r.score} showNumber={r.show.number} label="Challenge someone else" xl />
+        </div>
+      )}
+    </div>
+  );
+}
+
+function Results({ results: r, vs, ownLink }: { results: ResultsDTO; vs: ChallengeProps | null; ownLink: boolean }) {
   const m = milestoneFor(r.score);
   const [copied, setCopied] = useState(false);
   const [open, setOpen] = useState<number | null>(null);
@@ -543,9 +683,24 @@ function Results({ results: r }: { results: ResultsDTO }) {
   const input = shareInput(r);
   const text = shareText(input);
   const beltTier = perfect ? 'hall-of-famer' : (['jobber', 'undercard', 'midcarder', 'main-eventer', 'world-champion'] as const)[milestoneIndex(r.score)];
+  const section = useRef<HTMLElement>(null);
+  const actions = useRef<HTMLDivElement>(null);
+  // On a phone the arena pushes the result below the fold: bring the score and the main button into view.
+  const showVs = !!vs;
+  useEffect(() => {
+    const a = (showVs ? section.current?.querySelector('[data-testid="head-to-head"] button') : actions.current) as HTMLElement | null;
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (a && a.getBoundingClientRect().bottom > window.innerHeight) section.current?.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' });
+  }, [showVs]);
 
   return (
-    <section aria-labelledby="res-h" className="animate-rise">
+    <section ref={section} aria-labelledby="res-h" className="animate-rise scroll-mt-16">
+      {ownLink && (
+        <p className="slab mb-4 px-4 py-3 text-center text-sm text-cream-dim">
+          This is your own challenge link. Send it to a mate: they&rsquo;ll get this same card and see who won.
+        </p>
+      )}
+      {vs && <HeadToHead r={r} vs={vs} />}
       <div className="slab overflow-hidden text-center">
         <div className="halftone-red bg-red px-4 py-6">
           <p className="kicker mb-1 text-cream">{r.show.date ? formatShowDate(r.show.date) : 'Dark Match'}</p>
@@ -554,47 +709,46 @@ function Results({ results: r }: { results: ResultsDTO }) {
           </h2>
         </div>
         <div className="px-4 py-6">
-          <div className="mb-3 flex justify-center">
-            <Belt tier={beltTier} size={220} label={`${perfect ? 'Hall of Famer' : m.rank} championship belt`} />
-          </div>
           <p className="poster text-6xl tabular-nums text-gold">
             {r.score}
             <span className="text-3xl text-cream-dim"> / {MAX_SCORE}</span>
           </p>
-          {r.comparison && (
+          <p className="font-display text-lg font-bold uppercase tracking-wider text-cream">{m.venue}</p>
+          {r.comparison && r.comparison.percentile !== null && (
             <p className="mt-2 text-sm text-cream-dim">
-              {r.comparison.percentile !== null
-                ? `Better than ${r.comparison.percentile}% of ${r.comparison.players} players ${r.mode === 'daily' ? 'today' : 'who played it on the day'} · average ${r.comparison.average}`
-                : `${r.comparison.players} ${r.comparison.players === 1 ? 'player has' : 'players have'} finished ${r.mode === 'daily' ? 'today' : 'this show on the day'}. Comparisons appear once 50 have played.`}
+              Better than {r.comparison.percentile}% of {r.comparison.players} players {r.mode === 'daily' ? 'today' : 'who played it on the day'} · average {r.comparison.average}
             </p>
           )}
-          <div className="mt-5 flex flex-wrap justify-center gap-2">
-            {typeof navigator !== 'undefined' && 'share' in navigator && (
-              <button className="btn btn-primary" onClick={() => navigator.share({ text }).catch(() => {})}>
-                <Icon name="share" size={16} /> Share
-              </button>
+          <div ref={actions} className="mt-5">
+            {!vs && r.challengeCode && r.show.number != null && (
+              <ChallengeButton playId={r.playId} code={r.challengeCode} score={r.score} showNumber={r.show.number} label="Challenge a mate" xl />
             )}
-            <button
-              className="btn btn-cream"
-              onClick={async () => {
-                await navigator.clipboard.writeText(text);
-                setCopied(true);
-                setTimeout(() => setCopied(false), 2000);
-              }}
-            >
-              <Icon name={copied ? 'check' : 'copy'} size={16} /> {copied ? 'Copied' : 'Copy result'}
-            </button>
-            <button
-              className="btn btn-ghost"
-              onClick={() => {
-                const a = document.createElement('a');
-                a.href = drawShareImage(input).toDataURL('image/png');
-                a.download = `jobber-${r.show.number ?? 'dark-match'}.png`;
-                a.click();
-              }}
-            >
-              <Icon name="download" size={16} /> Image
-            </button>
+            <div className="mt-1 flex flex-wrap justify-center gap-2">
+              <button
+                className="btn btn-cream btn-sm"
+                onClick={async () => {
+                  if (!(await copyText(text))) return;
+                  setCopied(true);
+                  setTimeout(() => setCopied(false), 2000);
+                }}
+              >
+                <Icon name={copied ? 'check' : 'copy'} size={14} /> {copied ? 'Copied' : 'Copy result'}
+              </button>
+              <button
+                className="btn btn-ghost btn-sm"
+                onClick={() => {
+                  const a = document.createElement('a');
+                  a.href = drawShareImage(input).toDataURL('image/png');
+                  a.download = `jobber-${r.show.number ?? 'dark-match'}.png`;
+                  a.click();
+                }}
+              >
+                <Icon name="download" size={14} /> Image
+              </button>
+            </div>
+          </div>
+          <div className="mt-6 flex justify-center">
+            <Belt tier={beltTier} size={200} label={`${perfect ? 'Hall of Famer' : m.rank} championship belt`} />
           </div>
           <ResultTiles input={input} />
           {r.mode === 'daily' && (

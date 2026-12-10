@@ -17,7 +17,8 @@
     "db:gen": "python3 scripts/gen-migrations.py",
     "db:setup": "tsx scripts/db-setup.ts",
     "content:lineup": "tsx scripts/content/lineup.ts",
-    "demo:build": "tsx scripts/demo/build.ts"
+    "demo:build": "tsx scripts/demo/build.ts",
+    "stats:challenges": "tsx scripts/challenge-stats.ts"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.2",

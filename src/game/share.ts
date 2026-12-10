@@ -3,7 +3,8 @@
  * Shared by the site and the standalone demo, so it uses relative imports and no React.
  */
 import { TIER_ICONS, runs, type IconMap } from '../art/icons';
-import { MAX_SCORE, TIER_BY_KEY, milestoneFor, type TierKey } from './config';
+import { BRAND, MAX_SCORE, TIER_BY_KEY, milestoneFor, type TierKey } from './config';
+import { padShowNumber } from './time';
 
 /** One match on the card. Use tier 'botch' (0 points) when nothing landed. */
 export interface ShareMatch {
@@ -21,6 +22,31 @@ export interface ShareInput {
   url?: string;
   /** Challenge code so a friend can play the same seven questions. */
   code?: string;
+}
+
+/** A venue mid-sentence: "the Civic Arena", "Union Hall". */
+export function venueInSentence(venue: string): string {
+  return venue.startsWith('The ') ? `the ${venue.slice(4)}` : venue;
+}
+
+/** The invitation sent with a challenge link; the link itself is added by the share sheet or the copy. */
+export function challengeText(score: number, showNumber: number): string {
+  return `I scored ${score}/${MAX_SCORE} at ${venueInSentence(milestoneFor(score).venue)} on ${BRAND.name} #${padShowNumber(showNumber)}. Think you can beat me?`;
+}
+
+export interface HeadToHead {
+  kind: 'win' | 'loss' | 'draw';
+  margin: number;
+  headline: string;
+}
+
+/** The verdict for the player who took the challenge. */
+export function headToHead(mine: number, theirs: number): HeadToHead {
+  const pts = (n: number) => `${n} point${n === 1 ? '' : 's'}`;
+  const d = mine - theirs;
+  if (d > 0) return { kind: 'win', margin: d, headline: `You won by ${pts(d)}` };
+  if (d < 0) return { kind: 'loss', margin: -d, headline: `You were ${pts(-d)} short` };
+  return { kind: 'draw', margin: 0, headline: 'Time-limit draw' };
 }
 
 export function shareTitle(score: number): string {

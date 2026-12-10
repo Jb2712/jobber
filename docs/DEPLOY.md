@@ -71,6 +71,27 @@ E2E_BASE_URL=https://your-site.vercel.app npm run test:e2e
 This plays a full show (skipping every question) and checks the security headers and the Tape Library.
 The run is recorded as a real play, so run it against a preview or right after launch.
 
+The "Beat my score" test (`e2e/challenge.spec.ts`) plays as nine people in separate browsers, so it only runs
+against a local server with a fresh database:
+
+```
+export PGLITE_DIR=/tmp/jobber-e2e && rm -rf $PGLITE_DIR
+npm run db:setup && npm run build && DISABLE_RATE_LIMIT=true npx next start -p 3100
+E2E_BASE_URL=http://localhost:3100 npm run test:e2e        # in a second terminal
+```
+
+## Challenge links and their numbers
+
+"Challenge a mate" links look like `/c/7K3MQ9TZ` and point at one finished play, so the score in a link
+can't be edited. Migration `004_challenges` adds them and runs by itself on the next deploy. To see
+how they are doing:
+
+```
+DATABASE_URL='postgresql://…' npm run stats:challenges -- --days 7
+```
+
+`docs/ANALYTICS.md` explains every line and has SQL for deeper digging.
+
 ## If something goes wrong
 
 - **Build fails with "DATABASE_URL is not set":** add it in step 3, then redeploy.

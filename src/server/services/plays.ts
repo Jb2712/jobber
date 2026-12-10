@@ -28,6 +28,8 @@ import { didYouMeanIndex, matchIndexFor, type QuestionSnapshot } from './content
 import { didYouMean } from '../../game/didyoumean';
 import { createPracticeShow, ensureDailyShow, getShow, getShowByNumber, type ShowRow } from './schedule';
 import { evaluateAchievementsForPlay } from './achievements';
+import { acquisitionSource, ensureChallenge, getChallenge, recordAcquisition, sanitizeSource } from './challenges';
+import { logEvent } from './players';
 
 export type PlayMode = 'daily' | 'archive' | 'practice';
 export type QStatus = 'pending' | 'active' | 'correct' | 'skipped' | 'timeout';
@@ -51,6 +53,8 @@ interface PlayRow {
   score: number;
   started_at: Date | string;
   completed_at: Date | string | null;
+  /** The friend's challenge this play was started from, if any. */
+  challenge_code: string | null;
 }
 
 interface PQRow {
@@ -122,14 +126,16 @@ async function ownPlay(db: Db, playId: string, playerId: string, lock = false): 
   return p;
 }
 
-async function createPlay(db: Db, playerId: string, show: ShowRow, mode: PlayMode): Promise<string> {
+async function createPlay(db: Db, playerId: string, show: ShowRow, mode: PlayMode, challengeCode: string | null = null): Promise<string> {
   return db.tx(async (t) => {
     const existing = (await t.query<{ id: string }>(`select id from plays where player_id = $1 and show_id = $2`, [playerId, show.id])).rows[0];
     if (existing) return existing.id;
     const count = Number((await t.query<{ n: string }>(`select count(*)::text as n from show_questions where show_id = $1`, [show.id])).rows[0].n);
     if (!count) throw new PlayError('no-questions', 'This show has no questions yet', 409);
     const id = crypto.randomUUID();
-    await t.query(`insert into plays (id, player_id, show_id, mode) values ($1,$2,$3,$4) on conflict (player_id, show_id) do nothing`, [id, playerId, show.id, mode]);
+    await t.query(`insert into plays (id, player_id, show_id, mode, challenge_code) values ($1,$2,$3,$4,$5) on conflict (player_id, show_id) do nothing`, [
+      id, playerId, show.id, mode, challengeCode,
+    ]);
     const row = (await t.query<{ id: string }>(`select id from plays where player_id = $1 and show_id = $2`, [playerId, show.id])).rows[0];
     if (row.id === id) {
       for (let i = 0; i < count; i++) await t.query(`insert into play_questions (play_id, position) values ($1,$2)`, [id, i]);
@@ -138,8 +144,16 @@ async function createPlay(db: Db, playerId: string, show: ShowRow, mode: PlayMod
   });
 }
 
-/** Start (or resume) a play. Daily: today's show. Archive: a past show by number. Practice: a fresh Dark Match. */
-export async function startPlay(db: Db, playerId: string, opts: { mode: PlayMode; number?: number; theme?: string | null }): Promise<PlayStateDTO> {
+/**
+ * Start (or resume) a play. Daily: today's show. Archive: a past show by number (today's number plays
+ * as the daily). Practice: a fresh Dark Match. `challenge` is the code of a friend's challenge for that
+ * same show, and `src` the campaign tags the player arrived with; both are only used for attribution.
+ */
+export async function startPlay(
+  db: Db,
+  playerId: string,
+  opts: { mode: PlayMode; number?: number; theme?: string | null; challenge?: string | null; src?: unknown },
+): Promise<PlayStateDTO> {
   let show: ShowRow | null = null;
   let mode = opts.mode;
   if (mode === 'daily') {
@@ -157,8 +171,26 @@ export async function startPlay(db: Db, playerId: string, opts: { mode: PlayMode
       throw e;
     });
   }
-  const playId = await createPlay(db, playerId, show, mode);
+  const challenge = opts.challenge ? await getChallenge(db, opts.challenge) : null;
+  const forThisShow = challenge && challenge.showId === show.id ? challenge : null;
+  const own = forThisShow?.playerId === playerId;
+  const before = (await db.query<{ status: string }>(`select status from plays where player_id = $1 and show_id = $2`, [playerId, show.id])).rows[0];
+  await recordAcquisition(db, playerId, sanitizeSource(opts.src), forThisShow && !own ? forThisShow.code : null);
+  const playId = await createPlay(db, playerId, show, mode, forThisShow && !own ? forThisShow.code : null);
+  // A run already under way when the friend's link was opened finishes as that friend's challenge.
+  if (forThisShow && !own && before?.status === 'active')
+    await db.query(`update plays set challenge_code = $2 where id = $1 and challenge_code is null and status = 'active'`, [playId, forThisShow.code]);
+  if (forThisShow) {
+    const relation = own ? 'own' : !before ? 'new' : before.status === 'complete' ? 'already-played' : 'in-progress';
+    await logEvent(db, 'challenge_visit', playerId, { code: forThisShow.code, show: show.number, relation, source: await acquisitionSource(db, playerId) });
+  }
   return getPlayState(db, playId, playerId);
+}
+
+/** Shared fields for play events: show, mode, the friend's challenge (if any) and the original source. */
+async function playEventMeta(db: Db, play: PlayRow): Promise<Record<string, unknown>> {
+  const show = await getShow(db, play.show_id);
+  return { show: show?.number ?? null, mode: play.mode, challenge: play.challenge_code ?? null, source: await acquisitionSource(db, play.player_id) };
 }
 
 /** Resolve an expired active question as a timeout. Returns true if changed. */
@@ -184,6 +216,13 @@ async function maybeComplete(db: Db, play: PlayRow, total: number) {
     play.status = 'complete';
     play.score = score;
     await evaluateAchievementsForPlay(db, play.player_id, play.id).catch((e) => console.error('[achievements]', e));
+    // Logged only here, at the one-time switch to complete, so refreshing a result never counts again.
+    const meta = await playEventMeta(db, play);
+    await logEvent(db, 'show_complete', play.player_id, { ...meta, score });
+    if (play.challenge_code) {
+      const theirs = (await db.query<{ score: number }>(`select p.score from challenges c join plays p on p.id = c.play_id where c.code = $1`, [play.challenge_code])).rows[0];
+      await logEvent(db, 'challenge_complete', play.player_id, { ...meta, code: play.challenge_code, score, challenger_score: theirs?.score ?? null });
+    }
   }
 }
 
@@ -282,6 +321,7 @@ export async function revealQuestion(db: Db, playId: string, playerId: string, p
       [playId, position, new Date(now), new Date(clock), new Date(deadline)],
     );
     await t.query(`update plays set position = $2 where id = $1`, [playId, position]);
+    if (position === 0) await logEvent(t, 'show_start', playerId, await playEventMeta(t, play));
   });
   return getPlayState(db, playId, playerId);
 }
@@ -447,6 +487,8 @@ export interface ResultsDTO {
   completedAt: string;
   questions: ResultsQuestionDTO[];
   comparison: { players: number; percentile: number | null; average: number | null } | null;
+  /** Code for this result's "Beat my score" link (daily shows only). */
+  challengeCode: string | null;
 }
 
 export async function getResults(db: Db, playId: string, playerId: string): Promise<ResultsDTO> {
@@ -524,6 +566,8 @@ export async function getResults(db: Db, playId: string, playerId: string): Prom
     completedAt: iso(play.completed_at),
     questions,
     comparison,
+    // Minted with the results so the share URL is ready inside the click (navigator.share needs a user gesture).
+    challengeCode: show.kind === 'daily' && show.number != null ? await ensureChallenge(db, play.id) : null,
   };
 }
 

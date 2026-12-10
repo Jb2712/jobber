@@ -13,8 +13,8 @@ const config: NextConfig = {
   reactStrictMode: true,
   serverExternalPackages: ['@electric-sql/pglite', '@napi-rs/canvas', 'pg'],
   outputFileTracingIncludes: {
-    // content files are read at runtime by the auto-seeder and admin import
-    '/**': ['./content/**/*'],
+    // content files are read at runtime by the auto-seeder and admin import; fonts by the link-preview images
+    '/**': ['./content/**/*', './assets/og/**/*'],
   },
   async headers() {
     return [

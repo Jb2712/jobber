@@ -66,7 +66,17 @@ const PAGES: Record<string, Page> = {
           <li>Your random player ID, a generated ring name, and your answers and scores.</li>
           <li>Short-lived request logs (IP address) used only for rate limiting and abuse prevention.</li>
           <li>Your sound preference, stored in your own browser.</li>
+          <li>
+            Simple usage counts kept in our own database: when you start or finish a show, and when you share, open or finish a challenge link. These hold your random player ID, the show number and scores, never your
+            answers.
+          </li>
+          <li>
+            Where you first came from: campaign tags in the link (the <code>utm_</code> ones), the name of the site that sent you, or the friend&rsquo;s challenge you opened. Held in your browser for that tab until you
+            start a show, then stored once with your player ID.
+          </li>
         </ul>
+        <h2>Challenge links</h2>
+        <p>A &ldquo;Challenge a mate&rdquo; link shows whoever opens it your score, venue and show number for that show. It never shows your answers.</p>
         <p>We do not sell data, run advertising trackers, or use third-party analytics.</p>
         <p>To delete your data, clear the cookie for this site; your guest record is then no longer linked to you.</p>
       </>
