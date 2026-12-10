@@ -8,7 +8,7 @@ import { shareText, drawShareCard, type ShareInput } from '@/game/share';
 import { Countdown } from '@/components/site/Countdown';
 import { api, ApiError } from '@/lib/api';
 import { sfx } from '@/lib/sound';
-import { BRAND, MILESTONES, MAX_SCORE, QUESTIONS_PER_SHOW, TIER_BY_KEY, milestoneFor, milestoneIndex, stageProgress, type TierKey } from '@/game/config';
+import { BRAND, DEADLINE_GRACE_MS, MILESTONES, MAX_SCORE, QUESTIONS_PER_SHOW, TIER_BY_KEY, milestoneFor, milestoneIndex, stageProgress, type TierKey } from '@/game/config';
 import { padShowNumber, formatShowDate } from '@/game/time';
 import type { PlayStateDTO, ResultsDTO, SubmitResult } from '@/server/services/plays';
 
@@ -162,7 +162,12 @@ export function GameClient({ mode, number }: { mode: Mode; number?: number }) {
           }}
           onExpire={async () => {
             const s = await api<PlayStateDTO>(`/api/play/${state.playId}/state`);
-            if (!s.current || s.current.status !== 'active') resolve(state.score, s, cur.position, 'timeout');
+            const q = s.questions.find((x) => x.position === cur.position);
+            if (!q || q.status === 'active' || q.status === 'pending') return false;
+            // An answer sent just before the buzzer may have landed first.
+            if (q.status === 'correct') resolve(state.score, s, cur.position, 'correct', { tier: q.tier, points: q.points, answer: q.answer ?? undefined });
+            else resolve(state.score, s, cur.position, q.status === 'skipped' ? 'skipped' : 'timeout');
+            return true;
           }}
         />
       ) : state.status === 'complete' ? (
@@ -273,7 +278,8 @@ function QuestionPanel({
   offset: number;
   onSubmit: (a: string) => Promise<SubmitResult>;
   onSkip: () => Promise<void>;
-  onExpire: () => Promise<void>;
+  /** Asks the server whether the question has closed; true once it is resolved. */
+  onExpire: () => Promise<boolean>;
 }) {
   const cur = state.current!;
   const [value, setValue] = useState('');
@@ -282,6 +288,8 @@ function QuestionPanel({
   const [now, setNow] = useState(() => Date.now() + offset);
   const inputRef = useRef<HTMLInputElement>(null);
   const expired = useRef(false);
+  const alive = useRef(true);
+  const [stuck, setStuck] = useState(false);
   const start = new Date(cur.clockStartsAt).getTime();
   const end = new Date(cur.deadlineAt).getTime();
   const total = end - start;
@@ -298,16 +306,34 @@ function QuestionPanel({
   }, [offset]);
 
   useEffect(() => {
+    alive.current = true;
+    return () => {
+      alive.current = false;
+    };
+  }, []);
+
+  /** Keep asking until the server closes the question; offer a button if it never answers. */
+  const settle = useCallback(async () => {
+    setStuck(false);
+    for (let i = 0; alive.current && i < 10; i++) {
+      if (await onExpire().catch(() => false)) return;
+      await new Promise((r) => setTimeout(r, 1000));
+    }
+    if (alive.current) setStuck(true);
+  }, [onExpire]);
+
+  useEffect(() => {
     if (secs !== lastSec.current) {
       lastSec.current = secs;
       if (urgent && secs > 0) sfx.tick(secs);
     }
     if (left <= 0 && !expired.current) {
       expired.current = true;
-      // small grace so a just-sent answer can land first
-      setTimeout(() => void onExpire(), 900);
+      // The server still accepts an answer sent up to DEADLINE_GRACE_MS after the buzzer,
+      // so ask once that has passed (settle keeps asking if the clocks disagree).
+      setTimeout(() => void settle(), DEADLINE_GRACE_MS + 400);
     }
-  }, [secs, urgent, left, onExpire]);
+  }, [secs, urgent, left, settle]);
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -394,6 +420,14 @@ function QuestionPanel({
           <Icon name="skip" size={14} /> Skip
         </button>
       </div>
+      {stuck && (
+        <div className="mt-4 text-center" role="alert">
+          <p className="mb-2 text-sm text-cream-dim">Couldn&apos;t reach the ref. Check your connection.</p>
+          <button className="btn btn-primary" onClick={() => void settle()}>
+            Try again
+          </button>
+        </div>
+      )}
     </section>
   );
 }
