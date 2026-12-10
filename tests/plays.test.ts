@@ -196,6 +196,22 @@ describe('archive and practice', () => {
     }
   });
 
+  it('numbers the first show #000 and serves it from the Tape Library once it has aired', async () => {
+    const saved = process.env.NEXT_PUBLIC_LAUNCH_DATE;
+    process.env.NEXT_PUBLIC_LAUNCH_DATE = todayKey(); // #000 yesterday, #001 today
+    try {
+      await fillSchedule(db, addDays(todayKey(), -3), 4);
+      const nums = (await db.query<{ number: number }>(`select number from shows where kind = 'daily' order by number`)).rows.map((r) => r.number);
+      expect(nums).toEqual([0, 1]);
+      const p = await newPlayer(db);
+      const s = await startPlay(db, p.id, { mode: 'archive', number: 0 });
+      expect(s.show.number).toBe(0);
+    } finally {
+      if (saved === undefined) delete process.env.NEXT_PUBLIC_LAUNCH_DATE;
+      else process.env.NEXT_PUBLIC_LAUNCH_DATE = saved;
+    }
+  });
+
   it('Dark Matches never draw unaired daily questions', async () => {
     await fillSchedule(db, todayKey(), 2); // today + tomorrow are unaired/live
     const live = new Set((await db.query<{ question_id: string }>(`select question_id from daily_question_usage`)).rows.map((r) => r.question_id));

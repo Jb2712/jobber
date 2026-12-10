@@ -6,27 +6,29 @@
  *
  * Rules: dates already in the lineup are never changed (people may have played them);
  * no question appears in two daily shows; each show follows the site's curation rules
- * (easy opener, rising difficulty, no repeated category, no shared source), and a source
- * page used yesterday is avoided today when there is enough content, and tag-team questions
- * run at most once every four days.
- * The demo's first show (2026-12-08) is locked to the questions it was already dealt.
+ * (easy opener, rising difficulty, no repeated category, no shared source), a source page
+ * used the day before or after is avoided when there is enough content, and tag-team
+ * questions run at most once every four days. Questions listed in `held` (already seen in
+ * testing) are only used once nothing else can fill a show.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadAllQuestions } from '../../src/content/load';
 import { curate } from '../../src/server/services/schedule';
-import { dealShow, SHOW_EPOCH } from '../../src/game/challenge';
+import { firstShowDate, padShowNumber, showNumberForDate } from '../../src/game/time';
 import { CATEGORIES, type CategoryKey } from '../../src/game/config';
 
 export interface Lineup {
   note: string;
+  /** Questions seen in testing: scheduled only after every other question has aired. */
+  held?: string[];
   shows: { date: string; questions: string[] }[];
 }
 
 const FILE = path.join(process.cwd(), 'content', 'lineup.json');
 const days = Number(process.argv[2] ?? 8);
 const dayKey = (ms: number) => new Date(ms).toISOString().slice(0, 10);
-const from = process.argv[3] ?? dayKey(SHOW_EPOCH);
+const from = process.argv[3] ?? firstShowDate();
 
 const questions = loadAllQuestions().filter((q) => q.status === 'verified');
 const byId = new Map(questions.map((q) => [q.id, q]));
@@ -37,32 +39,30 @@ const lineup: Lineup = fs.existsSync(FILE)
 const used = new Set(lineup.shows.flatMap((s) => s.questions));
 for (const s of lineup.shows) for (const id of s.questions) if (!byId.has(id)) throw new Error(`${s.date}: ${id} is not a verified question`);
 
-// Lock the demo's first show to what it already dealt.
-const first = dayKey(SHOW_EPOCH);
-if (!lineup.shows.some((s) => s.date === first)) {
-  const dealt = dealShow(questions, 'daily', 1).map((q) => q.id);
-  lineup.shows.push({ date: first, questions: dealt });
-  dealt.forEach((id) => used.add(id));
-}
+const held = new Set(lineup.held ?? []);
 
 const source = (id: string) => byId.get(id)?.sources?.[0]?.url ?? '';
 let added = 0;
 for (let i = 0; i < days; i++) {
   const date = dayKey(Date.parse(`${from}T00:00:00Z`) + i * 86_400_000);
   if (lineup.shows.some((s) => s.date === date)) continue;
-  const prev = lineup.shows.find((s) => s.date === dayKey(Date.parse(`${date}T00:00:00Z`) - 86_400_000));
-  const yesterday = new Set((prev?.questions ?? []).map(source));
-  const all = questions
+  const near = (k: number) => lineup.shows.find((x) => x.date === dayKey(Date.parse(`${date}T00:00:00Z`) + k * 86_400_000))?.questions ?? [];
+  const neighbours = new Set([...near(-1), ...near(1)].map(source));
+  const unused = questions
     .filter((q) => !used.has(q.id))
     .map((q) => ({ id: q.id, category: q.category, difficulty: q.difficulty, themes: q.themes ?? [], source: q.sources?.[0]?.url ?? '' }));
-  // Tag teams are kept occasional: none if one ran in the previous three shows.
-  const recent = [1, 2, 3].flatMap((k) => lineup.shows.find((x) => x.date === dayKey(Date.parse(`${date}T00:00:00Z`) - k * 86_400_000))?.questions ?? []);
-  const tagRecently = recent.some((id) => byId.get(id)?.category === 'tag-teams');
-  const fresh = all.filter((c) => !yesterday.has(c.source) && !(tagRecently && c.category === 'tag-teams'));
-  let pick = curate(fresh, `daily:${date}`);
-  if (pick.length < 7 || new Set(pick.map((c) => c.category)).size < 7) pick = curate(all, `daily:${date}`);
+  // Tag teams are kept occasional: none if one runs within three shows either side.
+  const tagNearby = [-3, -2, -1, 1, 2, 3].flatMap(near).some((id) => byId.get(id)?.category === 'tag-teams');
+  const ok = (p: { category: string }[]) => p.length === 7 && new Set(p.map((c) => c.category)).size === 7;
+  let pick: ReturnType<typeof curate> = [];
+  for (const all of [unused.filter((c) => !held.has(c.id)), unused]) {
+    const fresh = all.filter((c) => !neighbours.has(c.source) && !(tagNearby && c.category === 'tag-teams'));
+    pick = curate(fresh, `daily:${date}`);
+    if (!ok(pick)) pick = curate(all, `daily:${date}`);
+    if (pick.length === 7) break;
+  }
   if (pick.length < 7) {
-    console.error(`Stopped at ${date}: only ${all.length} unused verified questions left.`);
+    console.error(`Stopped at ${date}: only ${unused.length} unused verified questions left.`);
     break;
   }
   lineup.shows.push({ date, questions: pick.map((c) => c.id) });
@@ -76,12 +76,11 @@ fs.writeFileSync(FILE, JSON.stringify(lineup, null, 1) + '\n');
 const md = [
   '# Daily show lineup (spoilers)',
   '',
-  'Generated by `scripts/content/lineup.ts`. Show numbers follow the demo, where show #1 is 8 December 2026.',
+  'Generated by `scripts/content/lineup.ts`. Show #000 is the preview the day before launch.',
   '',
   ...lineup.shows.flatMap((s) => {
-    const n = Math.round((Date.parse(`${s.date}T00:00:00Z`) - SHOW_EPOCH) / 86_400_000) + 1;
     return [
-      `## Show #${String(n).padStart(3, '0')}: ${s.date}`,
+      `## Show #${padShowNumber(showNumberForDate(s.date))}: ${s.date}${s.questions.some((id) => held.has(id)) ? ' (includes questions seen in testing)' : ''}`,
       '',
       ...s.questions.map((id, i) => {
         const q = byId.get(id)!;

@@ -3,16 +3,16 @@
  * pools (daily vs practice) and schedule daily shows.
  */
 import type { Db } from '../db/client';
-import { loadAllQuestions, loadDistractors, loadLineup } from '../../content/load';
+import { loadAllQuestions, loadDistractors, loadHeldQuestions, loadLineup } from '../../content/load';
 import { loadPopularity } from '../../content/rarity';
 import type { ContentQuestion } from '../../content/schema';
 import { THEMES } from '../../game/config';
-import { launchDate, todayKey, addDays, daysBetween } from '../../game/time';
+import { firstShowDate, todayKey, addDays, daysBetween } from '../../game/time';
 import { importDistractors, importQuestions } from './content';
 import { fillSchedule, seededRandom } from './schedule';
 
 /** Choose which verified questions are reserved for practice (Dark Matches) rather than daily shows.
- *  Questions in the planned lineup always stay in the daily pool. */
+ *  Questions in the planned lineup (or held back for later daily shows) always stay in the daily pool. */
 export function assignPools(questions: ContentQuestion[], dailyDays = 30, planned: Set<string> = new Set()): Map<string, 'daily' | 'practice'> {
   const all = questions.filter((q) => q.status === 'verified');
   const verified = all.filter((q) => !planned.has(q.id));
@@ -39,7 +39,7 @@ export function assignPools(questions: ContentQuestion[], dailyDays = 30, planne
 
 export async function seedContent(db: Db, log: (m: string) => void = () => {}) {
   const questions = loadAllQuestions();
-  const pools = assignPools(questions, 30, new Set(Object.values(loadLineup()).flat()));
+  const pools = assignPools(questions, 30, new Set([...Object.values(loadLineup()).flat(), ...loadHeldQuestions()]));
   const res = await importQuestions(db, questions, loadPopularity(), { poolFor: (q) => pools.get(q.id) ?? 'daily' });
   await importDistractors(db, loadDistractors());
   log(`imported ${res.upserted} questions, ${res.answers} answers`);
@@ -47,7 +47,7 @@ export async function seedContent(db: Db, log: (m: string) => void = () => {}) {
 }
 
 export async function seedSchedule(db: Db, opts: { days?: number; from?: string } = {}, log: (m: string) => void = () => {}) {
-  const from = opts.from ?? launchDate();
+  const from = opts.from ?? firstShowDate();
   const days = opts.days ?? Math.max(30, daysBetween(from, addDays(todayKey(), 14)) + 1);
   const r = await fillSchedule(db, from, days);
   log(`scheduled ${r.created.length} daily shows${r.failed ? ` (stopped: ${r.failed})` : ''}`);

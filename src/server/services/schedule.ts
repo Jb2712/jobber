@@ -7,9 +7,9 @@
 import type { Db } from '../db/client';
 import { QUESTIONS_PER_SHOW } from '../../game/config';
 import { specialForDate, specialByKey } from '../../game/specials';
-import { addDays, dateForShowNumber, showNumberForDate, todayKey } from '../../game/time';
+import { addDays, dateForShowNumber, FIRST_SHOW_NUMBER, showNumberForDate, todayKey } from '../../game/time';
 import { snapshotQuestion, dateStr } from './content';
-import { loadLineup } from '../../content/load';
+import { loadHeldQuestions, loadLineup } from '../../content/load';
 
 interface Candidate {
   id: string;
@@ -131,7 +131,10 @@ export async function createDailyShow(
     }
     if (!ids) {
       const cands = await candidates(t, 'daily', `and not exists (select 1 from daily_question_usage u where u.question_id = q.id)`);
-      ids = curate(cands, `daily:${dateKey}`, special?.prefer ?? []).map((c) => c.id);
+      // Questions seen in testing wait until the rest have aired.
+      const held = loadHeldQuestions();
+      const fresh = curate(cands.filter((c) => !held.has(c.id)), `daily:${dateKey}`, special?.prefer ?? []);
+      ids = (fresh.length === QUESTIONS_PER_SHOW ? fresh : curate(cands, `daily:${dateKey}`, special?.prefer ?? [])).map((c) => c.id);
     }
     if (ids.length !== QUESTIONS_PER_SHOW) throw new Error(`not enough unused verified questions to build a show for ${dateKey} (${ids.length}/${QUESTIONS_PER_SHOW})`);
     const used = await t.query<{ question_id: string }>(`select question_id from daily_question_usage where question_id = any($1::text[])`, [ids]);
@@ -180,7 +183,7 @@ export async function fillSchedule(db: Db, from: string, days: number, createdBy
   const created: string[] = [];
   for (let i = 0; i < days; i++) {
     const d = addDays(from, i);
-    if (showNumberForDate(d) < 1) continue;
+    if (showNumberForDate(d) < FIRST_SHOW_NUMBER) continue;
     if (await getShowByDate(db, d)) continue;
     try {
       await createDailyShow(db, d, { createdBy });

@@ -7,12 +7,12 @@
  * The checksum lets a friend's page tell whether it dealt the same seven questions.
  */
 import { TIERS, type TierKey } from './config';
-import { RESET_HOUR_UTC } from './time';
+import { DEFAULT_LAUNCH_DATE, RESET_HOUR_UTC } from './time';
 
 export type ShowKind = 'daily' | 'dark';
 
-/** Show #1 starts at 06:00 GMT on 8 December 2026, and a new show starts every day at 06:00 GMT. */
-export const SHOW_EPOCH = Date.UTC(2026, 11, 8, RESET_HOUR_UTC);
+/** Show #001 starts at 06:00 GMT on launch day (#000 the day before), and a new show starts every day at 06:00 GMT. */
+export const SHOW_EPOCH = Date.parse(`${DEFAULT_LAUNCH_DATE}T00:00:00Z`) + RESET_HOUR_UTC * 3_600_000;
 const DAY = 86_400_000;
 
 export function showNumber(now = Date.now()): number {
@@ -121,6 +121,5 @@ export function decodeChallenge(input: string): Challenge | null {
   const n = Number(v & BigInt(MAX_N - 1));
   v >>= 20n;
   if (v > 1n) return null;
-  if (n < 1) return null;
   return { kind: v === 1n ? 'dark' : 'daily', n, tiers, check };
 }

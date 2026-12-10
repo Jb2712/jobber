@@ -53,10 +53,14 @@ Once that's done, anyone with the link can play. Search engines are kept out unt
 
 ## Launching on a different date
 
-Show numbers count from `NEXT_PUBLIC_LAUNCH_DATE`, which defaults to 2026-12-08, the demo's show #1. That
-way the demo and the site share show numbers and the same lineup. To start at #001 on a later day, set
-`NEXT_PUBLIC_LAUNCH_DATE` to that date and re-plan the lineup from it **before** the first deploy.
-Otherwise the setup builds past shows back to 8 December and uses up questions on them.
+Show #001 airs on `NEXT_PUBLIC_LAUNCH_DATE`, which defaults to 2026-12-10, and a preview, show #000, airs
+the day before. To launch on a later day, set `NEXT_PUBLIC_LAUNCH_DATE` to that date and re-plan the lineup
+from it (`npx tsx scripts/content/lineup.ts <days> <first-show-date>`) **before** the first deploy.
+Otherwise the setup builds shows back to the old date and uses up questions on them.
+
+The first deploy after 9 December 2026 ran a one-time reset (migration `002_relaunch_reset`) that removed
+the test shows and plays. The questions those tests used are listed under `held` in `content/lineup.json`
+and are only scheduled after every other question has aired.
 
 ## Checking a deployment
 

@@ -145,7 +145,7 @@ export async function startPlay(db: Db, playerId: string, opts: { mode: PlayMode
     show = await ensureDailyShow(db, todayKey());
     if (!show) throw new PlayError('no-show', "Today's show isn't ready yet", 503);
   } else if (mode === 'archive') {
-    if (!opts.number || !Number.isInteger(opts.number)) throw new PlayError('bad-request', 'Missing show number');
+    if (opts.number == null || !Number.isInteger(opts.number) || opts.number < 0) throw new PlayError('bad-request', 'Missing show number');
     show = await getShowByNumber(db, opts.number);
     const today = todayKey();
     if (!show || !show.show_date || show.show_date > today) throw new PlayError('not-found', 'That tape is not in the library', 404);

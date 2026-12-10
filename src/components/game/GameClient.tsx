@@ -112,7 +112,7 @@ export function GameClient({ mode, number }: { mode: Mode; number?: number }) {
   if (!state) return <p className="mt-16 text-center font-pixel text-sm text-cream-dim">Setting up the ring…</p>;
 
   const cur = state.current && state.current.status === 'active' ? state.current : null;
-  const showLabel = state.show.number ? `${BRAND.name} #${padShowNumber(state.show.number)}` : 'Dark Match';
+  const showLabel = state.show.number != null ? `${BRAND.name} #${padShowNumber(state.show.number)}` : 'Dark Match';
 
   return (
     <div className="mx-auto max-w-3xl px-3 pb-10">
@@ -434,7 +434,7 @@ function OutcomePanel({ outcome, last, onNext }: { outcome: NonNullable<Outcome>
 }
 
 function shareInput(r: ResultsDTO): ShareInput {
-  const number = r.show.number ? padShowNumber(r.show.number) : null;
+  const number = r.show.number != null ? padShowNumber(r.show.number) : null;
   return {
     head: number ? `${BRAND.name} #${number}` : `${BRAND.name} Dark Match`,
     label: number ? `Show #${number}` : 'Dark Match',

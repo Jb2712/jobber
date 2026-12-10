@@ -42,6 +42,8 @@ describe('challenge codes', () => {
     expect(decodeChallenge(code)).toEqual({ kind: 'dark', n: 987654, tiers, check });
     expect(decodeChallenge(code.toLowerCase().replace('-', ' '))).toEqual({ kind: 'dark', n: 987654, tiers, check });
     expect(decodeChallenge(encodeChallenge({ kind: 'daily', n: 3, tiers, check: 0 }))?.kind).toBe('daily');
+    // The preview show is #000.
+    expect(decodeChallenge(encodeChallenge({ kind: 'daily', n: 0, tiers, check: 0 }))?.n).toBe(0);
   });
 
   it('rejects junk', () => {

@@ -58,3 +58,10 @@ export function loadLineup(): Record<string, string[]> {
   const raw = JSON.parse(fs.readFileSync(file, 'utf8')) as { shows: { date: string; questions: string[] }[] };
   return Object.fromEntries(raw.shows.map((s) => [s.date, s.questions]));
 }
+
+/** Questions seen in testing (lineup.json `held`): kept for daily shows, but dealt only when nothing else fits. */
+export function loadHeldQuestions(): Set<string> {
+  const file = path.join(CONTENT_DIR, 'lineup.json');
+  if (!fs.existsSync(file)) return new Set();
+  return new Set((JSON.parse(fs.readFileSync(file, 'utf8')) as { held?: string[] }).held ?? []);
+}
