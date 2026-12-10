@@ -18,7 +18,8 @@
     "db:setup": "tsx scripts/db-setup.ts",
     "content:lineup": "tsx scripts/content/lineup.ts",
     "demo:build": "tsx scripts/demo/build.ts",
-    "stats:challenges": "tsx scripts/challenge-stats.ts"
+    "stats:challenges": "tsx scripts/challenge-stats.ts",
+    "ads:build": "tsx scripts/ads/build.tsx"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.2",
