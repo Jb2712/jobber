@@ -1,13 +1,5 @@
 import { WORDMARK, MONOGRAM } from '@/art/wordmark-paths';
-
-const SKEW = -11;
-const T = Math.tan((SKEW * Math.PI) / 180);
-const DEPTH = 7;
-
-interface Shape {
-  d: string;
-  bbox: { x1: number; y1: number; x2: number; y2: number };
-}
+import { DEPTH, SKEW, monogramFrame, viewBoxFor, type Shape } from '@/art/lettering';
 
 /** Builds the layered poster lettering: outer outline → red block extrusion → cream face with charcoal keyline. */
 function Lettering({ shape, face = 'var(--cream, #F3EBDD)', extrude = 'var(--red, #B52B38)', ink = 'var(--ink, #14141A)', depth = DEPTH }: { shape: Shape; face?: string; extrude?: string; ink?: string; depth?: number }) {
@@ -28,15 +20,6 @@ function Lettering({ shape, face = 'var(--cream, #F3EBDD)', extrude = 'var(--red
       <path d={shape.d} fill={face} stroke={ink} strokeWidth={3.2} strokeLinejoin="round" paintOrder="stroke" />
     </g>
   );
-}
-
-function viewBoxFor(shape: Shape, depth = DEPTH, pad = 6) {
-  const { x1, y1, x2, y2 } = shape.bbox;
-  const minX = x1 + T * y2 - pad;
-  const maxX = x2 + T * y1 + depth * 0.9 + pad;
-  const minY = y1 - pad;
-  const maxY = y2 + depth + pad;
-  return { minX, minY, w: maxX - minX, h: maxY - minY };
 }
 
 export function Wordmark({ className, title = 'JOBBER', tagline = false }: { className?: string; title?: string; tagline?: boolean }) {
@@ -78,17 +61,14 @@ export function Wordmark({ className, title = 'JOBBER', tagline = false }: { cla
 
 /** Square "J" mark: favicon, app icon, profile picture. */
 export function Monogram({ className, background = true, title = 'JOBBER' }: { className?: string; background?: boolean; title?: string }) {
-  const vb = viewBoxFor(MONOGRAM);
-  const size = Math.max(vb.w, vb.h) + 18;
-  const cx = vb.minX + vb.w / 2;
-  const cy = vb.minY + vb.h / 2;
+  const { x, y, size } = monogramFrame();
   return (
-    <svg className={className} viewBox={`${cx - size / 2} ${cy - size / 2} ${size} ${size}`} role="img" aria-label={title} xmlns="http://www.w3.org/2000/svg">
+    <svg className={className} viewBox={`${x} ${y} ${size} ${size}`} role="img" aria-label={title} xmlns="http://www.w3.org/2000/svg">
       <title>{title}</title>
       {background && (
         <>
-          <rect x={cx - size / 2} y={cy - size / 2} width={size} height={size} fill="var(--ink, #14141A)" />
-          <rect x={cx - size / 2} y={cy + size / 2 - size * 0.12} width={size} height={size * 0.12} fill="var(--red, #B52B38)" />
+          <rect x={x} y={y} width={size} height={size} fill="var(--ink, #14141A)" />
+          <rect x={x} y={y + size - size * 0.12} width={size} height={size * 0.12} fill="var(--red, #B52B38)" />
         </>
       )}
       <Lettering shape={MONOGRAM} />
