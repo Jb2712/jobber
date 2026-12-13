@@ -444,7 +444,7 @@
   ],
   "difficulty": 3,
   "cutoff": "1996-12-31",
-  "status": "verified",
+  "status": "retired",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/List_of_WWE_video_games",
@@ -537,7 +537,7 @@
   ],
   "difficulty": 3,
   "cutoff": "2001-12-31",
-  "status": "verified",
+  "status": "retired",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/List_of_WWE_video_games",

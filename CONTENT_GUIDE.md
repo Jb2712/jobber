@@ -11,6 +11,8 @@ Applies to editors using the admin panel and to anyone adding JSON content.
 * **At least one 100-point answer.** If every answer is famous (e.g. the four members of Evolution), the question can't reward deep knowledge. Pools should have **8+ answers**, ideally 15+.
 * **Not all championships.** A show mixes categories (see §6). Title-holder questions are the backbone, but cap them at two per show.
 * **Spoiler-free text.** The question must not contain an answer.
+* **Video games from the PS2/DS era onward.** Video game questions only cover games for the PlayStation 2, Nintendo DS and later systems. No NES, SNES, N64, PlayStation 1 or older games, so a series question starts at its first PS2-era game.
+* **No Hall of Fame class questions.** Players found them too hard; the old ones are retired.
 
 Wording pattern:
 

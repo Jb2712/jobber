@@ -390,9 +390,9 @@
  },
  {
   "id": "smackdown-vs-raw-games",
-  "text": "Name a game in THQ's WWF/WWE SmackDown! video game series.",
-  "scope": "Main-series SmackDown!/SmackDown vs. Raw games, 2000–2011 (before the WWE '12 rebrand).",
-  "explanation": "The series began with WWF SmackDown! on the PlayStation in 2000 and ran as SmackDown vs. Raw from 2004 until SmackDown vs. Raw 2011.",
+  "text": "Name a WWF/WWE SmackDown! or SmackDown vs. Raw game made for the PlayStation 2 or later consoles.",
+  "scope": "Main-series games from 2001 to 2011, from the first one on PlayStation 2 to SmackDown vs. Raw 2011. The two PlayStation 1 games don't count.",
+  "explanation": "The series moved to the PlayStation 2 with SmackDown! Just Bring It in 2001 and ran as SmackDown vs. Raw from 2004 until SmackDown vs. Raw 2011.",
   "category": "video-games",
   "themes": [
    "video-games",
@@ -405,38 +405,20 @@
    {
     "url": "https://en.wikipedia.org/wiki/WWE_SmackDown_vs._Raw",
     "title": "WWE SmackDown vs. Raw (Wikipedia)",
-    "accessed": "2026-12-08"
+    "accessed": "2026-12-13"
    },
    {
     "url": "https://en.wikipedia.org/wiki/List_of_WWE_video_games",
     "title": "List of WWE video games (Wikipedia)",
-    "accessed": "2026-12-08"
+    "accessed": "2026-12-13"
    }
   ],
   "verification": {
    "method": "Every answer matched in the cited list page (automated check) and editor review",
-   "date": "2026-12-08",
+   "date": "2026-12-13",
    "by": "content-team"
   },
   "answers": [
-   {
-    "name": "WWF SmackDown!",
-    "aliases": [
-     "SmackDown 1",
-     "WWF SmackDown"
-    ],
-    "wiki": "WWF SmackDown!",
-    "est": "undercard"
-   },
-   {
-    "name": "SmackDown! 2: Know Your Role",
-    "aliases": [
-     "Know Your Role",
-     "SmackDown 2"
-    ],
-    "wiki": "WWF SmackDown! 2: Know Your Role",
-    "est": "undercard"
-   },
    {
     "name": "SmackDown! Just Bring It",
     "aliases": [
