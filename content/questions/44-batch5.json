@@ -658,7 +658,7 @@
   "themes": [],
   "difficulty": 4,
   "cutoff": "2012-12-31",
-  "status": "verified",
+  "status": "retired",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2012)",
@@ -767,7 +767,7 @@
   "themes": [],
   "difficulty": 3,
   "cutoff": "2014-12-31",
-  "status": "verified",
+  "status": "retired",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2014)",

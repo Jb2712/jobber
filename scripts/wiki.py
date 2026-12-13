@@ -6,6 +6,7 @@ Polite, cached Wikipedia fetcher for content research.
   python3 scripts/wiki.py links  "Royal Rumble match" [--section "Dates"]   # [[links]] in order
   python3 scripts/wiki.py grep   "Royal Rumble (1992)" "Repo Man"           # lines containing text
   python3 scripts/wiki.py exists "Shane Douglas"                            # resolves redirects -> canonical title
+  python3 scripts/wiki.py prefetch "WrestleMania 21" "WrestleMania 22" ...  # caches many pages, 10 per request
 
 All responses are cached in .cache/wiki so repeated lookups never hit the
 network. Requests are serialised with a lock file, spaced >= 1.5s apart and
@@ -86,6 +87,43 @@ def page(title):
     return res
 
 
+def prefetch(titles, chunk=10):
+    """Caches many pages in a few requests (the action API takes up to 50 titles a call), which
+    keeps well clear of Wikipedia's per-request rate limit. Pages already cached are skipped."""
+    todo = [t for t in dict.fromkeys(titles) if not os.path.exists(_cache_path('page', t))]
+    for i in range(0, len(todo), chunk):
+        part = todo[i:i + chunk]
+        q = urllib.parse.urlencode({'action': 'query', 'format': 'json', 'formatversion': '2', 'prop': 'revisions',
+                                    'rvprop': 'content', 'rvslots': 'main', 'redirects': '1', 'titles': '|'.join(part)})
+        code, body = _get(f'https://en.wikipedia.org/w/api.php?{q}')
+        if code != 200:
+            sys.stderr.write(f'[wiki] prefetch failed ({code}) for {part}\n')
+            continue
+        d = json.loads(body).get('query', {})
+        hop = {x['from']: x['to'] for x in d.get('normalized', []) + d.get('redirects', [])}
+        pages = {p['title']: p for p in d.get('pages', [])}
+        for t in part:
+            final = t
+            for _ in range(5):
+                if final not in hop:
+                    break
+                final = hop[final]
+            p = pages.get(final)
+            if p is None:
+                continue
+            if p.get('missing'):
+                json.dump(None, open(_cache_path('page', t), 'w'))
+                continue
+            revs = p.get('revisions') or []
+            if not revs:  # response was split; a later run picks it up
+                continue
+            res = {'title': final, 'source': revs[0]['slots']['main']['content']}
+            json.dump(res, open(_cache_path('page', final), 'w'))
+            if final != t:
+                json.dump(dict(res, redirect_from=t), open(_cache_path('page', t), 'w'))
+        print(f'cached {min(i + chunk, len(todo))}/{len(todo)}', flush=True)
+
+
 def pageviews(title, start='20251101', end='20261101'):
     p = _cache_path('pv', title)
     if os.path.exists(p):
@@ -122,6 +160,9 @@ def main():
     args = sys.argv[3:]
     if cmd == 'pageviews':
         print(json.dumps(pageviews(title)))
+        return
+    if cmd == 'prefetch':
+        prefetch([title, *args])
         return
     res = page(title)
     if res is None:

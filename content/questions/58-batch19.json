@@ -1,0 +1,2031 @@
+[
+ {
+  "id": "wwf-champions-1990-1996",
+  "text": "Name a wrestler who held the WWF Championship between 1990 and 1996.",
+  "scope": "Anyone who held the WWF Championship at any point from January 1990 to December 1996, including reigns that began earlier.",
+  "explanation": "Ultimate Warrior took the title from Hulk Hogan at WrestleMania VI in 1990. Bob Backlund held it for just three days in November 1994, winning it at Survivor Series and losing it to Diesel at a New York house show.",
+  "category": "championships",
+  "themes": [
+   "championships"
+  ],
+  "difficulty": 2,
+  "cutoff": "1996-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Champions",
+    "title": "List of WWE Champions (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Hulk Hogan",
+    "aliases": [
+     "Hogan",
+     "Hollywood Hogan",
+     "Terry Bollea",
+     "Hulkster"
+    ],
+    "wiki": "Hulk Hogan",
+    "est": "jobber"
+   },
+   {
+    "name": "Bret Hart",
+    "aliases": [
+     "Bret Hitman Hart",
+     "Bret The Hitman Hart",
+     "The Hitman",
+     "Brett Hart"
+    ],
+    "wiki": "Bret Hart",
+    "est": "jobber"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   },
+   {
+    "name": "Ultimate Warrior",
+    "aliases": [
+     "The Ultimate Warrior",
+     "Warrior"
+    ],
+    "wiki": "The Ultimate Warrior",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Savage",
+    "aliases": [
+     "Macho Man",
+     "Macho Man Randy Savage"
+    ],
+    "wiki": "Randy Savage",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "midcarder"
+   },
+   {
+    "name": "Yokozuna",
+    "aliases": [
+     "Yokozona"
+    ],
+    "wiki": "Yokozuna (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Diesel",
+    "aliases": [
+     "Kevin Nash"
+    ],
+    "wiki": "Kevin Nash",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sgt. Slaughter",
+    "aliases": [
+     "Sgt Slaughter",
+     "Sergeant Slaughter"
+    ],
+    "wiki": "Sgt. Slaughter",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sycho Sid",
+    "aliases": [
+     "Sid Eudy",
+     "Sid",
+     "Sid Justice",
+     "Sid Vicious"
+    ],
+    "wiki": "Sycho Sid",
+    "est": "world-champion"
+   },
+   {
+    "name": "Bob Backlund",
+    "aliases": [
+     "Backlund"
+    ],
+    "wiki": "Bob Backlund",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "world-heavyweight-champions-2023-onward",
+  "text": "Name a wrestler who has held WWE's World Heavyweight Championship since it was introduced in 2023.",
+  "scope": "Anyone who has held the World Heavyweight Championship created in 2023, from Seth Rollins, its first champion, to 13 December 2026.",
+  "explanation": "Seth Rollins won the new title at Night of Champions in May 2023. Drew McIntyre held it for less than a day: he won it at WrestleMania XL and lost it that night when Damian Priest cashed in Money in the Bank.",
+  "category": "championships",
+  "themes": [
+   "championships",
+   "modern-wwe"
+  ],
+  "difficulty": 2,
+  "cutoff": "2026-12-13",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_World_Heavyweight_Champions_(WWE)",
+    "title": "List of World Heavyweight Champions (WWE) (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "jobber"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "undercard"
+   },
+   {
+    "name": "Gunther",
+    "aliases": [
+     "Walter",
+     "Ring General"
+    ],
+    "wiki": "Gunther (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Damian Priest",
+    "aliases": [
+     "Priest",
+     "Punishment Martinez"
+    ],
+    "wiki": "Damian Priest",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jey Uso",
+    "aliases": [
+     "Main Event Jey Uso",
+     "Yeet"
+    ],
+    "wiki": "Jey Uso",
+    "est": "midcarder"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "us-champions-2016-2019",
+  "text": "Name a wrestler who held the WWE United States Championship between 2016 and 2019.",
+  "scope": "Anyone who held the WWE United States Championship at any point from January 2016 to December 2019, including reigns that began in 2015.",
+  "explanation": "Chris Jericho and Kevin Owens swapped the title in 2017, and AJ Styles won it three times in this period. Andrade won it at a Madison Square Garden house show on 26 December 2019.",
+  "category": "championships",
+  "themes": [
+   "championships",
+   "modern-wwe"
+  ],
+  "difficulty": 2,
+  "cutoff": "2019-12-31",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_United_States_Champions",
+    "title": "List of WWE United States Champions (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "jobber"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Kevin Owens",
+    "aliases": [
+     "Kevin Steen"
+    ],
+    "wiki": "Kevin Owens",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Rusev",
+    "aliases": [
+     "Miro",
+     "Alexander Rusev"
+    ],
+    "wiki": "Miro (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Samoa Joe",
+    "aliases": [],
+    "wiki": "Samoa Joe",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shinsuke Nakamura",
+    "aliases": [
+     "Nakamura",
+     "Shinsuke"
+    ],
+    "wiki": "Shinsuke Nakamura",
+    "est": "midcarder"
+   },
+   {
+    "name": "Baron Corbin",
+    "aliases": [
+     "Corbin",
+     "King Corbin",
+     "Happy Corbin"
+    ],
+    "wiki": "Baron Corbin",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dolph Ziggler",
+    "aliases": [
+     "Ziggler",
+     "Nic Nemeth"
+    ],
+    "wiki": "Dolph Ziggler",
+    "est": "midcarder"
+   },
+   {
+    "name": "R-Truth",
+    "aliases": [
+     "Ron Killings",
+     "K Kwik",
+     "K-Kwik"
+    ],
+    "wiki": "R-Truth",
+    "est": "midcarder"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [
+     "Alberto Delrio",
+     "Del Rio",
+     "Alberto El Patron"
+    ],
+    "wiki": "Alberto Del Rio",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jinder Mahal",
+    "aliases": [],
+    "wiki": "Jinder Mahal",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kalisto",
+    "aliases": [],
+    "wiki": "Kalisto (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bobby Roode",
+    "aliases": [
+     "Glorious",
+     "Robert Roode"
+    ],
+    "wiki": "Bobby Roode",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ricochet",
+    "aliases": [],
+    "wiki": "Ricochet (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Andrade",
+    "aliases": [
+     "Andrade Cien Almas",
+     "Andrade Almas",
+     "La Sombra"
+    ],
+    "wiki": "Andrade El Idolo",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "aew-world-champions",
+  "text": "Name a wrestler who has held the AEW World Championship.",
+  "scope": "Anyone who has held All Elite Wrestling's top title, from Chris Jericho in 2019 to 13 December 2026 (when the title was vacant).",
+  "explanation": "Chris Jericho was the first champion. Jon Moxley, formerly Dean Ambrose in WWE, has held it more times than anyone else.",
+  "category": "championships",
+  "themes": [
+   "championships"
+  ],
+  "difficulty": 2,
+  "cutoff": "2026-12-13",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_AEW_World_Champions",
+    "title": "List of AEW World Champions (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "jobber"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "jobber"
+   },
+   {
+    "name": "Jon Moxley",
+    "aliases": [
+     "Ambrose",
+     "Moxley",
+     "Dean Ambrose"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "undercard"
+   },
+   {
+    "name": "Kenny Omega",
+    "aliases": [
+     "Omega"
+    ],
+    "wiki": "Kenny Omega",
+    "est": "undercard"
+   },
+   {
+    "name": "Bryan Danielson",
+    "aliases": [
+     "Bryan",
+     "Daniel Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "MJF",
+    "aliases": [
+     "Maxwell Jacob Friedman",
+     "Max Friedman"
+    ],
+    "wiki": "MJF",
+    "est": "midcarder"
+   },
+   {
+    "name": "Hangman Adam Page",
+    "aliases": [
+     "Adam Page",
+     "Hangman Page",
+     "Hangman"
+    ],
+    "wiki": "Adam Page",
+    "est": "midcarder"
+   },
+   {
+    "name": "Samoa Joe",
+    "aliases": [],
+    "wiki": "Samoa Joe",
+    "est": "midcarder"
+   },
+   {
+    "name": "Swerve Strickland",
+    "aliases": [
+     "Swerve Scott",
+     "Swerve",
+     "Isaiah \"Swerve\" Scott"
+    ],
+    "wiki": "Swerve Strickland",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Will Ospreay",
+    "aliases": [
+     "Ospreay"
+    ],
+    "wiki": "Will Ospreay",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Darby Allin",
+    "aliases": [
+     "Darby"
+    ],
+    "wiki": "Darby Allin",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "wwf-hardcore-champions",
+  "text": "Name a wrestler who held the WWF/WWE Hardcore Championship.",
+  "scope": "Anyone who held the Hardcore Championship from its creation in November 1998 to its retirement in August 2002, including the many 24/7-rule reigns.",
+  "explanation": "Mankind was the first champion and Raven held it more times than anyone. From Crash Holly's first reign in February 2000, the 24/7 rule let it change hands anywhere a referee was present.",
+  "category": "attitude-era",
+  "themes": [
+   "attitude-era"
+  ],
+  "difficulty": 2,
+  "cutoff": "2002-08-26",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_WWE_Hardcore_Champions",
+    "title": "List of WWE Hardcore Champions (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Mankind",
+    "aliases": [
+     "Mick Foley",
+     "Cactus Jack",
+     "Dude Love"
+    ],
+    "wiki": "Mick Foley",
+    "est": "jobber"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "undercard"
+   },
+   {
+    "name": "Rob Van Dam",
+    "aliases": [
+     "RVD"
+    ],
+    "wiki": "Rob Van Dam",
+    "est": "undercard"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Shane McMahon",
+    "aliases": [
+     "Shane O Mac"
+    ],
+    "wiki": "Shane McMahon",
+    "est": "midcarder"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "midcarder"
+   },
+   {
+    "name": "Christian",
+    "aliases": [
+     "Christian Cage",
+     "Captain Charisma"
+    ],
+    "wiki": "Christian Cage",
+    "est": "midcarder"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Big Boss Man",
+    "aliases": [
+     "Boss Man",
+     "Bossman"
+    ],
+    "wiki": "Big Boss Man",
+    "est": "midcarder"
+   },
+   {
+    "name": "Al Snow",
+    "aliases": [],
+    "wiki": "Al Snow",
+    "est": "midcarder"
+   },
+   {
+    "name": "Crash Holly",
+    "aliases": [],
+    "wiki": "Crash Holly",
+    "est": "midcarder"
+   },
+   {
+    "name": "Hardcore Holly",
+    "aliases": [
+     "Bob Holly"
+    ],
+    "wiki": "Hardcore Holly",
+    "est": "midcarder"
+   },
+   {
+    "name": "Raven",
+    "aliases": [],
+    "wiki": "Raven (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Tommy Dreamer",
+    "aliases": [],
+    "wiki": "Tommy Dreamer",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bubba Ray Dudley",
+    "aliases": [
+     "Bully Ray"
+    ],
+    "wiki": "Bully Ray",
+    "est": "midcarder"
+   },
+   {
+    "name": "Road Dogg",
+    "aliases": [
+     "Jesse James",
+     "Brian James"
+    ],
+    "wiki": "Road Dogg",
+    "est": "midcarder"
+   },
+   {
+    "name": "Billy Gunn",
+    "aliases": [
+     "Mr. Ass",
+     "Bad Ass Billy Gunn"
+    ],
+    "wiki": "Billy Gunn",
+    "est": "midcarder"
+   },
+   {
+    "name": "Trish Stratus",
+    "aliases": [],
+    "wiki": "Trish Stratus",
+    "est": "midcarder"
+   },
+   {
+    "name": "Goldust",
+    "aliases": [
+     "Dustin Rhodes",
+     "Black Reign"
+    ],
+    "wiki": "Dustin Rhodes",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bradshaw",
+    "aliases": [
+     "JBL",
+     "John Bradshaw Layfield"
+    ],
+    "wiki": "John \"Bradshaw\" Layfield",
+    "est": "main-eventer"
+   },
+   {
+    "name": "William Regal",
+    "aliases": [
+     "King Regal",
+     "Lord Steven Regal",
+     "Steven Regal"
+    ],
+    "wiki": "William Regal",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Tazz",
+    "aliases": [
+     "Taz"
+    ],
+    "wiki": "Taz (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rhyno",
+    "aliases": [
+     "Rhino"
+    ],
+    "wiki": "Rhyno",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Test",
+    "aliases": [],
+    "wiki": "Test (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The British Bulldog",
+    "aliases": [
+     "Davey Boy Smith",
+     "Bulldog",
+     "British Bulldog"
+    ],
+    "wiki": "Davey Boy Smith",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Hurricane",
+    "aliases": [
+     "Gregory Helms",
+     "Hurricane Helms",
+     "Hurricane"
+    ],
+    "wiki": "Gregory Helms",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Spike Dudley",
+    "aliases": [],
+    "wiki": "Spike Dudley",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Maven",
+    "aliases": [
+     "Maven Huffman"
+    ],
+    "wiki": "Maven (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Funaki",
+    "aliases": [],
+    "wiki": "Funaki",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Steven Richards",
+    "aliases": [
+     "Stevie Richards"
+    ],
+    "wiki": "Stevie Richards",
+    "est": "world-champion"
+   },
+   {
+    "name": "Justin Credible",
+    "aliases": [],
+    "wiki": "Justin Credible",
+    "est": "world-champion"
+   },
+   {
+    "name": "Perry Saturn",
+    "aliases": [
+     "Saturn"
+    ],
+    "wiki": "Perry Saturn",
+    "est": "world-champion"
+   },
+   {
+    "name": "Mike Awesome",
+    "aliases": [],
+    "wiki": "Mike Awesome",
+    "est": "world-champion"
+   },
+   {
+    "name": "Viscera",
+    "aliases": [
+     "King Mabel",
+     "Big Daddy V",
+     "Mabel"
+    ],
+    "wiki": "Viscera (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Pat Patterson",
+    "aliases": [],
+    "wiki": "Pat Patterson",
+    "est": "world-champion"
+   },
+   {
+    "name": "Gerald Brisco",
+    "aliases": [
+     "Jerry Brisco"
+    ],
+    "wiki": "Gerald Brisco",
+    "est": "world-champion"
+   },
+   {
+    "name": "Shawn Stasiak",
+    "aliases": [
+     "Meat"
+    ],
+    "wiki": "Shawn Stasiak",
+    "est": "world-champion"
+   },
+   {
+    "name": "Steve Blackman",
+    "aliases": [],
+    "wiki": "Steve Blackman",
+    "est": "world-champion"
+   },
+   {
+    "name": "K-Kwik",
+    "aliases": [
+     "Ron Killings",
+     "K Kwik",
+     "R-Truth"
+    ],
+    "wiki": "R-Truth",
+    "est": "world-champion"
+   },
+   {
+    "name": "Mighty Molly",
+    "aliases": [
+     "Molly Holly",
+     "Molly"
+    ],
+    "wiki": "Molly Holly",
+    "est": "world-champion"
+   },
+   {
+    "name": "Terri",
+    "aliases": [
+     "Terri Runnels",
+     "Marlena"
+    ],
+    "wiki": "Terri Runnels",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Christopher Nowinski",
+    "aliases": [
+     "Chris Nowinski"
+    ],
+    "wiki": "Christopher Nowinski",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Johnny Stamboli",
+    "aliases": [
+     "Johnny the Bull",
+     "Jon Hugger"
+    ],
+    "wiki": "Jon Hugger",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Pete Gas",
+    "aliases": [],
+    "wiki": "Pete Gas",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Rodney",
+    "aliases": [
+     "Rodney Leinhardt"
+    ],
+    "wiki": "Rodney (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Joey Abs",
+    "aliases": [],
+    "wiki": "Joey Abs",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Thrasher",
+    "aliases": [],
+    "wiki": "Thrasher (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "The Godfather's Ho",
+    "aliases": [
+     "Godfathers Ho",
+     "Cynthia Lynch"
+    ],
+    "wiki": "Cynthia Lynch",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "survivor-series-2001-winner-take-all",
+  "text": "Name a wrestler in the Team WWF vs. The Alliance match at Survivor Series 2001.",
+  "scope": "The ten men in the five-on-five \"Winner Take All\" elimination match that ended the Invasion storyline at Survivor Series 2001.",
+  "explanation": "The winning side would stay in business and the other would fold. The Rock was the sole survivor, last eliminating Stone Cold Steve Austin.",
+  "category": "events",
+  "themes": [
+   "attitude-era"
+  ],
+  "difficulty": 2,
+  "cutoff": null,
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Survivor_Series_(2001)",
+    "title": "Survivor Series (2001) (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "jobber"
+   },
+   {
+    "name": "Stone Cold Steve Austin",
+    "aliases": [
+     "Steve Austin",
+     "Stone Cold",
+     "Steve Williams",
+     "The Ringmaster",
+     "Ringmaster"
+    ],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "jobber"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rob Van Dam",
+    "aliases": [
+     "RVD"
+    ],
+    "wiki": "Rob Van Dam",
+    "est": "midcarder"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "midcarder"
+   },
+   {
+    "name": "Shane McMahon",
+    "aliases": [
+     "Shane O Mac"
+    ],
+    "wiki": "Shane McMahon",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "hell-in-a-cell-competitors-1997-2004",
+  "text": "Name a wrestler who competed in a Hell in a Cell match from 1997 to 2004.",
+  "scope": "Everyone who took part in a Hell in a Cell match from the first one, in October 1997, to the end of 2004, including matches on Raw.",
+  "explanation": "Shawn Michaels beat The Undertaker in the first Hell in a Cell match at Badd Blood in 1997. Kurt Angle won a six-man Hell in a Cell at Armageddon 2000.",
+  "category": "stipulations",
+  "themes": [
+   "attitude-era"
+  ],
+  "difficulty": 2,
+  "cutoff": null,
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hell_in_a_Cell",
+    "title": "Hell in a Cell (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "Mankind",
+    "aliases": [
+     "Mick Foley",
+     "Cactus Jack",
+     "Dude Love"
+    ],
+    "wiki": "Mick Foley",
+    "est": "jobber"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Stone Cold Steve Austin",
+    "aliases": [
+     "Steve Austin",
+     "Stone Cold",
+     "Steve Williams",
+     "The Ringmaster",
+     "Ringmaster"
+    ],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "undercard"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "undercard"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kevin Nash",
+    "aliases": [
+     "Diesel"
+    ],
+    "wiki": "Kevin Nash",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Big Boss Man",
+    "aliases": [
+     "Boss Man",
+     "Bossman"
+    ],
+    "wiki": "Big Boss Man",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rikishi",
+    "aliases": [
+     "Sultan",
+     "Solofa Fatu",
+     "The Sultan"
+    ],
+    "wiki": "Rikishi (wrestler)",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "nwo-wwe-2002-members",
+  "text": "Name a member of the nWo during its 2002 run in WWE.",
+  "scope": "Members of the New World Order in WWF/WWE between its return at No Way Out in February 2002 and its end in July 2002.",
+  "explanation": "Vince McMahon brought back the original nWo of Hulk Hogan, Kevin Nash and Scott Hall in February 2002. Shawn Michaels joined in June, the first member who had never wrestled in WCW.",
+  "category": "factions",
+  "themes": [
+   "factions",
+   "ruthless-aggression"
+  ],
+  "difficulty": 2,
+  "cutoff": null,
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_New_World_Order_members",
+    "title": "List of New World Order members (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/New_World_Order_(professional_wrestling)",
+    "title": "New World Order (professional wrestling) (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Hulk Hogan",
+    "aliases": [
+     "Hogan",
+     "Hollywood Hogan",
+     "Terry Bollea",
+     "Hulkster"
+    ],
+    "wiki": "Hulk Hogan",
+    "est": "jobber"
+   },
+   {
+    "name": "Kevin Nash",
+    "aliases": [
+     "Diesel"
+    ],
+    "wiki": "Kevin Nash",
+    "est": "undercard"
+   },
+   {
+    "name": "Scott Hall",
+    "aliases": [
+     "Razor Ramon"
+    ],
+    "wiki": "Scott Hall",
+    "est": "undercard"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "midcarder"
+   },
+   {
+    "name": "X-Pac",
+    "aliases": [
+     "Sean Waltman",
+     "1-2-3 Kid",
+     "Syxx"
+    ],
+    "wiki": "Sean Waltman",
+    "est": "midcarder"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "main-eventer"
+   }
+  ]
+ },
+ {
+  "id": "heenan-family-wwf-members",
+  "text": "Name a wrestler who was part of Bobby Heenan's Heenan Family in the WWF.",
+  "scope": "Wrestlers listed as WWF members of Bobby Heenan's stable, 1984–1993, per The WWE Encyclopedia. Heenan himself does not count.",
+  "explanation": "André the Giant turned on Hulk Hogan in 1987 and joined Heenan to challenge him at WrestleMania III. Heenan also backed Ric Flair when Flair won the WWF Championship at the 1992 Royal Rumble.",
+  "category": "managers",
+  "themes": [
+   "factions"
+  ],
+  "difficulty": 3,
+  "cutoff": null,
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Heenan_Family",
+    "title": "The Heenan Family (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "André the Giant",
+    "aliases": [
+     "Andre the Giant",
+     "Andre"
+    ],
+    "wiki": "André the Giant",
+    "est": "jobber"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "undercard"
+   },
+   {
+    "name": "Mr. Perfect",
+    "aliases": [
+     "Mr Perfect",
+     "Curt Hennig"
+    ],
+    "wiki": "Curt Hennig",
+    "est": "undercard"
+   },
+   {
+    "name": "Rick Rude",
+    "aliases": [
+     "Ravishing Rick Rude"
+    ],
+    "wiki": "Rick Rude",
+    "est": "midcarder"
+   },
+   {
+    "name": "King Kong Bundy",
+    "aliases": [
+     "Bundy"
+    ],
+    "wiki": "King Kong Bundy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Arn Anderson",
+    "aliases": [
+     "The Enforcer",
+     "Double A"
+    ],
+    "wiki": "Arn Anderson",
+    "est": "midcarder"
+   },
+   {
+    "name": "Lex Luger",
+    "aliases": [
+     "Lex Lugar",
+     "The Narcissist"
+    ],
+    "wiki": "Lex Luger",
+    "est": "midcarder"
+   },
+   {
+    "name": "Paul Orndorff",
+    "aliases": [
+     "Mr. Wonderful"
+    ],
+    "wiki": "Paul Orndorff",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Haku",
+    "aliases": [
+     "Meng",
+     "King Haku"
+    ],
+    "wiki": "Tonga Fifita",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Big John Studd",
+    "aliases": [
+     "John Studd"
+    ],
+    "wiki": "Big John Studd",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Harley Race",
+    "aliases": [
+     "King Harley Race"
+    ],
+    "wiki": "Harley Race",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Tully Blanchard",
+    "aliases": [
+     "Tully"
+    ],
+    "wiki": "Tully Blanchard",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The Barbarian",
+    "aliases": [
+     "Barbarian"
+    ],
+    "wiki": "Sione Vailahi",
+    "est": "world-champion"
+   },
+   {
+    "name": "Hercules",
+    "aliases": [
+     "Hercules Hernandez"
+    ],
+    "wiki": "Hercules (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Ken Patera",
+    "aliases": [],
+    "wiki": "Ken Patera",
+    "est": "world-champion"
+   },
+   {
+    "name": "Adrian Adonis",
+    "aliases": [],
+    "wiki": "Adrian Adonis",
+    "est": "world-champion"
+   },
+   {
+    "name": "The Brooklyn Brawler",
+    "aliases": [
+     "Brooklyn Brawler",
+     "Steve Lombardi"
+    ],
+    "wiki": "Steve Lombardi",
+    "est": "world-champion"
+   },
+   {
+    "name": "The Red Rooster",
+    "aliases": [
+     "Red Rooster",
+     "Terry Taylor"
+    ],
+    "wiki": "Terry Taylor",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "The Missing Link",
+    "aliases": [
+     "Missing Link"
+    ],
+    "wiki": "The Missing Link (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Tama",
+    "aliases": [
+     "Tonga Kid",
+     "Sam Fatu"
+    ],
+    "wiki": "Sam Fatu",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Buddy Rose",
+    "aliases": [],
+    "wiki": "Buddy Rose",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Sivi Afi",
+    "aliases": [],
+    "wiki": "Sivi Afi",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "million-dollar-corporation-members",
+  "text": "Name a member of Ted DiBiase's Million Dollar Corporation.",
+  "scope": "Members of Ted DiBiase's WWF stable, 1994–1996, including DiBiase himself.",
+  "explanation": "Stone Cold Steve Austin was a member as The Ringmaster in 1996. In 1994 DiBiase also produced a fake Undertaker, who faced the real one in the SummerSlam main event.",
+  "category": "factions",
+  "themes": [
+   "factions"
+  ],
+  "difficulty": 3,
+  "cutoff": null,
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Million_Dollar_Corporation",
+    "title": "The Million Dollar Corporation (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Stone Cold Steve Austin",
+    "aliases": [
+     "Steve Austin",
+     "Stone Cold",
+     "Steve Williams",
+     "The Ringmaster",
+     "Ringmaster"
+    ],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "jobber"
+   },
+   {
+    "name": "Ted DiBiase",
+    "aliases": [
+     "Million Dollar Man",
+     "Ted DiBiase Sr.",
+     "Ted Dibiase Sr"
+    ],
+    "wiki": "Ted DiBiase",
+    "est": "undercard"
+   },
+   {
+    "name": "Irwin R. Schyster",
+    "aliases": [
+     "IRS",
+     "I.R.S.",
+     "Mike Rotunda"
+    ],
+    "wiki": "Mike Rotunda",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bam Bam Bigelow",
+    "aliases": [],
+    "wiki": "Bam Bam Bigelow",
+    "est": "midcarder"
+   },
+   {
+    "name": "King Kong Bundy",
+    "aliases": [
+     "Bundy"
+    ],
+    "wiki": "King Kong Bundy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sycho Sid",
+    "aliases": [
+     "Sid Eudy",
+     "Sid",
+     "Sid Justice",
+     "Sid Vicious"
+    ],
+    "wiki": "Sycho Sid",
+    "est": "midcarder"
+   },
+   {
+    "name": "1-2-3 Kid",
+    "aliases": [
+     "Sean Waltman",
+     "Syxx",
+     "X-Pac"
+    ],
+    "wiki": "Sean Waltman",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Tatanka",
+    "aliases": [],
+    "wiki": "Tatanka (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Nikolai Volkoff",
+    "aliases": [],
+    "wiki": "Nikolai Volkoff",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kama",
+    "aliases": [
+     "Godfather",
+     "Kama Mustafa",
+     "Papa Shango",
+     "The Godfather"
+    ],
+    "wiki": "The Godfather (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Ted DiBiase's Undertaker",
+    "aliases": [
+     "Fake Undertaker",
+     "Underfaker",
+     "The Underfaker",
+     "Brian Lee"
+    ],
+    "wiki": "Brian Lee (wrestler)",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Xanta Klaus",
+    "aliases": [
+     "Balls Mahoney"
+    ],
+    "wiki": "Balls Mahoney",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "summerslam-main-eventers-1988-2004",
+  "text": "Name a wrestler who competed in a SummerSlam main event from 1988 to 2004.",
+  "scope": "Main event competitors at SummerSlam from the first event in 1988 to 2004, including tag team and multi-person main events. Referees do not count.",
+  "explanation": "The first SummerSlam was headlined by the Mega Powers, Hulk Hogan and Randy Savage, against André the Giant and Ted DiBiase. In 1994 The Undertaker faced an impostor Undertaker.",
+  "category": "events",
+  "themes": [
+   "attitude-era"
+  ],
+  "difficulty": 2,
+  "cutoff": null,
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/SummerSlam",
+    "title": "SummerSlam (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Hulk Hogan",
+    "aliases": [
+     "Hogan",
+     "Hollywood Hogan",
+     "Terry Bollea",
+     "Hulkster"
+    ],
+    "wiki": "Hulk Hogan",
+    "est": "jobber"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "Stone Cold Steve Austin",
+    "aliases": [
+     "Steve Austin",
+     "Stone Cold",
+     "Steve Williams",
+     "The Ringmaster",
+     "Ringmaster"
+    ],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "jobber"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "jobber"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Savage",
+    "aliases": [
+     "Macho Man",
+     "Macho Man Randy Savage"
+    ],
+    "wiki": "Randy Savage",
+    "est": "undercard"
+   },
+   {
+    "name": "Bret Hart",
+    "aliases": [
+     "Bret Hitman Hart",
+     "Bret The Hitman Hart",
+     "The Hitman",
+     "Brett Hart"
+    ],
+    "wiki": "Bret Hart",
+    "est": "undercard"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Ultimate Warrior",
+    "aliases": [
+     "The Ultimate Warrior",
+     "Warrior"
+    ],
+    "wiki": "The Ultimate Warrior",
+    "est": "undercard"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   },
+   {
+    "name": "André the Giant",
+    "aliases": [
+     "Andre the Giant",
+     "Andre"
+    ],
+    "wiki": "André the Giant",
+    "est": "undercard"
+   },
+   {
+    "name": "Mankind",
+    "aliases": [
+     "Mick Foley",
+     "Cactus Jack",
+     "Dude Love"
+    ],
+    "wiki": "Mick Foley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "midcarder"
+   },
+   {
+    "name": "Goldberg",
+    "aliases": [
+     "Bill Goldberg"
+    ],
+    "wiki": "Bill Goldberg",
+    "est": "midcarder"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "midcarder"
+   },
+   {
+    "name": "Diesel",
+    "aliases": [
+     "Kevin Nash"
+    ],
+    "wiki": "Kevin Nash",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ted DiBiase",
+    "aliases": [
+     "Million Dollar Man",
+     "Ted DiBiase Sr.",
+     "Ted Dibiase Sr"
+    ],
+    "wiki": "Ted DiBiase",
+    "est": "midcarder"
+   },
+   {
+    "name": "Lex Luger",
+    "aliases": [
+     "Lex Lugar",
+     "The Narcissist"
+    ],
+    "wiki": "Lex Luger",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Yokozuna",
+    "aliases": [
+     "Yokozona"
+    ],
+    "wiki": "Yokozuna (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [
+     "Benoit"
+    ],
+    "wiki": "Chris Benoit",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rick Rude",
+    "aliases": [
+     "Ravishing Rick Rude"
+    ],
+    "wiki": "Rick Rude",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sgt. Slaughter",
+    "aliases": [
+     "Sgt Slaughter",
+     "Sergeant Slaughter"
+    ],
+    "wiki": "Sgt. Slaughter",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Vader",
+    "aliases": [
+     "Big Van Vader"
+    ],
+    "wiki": "Big Van Vader",
+    "est": "main-eventer"
+   },
+   {
+    "name": "The British Bulldog",
+    "aliases": [
+     "Davey Boy Smith",
+     "Bulldog",
+     "British Bulldog"
+    ],
+    "wiki": "Davey Boy Smith",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Brutus Beefcake",
+    "aliases": [
+     "The Barber",
+     "Brother Bruti"
+    ],
+    "wiki": "Brutus Beefcake",
+    "est": "main-eventer"
+   },
+   {
+    "name": "King Mabel",
+    "aliases": [
+     "Viscera",
+     "Big Daddy V",
+     "Mabel"
+    ],
+    "wiki": "Viscera (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Zeus",
+    "aliases": [
+     "Tiny Lister",
+     "Tom Lister",
+     "Tom Lister Jr."
+    ],
+    "wiki": "Tom Lister Jr.",
+    "est": "world-champion"
+   },
+   {
+    "name": "Colonel Mustafa",
+    "aliases": [
+     "The Iron Sheik",
+     "Iron Sheik"
+    ],
+    "wiki": "The Iron Sheik",
+    "est": "world-champion"
+   },
+   {
+    "name": "General Adnan",
+    "aliases": [
+     "Adnan",
+     "Adnan Al-Kaissie"
+    ],
+    "wiki": "Adnan Al-Kaissie",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "Ted DiBiase's Undertaker",
+    "aliases": [
+     "Fake Undertaker",
+     "Underfaker",
+     "The Underfaker",
+     "Brian Lee"
+    ],
+    "wiki": "Brian Lee (wrestler)",
+    "est": "hall-of-famer"
+   }
+  ]
+ }
+]

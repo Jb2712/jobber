@@ -308,7 +308,7 @@
   "themes": [],
   "difficulty": 4,
   "cutoff": "2005-12-31",
-  "status": "verified",
+  "status": "retired",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2005)",
@@ -383,7 +383,7 @@
   "themes": [],
   "difficulty": 4,
   "cutoff": "2015-12-31",
-  "status": "verified",
+  "status": "retired",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2015)",
@@ -2251,7 +2251,7 @@
   "themes": [],
   "difficulty": 4,
   "cutoff": "2016-12-31",
-  "status": "verified",
+  "status": "retired",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/WWE_Hall_of_Fame_(2016)",

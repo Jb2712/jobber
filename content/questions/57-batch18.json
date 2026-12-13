@@ -1,0 +1,1619 @@
+[
+ {
+  "id": "wrestlemania-main-eventers-1980s",
+  "text": "Name a wrestler who competed in the main event of a WrestleMania in the 1980s.",
+  "scope": "Main event competitors at the first five WrestleManias, from WrestleMania I (1985) to WrestleMania V (1989). Referees and managers do not count.",
+  "explanation": "Hulk Hogan main-evented four of the five, missing only WrestleMania IV, where Randy Savage beat Ted DiBiase in the tournament final for the vacant WWF Championship.",
+  "category": "wrestlemania",
+  "themes": [
+   "wrestlemania"
+  ],
+  "difficulty": 2,
+  "cutoff": "1989-04-02",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania",
+    "title": "WrestleMania (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_IV",
+    "title": "WrestleMania IV (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Hulk Hogan",
+    "aliases": [
+     "Hogan",
+     "Hollywood Hogan",
+     "Terry Bollea",
+     "Hulkster"
+    ],
+    "wiki": "Hulk Hogan",
+    "est": "jobber"
+   },
+   {
+    "name": "Randy Savage",
+    "aliases": [
+     "Macho Man",
+     "Macho Man Randy Savage"
+    ],
+    "wiki": "Randy Savage",
+    "est": "undercard"
+   },
+   {
+    "name": "André the Giant",
+    "aliases": [
+     "Andre the Giant",
+     "Andre"
+    ],
+    "wiki": "André the Giant",
+    "est": "undercard"
+   },
+   {
+    "name": "Roddy Piper",
+    "aliases": [
+     "Rowdy Roddy Piper"
+    ],
+    "wiki": "Roddy Piper",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mr. T",
+    "aliases": [
+     "Mr T",
+     "Laurence Tureaud"
+    ],
+    "wiki": "Mr. T",
+    "est": "midcarder"
+   },
+   {
+    "name": "Ted DiBiase",
+    "aliases": [
+     "Million Dollar Man",
+     "Ted DiBiase Sr.",
+     "Ted Dibiase Sr"
+    ],
+    "wiki": "Ted DiBiase",
+    "est": "main-eventer"
+   },
+   {
+    "name": "King Kong Bundy",
+    "aliases": [
+     "Bundy"
+    ],
+    "wiki": "King Kong Bundy",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Paul Orndorff",
+    "aliases": [
+     "Mr. Wonderful"
+    ],
+    "wiki": "Paul Orndorff",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "wrestlemania-main-eventers-2020s",
+  "text": "Name a wrestler who competed in the main event of a WrestleMania night since 2020.",
+  "scope": "Main event competitors of either night of WrestleMania 36 (2020) through WrestleMania 42 (2026).",
+  "explanation": "Roman Reigns main-evented a night of every WrestleMania from 37 to 42. WrestleMania 36 was headlined by the Boneyard match and Brock Lesnar vs. Drew McIntyre.",
+  "category": "wrestlemania",
+  "themes": [
+   "wrestlemania",
+   "modern-wwe"
+  ],
+  "difficulty": 1,
+  "cutoff": "2026-04-19",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania",
+    "title": "WrestleMania (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "jobber"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "undercard"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "undercard"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "undercard"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "midcarder"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Stone Cold Steve Austin",
+    "aliases": [
+     "Steve Austin",
+     "Stone Cold",
+     "Steve Williams",
+     "The Ringmaster",
+     "Ringmaster"
+    ],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "midcarder"
+   },
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kevin Owens",
+    "aliases": [
+     "Kevin Steen"
+    ],
+    "wiki": "Kevin Owens",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sami Zayn",
+    "aliases": [
+     "El Generico",
+     "Zayn"
+    ],
+    "wiki": "Sami Zayn",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jey Uso",
+    "aliases": [
+     "Main Event Jey Uso",
+     "Yeet"
+    ],
+    "wiki": "Jey Uso",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jimmy Uso",
+    "aliases": [],
+    "wiki": "Jimmy Uso",
+    "est": "world-champion"
+   },
+   {
+    "name": "Bianca Belair",
+    "aliases": [
+     "Bianca",
+     "EST of WWE"
+    ],
+    "wiki": "Bianca Belair",
+    "est": "world-champion"
+   },
+   {
+    "name": "Sasha Banks",
+    "aliases": [
+     "Mercedes Mone",
+     "Mercedes Moné",
+     "The Boss"
+    ],
+    "wiki": "Mercedes Moné",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "stone-cold-wrestlemania-opponents",
+  "text": "Name a wrestler Stone Cold Steve Austin faced in a match at WrestleMania.",
+  "scope": "Austin's opponents in his WrestleMania matches, from WrestleMania XII (1996) to WrestleMania 38 (2022).",
+  "explanation": "Austin faced The Rock at three WrestleManias (XV, X-Seven and XIX). His last match was a No Holds Barred win over Kevin Owens at WrestleMania 38.",
+  "category": "personalities",
+  "themes": [
+   "wrestlemania",
+   "attitude-era"
+  ],
+  "difficulty": 1,
+  "cutoff": "2022-04-03",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XII",
+    "title": "WrestleMania XII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_13",
+    "title": "WrestleMania 13 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XIV",
+    "title": "WrestleMania XIV (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XV",
+    "title": "WrestleMania XV (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_X-Seven",
+    "title": "WrestleMania X-Seven (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_X8",
+    "title": "WrestleMania X8 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XIX",
+    "title": "WrestleMania XIX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_38",
+    "title": "WrestleMania 38 (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "jobber"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Bret Hart",
+    "aliases": [
+     "Bret Hitman Hart",
+     "Bret The Hitman Hart",
+     "The Hitman",
+     "Brett Hart"
+    ],
+    "wiki": "Bret Hart",
+    "est": "undercard"
+   },
+   {
+    "name": "Kevin Owens",
+    "aliases": [
+     "Kevin Steen"
+    ],
+    "wiki": "Kevin Owens",
+    "est": "midcarder"
+   },
+   {
+    "name": "Scott Hall",
+    "aliases": [
+     "Razor Ramon"
+    ],
+    "wiki": "Scott Hall",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Savio Vega",
+    "aliases": [],
+    "wiki": "Savio Vega",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "hulk-hogan-wrestlemania-opponents",
+  "text": "Name a wrestler Hulk Hogan faced in a match at WrestleMania.",
+  "scope": "Hogan's opponents in his WrestleMania matches, from WrestleMania I (1985) to WrestleMania XIX (2003), including tag team opponents.",
+  "explanation": "Hogan wrestled at 11 WrestleManias. His WrestleMania IV match with André the Giant ended in a double disqualification, and he lost to Ultimate Warrior at VI and The Rock at X8.",
+  "category": "personalities",
+  "themes": [
+   "wrestlemania"
+  ],
+  "difficulty": 1,
+  "cutoff": "2003-03-30",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_I",
+    "title": "WrestleMania I (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_2",
+    "title": "WrestleMania 2 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_III",
+    "title": "WrestleMania III (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_IV",
+    "title": "WrestleMania IV (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_V",
+    "title": "WrestleMania V (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_VI",
+    "title": "WrestleMania VI (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_VII",
+    "title": "WrestleMania VII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_VIII",
+    "title": "WrestleMania VIII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_IX",
+    "title": "WrestleMania IX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_X8",
+    "title": "WrestleMania X8 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XIX",
+    "title": "WrestleMania XIX (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "André the Giant",
+    "aliases": [
+     "Andre the Giant",
+     "Andre"
+    ],
+    "wiki": "André the Giant",
+    "est": "jobber"
+   },
+   {
+    "name": "Randy Savage",
+    "aliases": [
+     "Macho Man",
+     "Macho Man Randy Savage"
+    ],
+    "wiki": "Randy Savage",
+    "est": "jobber"
+   },
+   {
+    "name": "Ultimate Warrior",
+    "aliases": [
+     "The Ultimate Warrior",
+     "Warrior"
+    ],
+    "wiki": "The Ultimate Warrior",
+    "est": "undercard"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "undercard"
+   },
+   {
+    "name": "Roddy Piper",
+    "aliases": [
+     "Rowdy Roddy Piper"
+    ],
+    "wiki": "Roddy Piper",
+    "est": "midcarder"
+   },
+   {
+    "name": "Vince McMahon",
+    "aliases": [
+     "Mr. McMahon",
+     "Vince",
+     "Vince McMahan",
+     "Vince MacMahon"
+    ],
+    "wiki": "Vince McMahon",
+    "est": "midcarder"
+   },
+   {
+    "name": "Yokozuna",
+    "aliases": [
+     "Yokozona"
+    ],
+    "wiki": "Yokozuna (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sgt. Slaughter",
+    "aliases": [
+     "Sgt Slaughter",
+     "Sergeant Slaughter"
+    ],
+    "wiki": "Sgt. Slaughter",
+    "est": "main-eventer"
+   },
+   {
+    "name": "King Kong Bundy",
+    "aliases": [
+     "Bundy"
+    ],
+    "wiki": "King Kong Bundy",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sid Justice",
+    "aliases": [
+     "Sid Eudy",
+     "Sycho Sid",
+     "Sid",
+     "Sid Vicious"
+    ],
+    "wiki": "Sycho Sid",
+    "est": "world-champion"
+   },
+   {
+    "name": "Ted DiBiase",
+    "aliases": [
+     "Million Dollar Man",
+     "Ted DiBiase Sr.",
+     "Ted Dibiase Sr"
+    ],
+    "wiki": "Ted DiBiase",
+    "est": "world-champion"
+   },
+   {
+    "name": "Paul Orndorff",
+    "aliases": [
+     "Mr. Wonderful"
+    ],
+    "wiki": "Paul Orndorff",
+    "est": "world-champion"
+   },
+   {
+    "name": "Irwin R. Schyster",
+    "aliases": [
+     "IRS",
+     "I.R.S.",
+     "Mike Rotunda"
+    ],
+    "wiki": "Mike Rotunda",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "the-rock-wrestlemania-opponents",
+  "text": "Name a wrestler The Rock faced in a match at WrestleMania.",
+  "scope": "The Rock's WrestleMania opponents, from WrestleMania 13 (1997, as Rocky Maivia) to WrestleMania XL (2024), including tag team and multi-person matches.",
+  "explanation": "The Rock and Stone Cold Steve Austin met at three WrestleManias. He also faced John Cena in back-to-back main events at WrestleMania XXVIII and 29.",
+  "category": "personalities",
+  "themes": [
+   "wrestlemania",
+   "attitude-era"
+  ],
+  "difficulty": 1,
+  "cutoff": "2024-04-07",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_13",
+    "title": "WrestleMania 13 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XIV",
+    "title": "WrestleMania XIV (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XV",
+    "title": "WrestleMania XV (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_2000",
+    "title": "WrestleMania 2000 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_X-Seven",
+    "title": "WrestleMania X-Seven (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_X8",
+    "title": "WrestleMania X8 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XIX",
+    "title": "WrestleMania XIX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XX",
+    "title": "WrestleMania XX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVIII",
+    "title": "WrestleMania XXVIII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_29",
+    "title": "WrestleMania 29 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_32",
+    "title": "WrestleMania 32 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XL",
+    "title": "WrestleMania XL (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Stone Cold Steve Austin",
+    "aliases": [
+     "Steve Austin",
+     "Stone Cold",
+     "Steve Williams",
+     "The Ringmaster",
+     "Ringmaster"
+    ],
+    "wiki": "Stone Cold Steve Austin",
+    "est": "jobber"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Hulk Hogan",
+    "aliases": [
+     "Hogan",
+     "Hollywood Hogan",
+     "Terry Bollea",
+     "Hulkster"
+    ],
+    "wiki": "Hulk Hogan",
+    "est": "undercard"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "midcarder"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mick Foley",
+    "aliases": [
+     "Cactus Jack",
+     "Dude Love",
+     "Mankind"
+    ],
+    "wiki": "Mick Foley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ric Flair",
+    "aliases": [
+     "Nature Boy",
+     "Ric Flare",
+     "Rick Flair"
+    ],
+    "wiki": "Ric Flair",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ken Shamrock",
+    "aliases": [
+     "Shamrock"
+    ],
+    "wiki": "Ken Shamrock",
+    "est": "world-champion"
+   },
+   {
+    "name": "Erick Rowan",
+    "aliases": [
+     "Rowan"
+    ],
+    "wiki": "Erick Rowan",
+    "est": "hall-of-famer"
+   },
+   {
+    "name": "The Sultan",
+    "aliases": [
+     "Sultan",
+     "Rikishi",
+     "Solofa Fatu"
+    ],
+    "wiki": "Rikishi (wrestler)",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "triple-h-wrestlemania-opponents",
+  "text": "Name a wrestler Triple H faced in a match at WrestleMania.",
+  "scope": "Triple H's WrestleMania opponents, from WrestleMania XII (1996, as Hunter Hearst Helmsley) to WrestleMania 35 (2019), including tag and multi-person matches.",
+  "explanation": "Triple H lost to The Undertaker at three WrestleManias (X-Seven, XXVII and XXVIII). His WrestleMania 34 opponents were Kurt Angle and Ronda Rousey in a mixed tag team match.",
+  "category": "personalities",
+  "themes": [
+   "wrestlemania",
+   "attitude-era"
+  ],
+  "difficulty": 2,
+  "cutoff": "2019-04-07",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XII",
+    "title": "WrestleMania XII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_13",
+    "title": "WrestleMania 13 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XIV",
+    "title": "WrestleMania XIV (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XV",
+    "title": "WrestleMania XV (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_2000",
+    "title": "WrestleMania 2000 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_X-Seven",
+    "title": "WrestleMania X-Seven (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_X8",
+    "title": "WrestleMania X8 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XIX",
+    "title": "WrestleMania XIX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XX",
+    "title": "WrestleMania XX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_21",
+    "title": "WrestleMania 21 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_22",
+    "title": "WrestleMania 22 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXIV",
+    "title": "WrestleMania XXIV (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_25",
+    "title": "WrestleMania 25 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVI",
+    "title": "WrestleMania XXVI (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVII",
+    "title": "WrestleMania XXVII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVIII",
+    "title": "WrestleMania XXVIII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_29",
+    "title": "WrestleMania 29 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXX",
+    "title": "WrestleMania XXX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_31",
+    "title": "WrestleMania 31 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_32",
+    "title": "WrestleMania 32 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_33",
+    "title": "WrestleMania 33 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_34",
+    "title": "WrestleMania 34 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_35",
+    "title": "WrestleMania 35 (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "undercard"
+   },
+   {
+    "name": "Shawn Michaels",
+    "aliases": [
+     "HBK",
+     "Heartbreak Kid",
+     "Shawn Micheals"
+    ],
+    "wiki": "Shawn Michaels",
+    "est": "undercard"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "midcarder"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "midcarder"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "midcarder"
+   },
+   {
+    "name": "Sting",
+    "aliases": [
+     "Steve Borden"
+    ],
+    "wiki": "Sting (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "midcarder"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mick Foley",
+    "aliases": [
+     "Cactus Jack",
+     "Dude Love",
+     "Mankind"
+    ],
+    "wiki": "Mick Foley",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [
+     "Benoit"
+    ],
+    "wiki": "Chris Benoit",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "King Sheamus",
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ronda Rousey",
+    "aliases": [
+     "Rowdy Ronda",
+     "Ronda"
+    ],
+    "wiki": "Ronda Rousey",
+    "est": "world-champion"
+   },
+   {
+    "name": "Ultimate Warrior",
+    "aliases": [
+     "The Ultimate Warrior",
+     "Warrior"
+    ],
+    "wiki": "The Ultimate Warrior",
+    "est": "world-champion"
+   },
+   {
+    "name": "Owen Hart",
+    "aliases": [
+     "Owen",
+     "King of Harts"
+    ],
+    "wiki": "Owen Hart",
+    "est": "world-champion"
+   },
+   {
+    "name": "Goldust",
+    "aliases": [
+     "Dustin Rhodes",
+     "Black Reign"
+    ],
+    "wiki": "Dustin Rhodes",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "brock-lesnar-wrestlemania-opponents",
+  "text": "Name a wrestler Brock Lesnar faced in a match at WrestleMania.",
+  "scope": "Lesnar's opponents in his WrestleMania matches, from WrestleMania XIX (2003) to WrestleMania 42 (2026), including multi-person matches.",
+  "explanation": "Lesnar ended The Undertaker's WrestleMania winning streak at WrestleMania XXX in 2014. At WrestleMania 42 he lost to Oba Femi.",
+  "category": "personalities",
+  "themes": [
+   "wrestlemania",
+   "modern-wwe"
+  ],
+  "difficulty": 2,
+  "cutoff": "2026-04-19",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XIX",
+    "title": "WrestleMania XIX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XX",
+    "title": "WrestleMania XX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_29",
+    "title": "WrestleMania 29 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXX",
+    "title": "WrestleMania XXX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_31",
+    "title": "WrestleMania 31 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_32",
+    "title": "WrestleMania 32 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_33",
+    "title": "WrestleMania 33 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_34",
+    "title": "WrestleMania 34 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_35",
+    "title": "WrestleMania 35 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_36",
+    "title": "WrestleMania 36 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_38",
+    "title": "WrestleMania 38 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_39",
+    "title": "WrestleMania 39 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_42",
+    "title": "WrestleMania 42 (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Goldberg",
+    "aliases": [
+     "Bill Goldberg"
+    ],
+    "wiki": "Bill Goldberg",
+    "est": "undercard"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "midcarder"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Ambrose",
+     "Moxley",
+     "Jon Moxley"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Omos",
+    "aliases": [],
+    "wiki": "Omos",
+    "est": "world-champion"
+   },
+   {
+    "name": "Oba Femi",
+    "aliases": [],
+    "wiki": "Oba Femi",
+    "est": "hall-of-famer"
+   }
+  ]
+ },
+ {
+  "id": "roman-reigns-wrestlemania-opponents",
+  "text": "Name a wrestler Roman Reigns faced in a match at WrestleMania.",
+  "scope": "Roman Reigns's WrestleMania opponents, from WrestleMania 29 (2013, with The Shield) to WrestleMania 42 (2026), including tag team and multi-person matches.",
+  "explanation": "Reigns faced Brock Lesnar in three WrestleMania main events (31, 34 and 38) and Cody Rhodes in two (39 and XL). He won the World Heavyweight Championship from CM Punk at WrestleMania 42.",
+  "category": "personalities",
+  "themes": [
+   "wrestlemania",
+   "modern-wwe"
+  ],
+  "difficulty": 2,
+  "cutoff": "2026-04-19",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_29",
+    "title": "WrestleMania 29 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXX",
+    "title": "WrestleMania XXX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_31",
+    "title": "WrestleMania 31 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_32",
+    "title": "WrestleMania 32 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_33",
+    "title": "WrestleMania 33 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_34",
+    "title": "WrestleMania 34 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_35",
+    "title": "WrestleMania 35 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_37",
+    "title": "WrestleMania 37 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_38",
+    "title": "WrestleMania 38 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_39",
+    "title": "WrestleMania 39 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XL",
+    "title": "WrestleMania XL (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_41",
+    "title": "WrestleMania 41 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_42",
+    "title": "WrestleMania 42 (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "jobber"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "jobber"
+   },
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "undercard"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "midcarder"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "King Sheamus",
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Billy Gunn",
+    "aliases": [
+     "Mr. Ass",
+     "Bad Ass Billy Gunn"
+    ],
+    "wiki": "Billy Gunn",
+    "est": "world-champion"
+   },
+   {
+    "name": "Road Dogg",
+    "aliases": [
+     "Jesse James",
+     "Brian James"
+    ],
+    "wiki": "Road Dogg",
+    "est": "world-champion"
+   }
+  ]
+ }
+]

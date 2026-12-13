@@ -40,3 +40,52 @@ describe('planned lineup', () => {
     expect(cands.some((id) => ids.includes(id))).toBe(false);
   });
 });
+
+describe('women\'s-division spacing', () => {
+  const cand = (i: number, category: string, themes: string[] = [], difficulty = (i % 5) + 1) => ({ id: `c${i}`, category, difficulty, themes, source: `s${i}` });
+
+  it('never deals two women\'s-division questions in one show', async () => {
+    const { curate } = await import('../src/server/services/schedule');
+    const cats = ['championships', 'wrestlemania', 'royal-rumble', 'history', 'factions', 'video-games', 'nxt', 'events'];
+    const cands = [
+      ...cats.map((c, i) => cand(i, c)),
+      cand(20, 'womens'),
+      cand(21, 'stipulations', ['womens']),
+      cand(22, 'managers', ['womens']),
+    ];
+    for (let n = 0; n < 25; n++) {
+      const show = curate(cands, `seed-${n}`);
+      expect(show).toHaveLength(7);
+      expect(show.filter((c) => c.category === 'womens' || c.themes.includes('womens')).length).toBeLessThanOrEqual(1);
+    }
+  });
+
+  it('skips women\'s-division questions when one ran in the previous two shows', async () => {
+    plan.lineup = {};
+    const all = (await db.query<{ id: string; category: string }>(`select id, category from questions where status = 'verified' and pool = 'daily' order by id`)).rows;
+    const womens = all.filter((r) => r.category === 'womens').map((r) => r.id);
+    // Make several more questions women's-division by theme.
+    const themed = all.filter((r) => r.category !== 'womens').slice(0, 4).map((r) => r.id);
+    await db.query(`update questions set themes = array['womens'] where id = any($1::text[])`, [themed]);
+    const day1 = addDays(todayKey(), 2);
+    const first = [womens[0] ?? themed[0], ...all.map((r) => r.id).filter((id) => !womens.includes(id) && !themed.includes(id)).slice(0, 6)];
+    await createDailyShow(db, day1, { questionIds: first });
+    const next = await questionsOf((await createDailyShow(db, addDays(day1, 1))).id);
+    expect(next).toHaveLength(7);
+    expect(next.some((id) => womens.includes(id) || themed.includes(id))).toBe(false);
+  });
+});
+
+describe('retired questions', () => {
+  it('are never dealt again, but a show already due keeps its planned questions', async () => {
+    await db.query(`update questions set status = 'retired' where id = $1`, [ids[0]]);
+    const later = addDays(todayKey(), 6);
+    plan.lineup = { [todayKey()]: ids, [later]: ids };
+    expect(await questionsOf((await createDailyShow(db, todayKey())).id)).toEqual(ids);
+    await db.query(`delete from daily_question_usage`);
+    const future = await questionsOf((await createDailyShow(db, later)).id);
+    expect(future).toHaveLength(7);
+    expect(future).not.toContain(ids[0]);
+    expect((await practiceCandidates(db)).map((c) => c.id)).not.toContain(ids[0]);
+  });
+});

@@ -41,7 +41,8 @@ export const QuestionSchema = z.object({
   difficulty: z.number().int().min(1).max(5),
   /** Historical cutoff date (ISO) for open-ended lists, or null for closed history. */
   cutoff: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable(),
-  status: z.enum(['verified', 'draft']),
+  /** retired: taken out of rotation (never dealt again); shows that already ran it keep their copy. */
+  status: z.enum(['verified', 'draft', 'retired']),
   sources: z.array(SourceSchema).min(1),
   verification: z.object({
     method: z.string().min(5),

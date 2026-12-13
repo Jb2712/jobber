@@ -1,0 +1,1367 @@
+[
+ {
+  "id": "randy-orton-wrestlemania-opponents",
+  "text": "Name a wrestler Randy Orton faced in a match at WrestleMania.",
+  "scope": "Orton's WrestleMania opponents, from WrestleMania XX (2004) to WrestleMania 42 (2026), including tag team, multi-person and ladder matches.",
+  "explanation": "Orton lost to The Undertaker at WrestleMania 21 and to Cody Rhodes in the WrestleMania 42 main event. He beat Bray Wyatt at WrestleMania 33 and again, as The Fiend, at 37.",
+  "category": "personalities",
+  "themes": [
+   "wrestlemania"
+  ],
+  "difficulty": 1,
+  "cutoff": "2026-04-19",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XX",
+    "title": "WrestleMania XX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_21",
+    "title": "WrestleMania 21 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_22",
+    "title": "WrestleMania 22 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_23",
+    "title": "WrestleMania 23 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXIV",
+    "title": "WrestleMania XXIV (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_25",
+    "title": "WrestleMania 25 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVI",
+    "title": "WrestleMania XXVI (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVII",
+    "title": "WrestleMania XXVII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVIII",
+    "title": "WrestleMania XXVIII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_29",
+    "title": "WrestleMania 29 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXX",
+    "title": "WrestleMania XXX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_31",
+    "title": "WrestleMania 31 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_33",
+    "title": "WrestleMania 33 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_34",
+    "title": "WrestleMania 34 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_35",
+    "title": "WrestleMania 35 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_36",
+    "title": "WrestleMania 36 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_37",
+    "title": "WrestleMania 37 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_38",
+    "title": "WrestleMania 38 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XL",
+    "title": "WrestleMania XL (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_41",
+    "title": "WrestleMania 41 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_42",
+    "title": "WrestleMania 42 (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "jobber"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "undercard"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "undercard"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Batista",
+    "aliases": [
+     "Dave Batista",
+     "Dave Bautista",
+     "Bautista"
+    ],
+    "wiki": "Dave Bautista",
+    "est": "undercard"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "undercard"
+   },
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "undercard"
+   },
+   {
+    "name": "Bray Wyatt",
+    "aliases": [
+     "The Fiend",
+     "Wyatt"
+    ],
+    "wiki": "Bray Wyatt",
+    "est": "undercard"
+   },
+   {
+    "name": "Mick Foley",
+    "aliases": [
+     "Cactus Jack",
+     "Dude Love",
+     "Mankind"
+    ],
+    "wiki": "Mick Foley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kurt Angle",
+    "aliases": [
+     "Angle"
+    ],
+    "wiki": "Kurt Angle",
+    "est": "midcarder"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Logan Paul",
+    "aliases": [],
+    "wiki": "Logan Paul",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kevin Owens",
+    "aliases": [
+     "Kevin Steen"
+    ],
+    "wiki": "Kevin Owens",
+    "est": "midcarder"
+   },
+   {
+    "name": "Dean Ambrose",
+    "aliases": [
+     "Ambrose",
+     "Moxley",
+     "Jon Moxley"
+    ],
+    "wiki": "Jon Moxley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mr. Kennedy",
+    "aliases": [
+     "Ken Kennedy",
+     "Mr Kennedy",
+     "Ken Anderson"
+    ],
+    "wiki": "Ken Anderson (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "King Booker",
+    "aliases": [
+     "Booker T"
+    ],
+    "wiki": "Booker T",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Ted DiBiase Jr.",
+    "aliases": [
+     "Ted DiBiase",
+     "Ted Dibiase Jr"
+    ],
+    "wiki": "Ted DiBiase Jr.",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Jinder Mahal",
+    "aliases": [],
+    "wiki": "Jinder Mahal",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Rusev",
+    "aliases": [
+     "Miro",
+     "Alexander Rusev"
+    ],
+    "wiki": "Miro (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Bobby Roode",
+    "aliases": [
+     "Glorious",
+     "Robert Roode"
+    ],
+    "wiki": "Bobby Roode",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Finlay",
+    "aliases": [
+     "Fit Finlay"
+    ],
+    "wiki": "Fit Finlay",
+    "est": "world-champion"
+   },
+   {
+    "name": "Otis",
+    "aliases": [
+     "Otis Dozovic"
+    ],
+    "wiki": "Otis (wrestler)",
+    "est": "world-champion"
+   },
+   {
+    "name": "Chad Gable",
+    "aliases": [],
+    "wiki": "Chad Gable",
+    "est": "world-champion"
+   },
+   {
+    "name": "Angelo Dawkins",
+    "aliases": [],
+    "wiki": "Angelo Dawkins",
+    "est": "world-champion"
+   },
+   {
+    "name": "Montez Ford",
+    "aliases": [],
+    "wiki": "Montez Ford",
+    "est": "world-champion"
+   },
+   {
+    "name": "Joe Hendry",
+    "aliases": [],
+    "wiki": "Joe Hendry",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "edge-wrestlemania-opponents",
+  "text": "Name a wrestler Edge faced in a match at WrestleMania.",
+  "scope": "Edge's WrestleMania opponents, from WrestleMania 2000 to WrestleMania 39 (2023), including tag team, multi-person and ladder matches.",
+  "explanation": "Edge won the first Money in the Bank ladder match at WrestleMania 21. With Christian he won the tag team ladder matches at WrestleMania 2000 and X-Seven against the Hardys and the Dudleys.",
+  "category": "personalities",
+  "themes": [
+   "wrestlemania",
+   "ruthless-aggression"
+  ],
+  "difficulty": 2,
+  "cutoff": "2023-04-02",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_2000",
+    "title": "WrestleMania 2000 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_X-Seven",
+    "title": "WrestleMania X-Seven (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_X8",
+    "title": "WrestleMania X8 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_21",
+    "title": "WrestleMania 21 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_22",
+    "title": "WrestleMania 22 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_23",
+    "title": "WrestleMania 23 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXIV",
+    "title": "WrestleMania XXIV (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_25",
+    "title": "WrestleMania 25 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVI",
+    "title": "WrestleMania XXVI (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVII",
+    "title": "WrestleMania XXVII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_36",
+    "title": "WrestleMania 36 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_37",
+    "title": "WrestleMania 37 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_38",
+    "title": "WrestleMania 38 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_39",
+    "title": "WrestleMania 39 (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Mick Foley",
+    "aliases": [
+     "Cactus Jack",
+     "Dude Love",
+     "Mankind"
+    ],
+    "wiki": "Mick Foley",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "undercard"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "undercard"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "midcarder"
+   },
+   {
+    "name": "AJ Styles",
+    "aliases": [
+     "A.J. Styles",
+     "Styles"
+    ],
+    "wiki": "AJ Styles",
+    "est": "midcarder"
+   },
+   {
+    "name": "Daniel Bryan",
+    "aliases": [
+     "Bryan Danielson",
+     "Bryan"
+    ],
+    "wiki": "Bryan Danielson",
+    "est": "midcarder"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "midcarder"
+   },
+   {
+    "name": "Christian",
+    "aliases": [
+     "Christian Cage",
+     "Captain Charisma"
+    ],
+    "wiki": "Christian Cage",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Booker T",
+    "aliases": [
+     "King Booker"
+    ],
+    "wiki": "Booker T",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bubba Ray Dudley",
+    "aliases": [
+     "Bully Ray"
+    ],
+    "wiki": "Bully Ray",
+    "est": "midcarder"
+   },
+   {
+    "name": "D-Von Dudley",
+    "aliases": [
+     "Devon"
+    ],
+    "wiki": "D-Von Dudley",
+    "est": "midcarder"
+   },
+   {
+    "name": "Chris Benoit",
+    "aliases": [
+     "Benoit"
+    ],
+    "wiki": "Chris Benoit",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Alberto Del Rio",
+    "aliases": [
+     "Alberto Delrio",
+     "Del Rio",
+     "Alberto El Patron"
+    ],
+    "wiki": "Alberto Del Rio",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Finn Bálor",
+    "aliases": [
+     "Finn Balor",
+     "Prince Devitt",
+     "Balor"
+    ],
+    "wiki": "Finn Bálor",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mr. Kennedy",
+    "aliases": [
+     "Ken Kennedy",
+     "Mr Kennedy",
+     "Ken Anderson"
+    ],
+    "wiki": "Ken Anderson (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "world-champion"
+   },
+   {
+    "name": "Finlay",
+    "aliases": [
+     "Fit Finlay"
+    ],
+    "wiki": "Fit Finlay",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "seth-rollins-wrestlemania-opponents",
+  "text": "Name a wrestler Seth Rollins faced in a match at WrestleMania.",
+  "scope": "Rollins's WrestleMania opponents, from WrestleMania 29 (2013, with The Shield) to WrestleMania 42 (2026), including tag team and multi-person matches.",
+  "explanation": "Rollins cashed in Money in the Bank during the WrestleMania 31 main event to win the WWE World Heavyweight Championship. He also beat Brock Lesnar for the Universal Championship at WrestleMania 35.",
+  "category": "personalities",
+  "themes": [
+   "wrestlemania",
+   "modern-wwe"
+  ],
+  "difficulty": 2,
+  "cutoff": "2026-04-19",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_29",
+    "title": "WrestleMania 29 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXX",
+    "title": "WrestleMania XXX (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_31",
+    "title": "WrestleMania 31 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_33",
+    "title": "WrestleMania 33 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_34",
+    "title": "WrestleMania 34 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_35",
+    "title": "WrestleMania 35 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_36",
+    "title": "WrestleMania 36 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_37",
+    "title": "WrestleMania 37 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_38",
+    "title": "WrestleMania 38 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_39",
+    "title": "WrestleMania 39 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XL",
+    "title": "WrestleMania XL (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_41",
+    "title": "WrestleMania 41 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_42",
+    "title": "WrestleMania 42 (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "jobber"
+   },
+   {
+    "name": "Triple H",
+    "aliases": [
+     "HHH",
+     "Hunter Hearst Helmsley",
+     "Paul Levesque",
+     "Tripple H"
+    ],
+    "wiki": "Triple H",
+    "est": "undercard"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "undercard"
+   },
+   {
+    "name": "The Rock",
+    "aliases": [
+     "Rock",
+     "Dwayne Johnson",
+     "Dwayne The Rock Johnson",
+     "Rocky Maivia"
+    ],
+    "wiki": "Dwayne Johnson",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Drew McIntyre",
+    "aliases": [
+     "Drew Mcintyre",
+     "Drew Galloway",
+     "Drew MacIntyre"
+    ],
+    "wiki": "Drew McIntyre",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kevin Owens",
+    "aliases": [
+     "Kevin Steen"
+    ],
+    "wiki": "Kevin Owens",
+    "est": "midcarder"
+   },
+   {
+    "name": "The Miz",
+    "aliases": [
+     "Miz",
+     "Mike Mizanin"
+    ],
+    "wiki": "The Miz",
+    "est": "midcarder"
+   },
+   {
+    "name": "Logan Paul",
+    "aliases": [],
+    "wiki": "Logan Paul",
+    "est": "midcarder"
+   },
+   {
+    "name": "Gunther",
+    "aliases": [
+     "Walter",
+     "Ring General"
+    ],
+    "wiki": "Gunther (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Finn Bálor",
+    "aliases": [
+     "Finn Balor",
+     "Prince Devitt",
+     "Balor"
+    ],
+    "wiki": "Finn Bálor",
+    "est": "midcarder"
+   },
+   {
+    "name": "Big Show",
+    "aliases": [
+     "Paul Wight",
+     "The Giant"
+    ],
+    "wiki": "Big Show",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Sheamus",
+    "aliases": [
+     "King Sheamus",
+     "Shaemus",
+     "Sheamous"
+    ],
+    "wiki": "Sheamus",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Cesaro",
+    "aliases": [
+     "Claudio Castagnoli",
+     "Antonio Cesaro"
+    ],
+    "wiki": "Claudio Castagnoli",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Billy Gunn",
+    "aliases": [
+     "Mr. Ass",
+     "Bad Ass Billy Gunn"
+    ],
+    "wiki": "Billy Gunn",
+    "est": "world-champion"
+   },
+   {
+    "name": "Road Dogg",
+    "aliases": [
+     "Jesse James",
+     "Brian James"
+    ],
+    "wiki": "Road Dogg",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "cm-punk-wrestlemania-opponents",
+  "text": "Name a wrestler CM Punk faced in a match at WrestleMania.",
+  "scope": "Punk's WrestleMania opponents, from WrestleMania 23 (2007) to WrestleMania 42 (2026), including his three Money in the Bank ladder matches.",
+  "explanation": "Punk won Money in the Bank at both WrestleMania XXIV and 25. After losing to The Undertaker at WrestleMania 29, he next wrestled at WrestleMania 41, 12 years later.",
+  "category": "personalities",
+  "themes": [
+   "wrestlemania"
+  ],
+  "difficulty": 2,
+  "cutoff": "2026-04-19",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_23",
+    "title": "WrestleMania 23 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXIV",
+    "title": "WrestleMania XXIV (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_25",
+    "title": "WrestleMania 25 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVI",
+    "title": "WrestleMania XXVI (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVII",
+    "title": "WrestleMania XXVII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_XXVIII",
+    "title": "WrestleMania XXVIII (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_29",
+    "title": "WrestleMania 29 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_41",
+    "title": "WrestleMania 41 (Wikipedia)",
+    "accessed": "2026-12-13"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WrestleMania_42",
+    "title": "WrestleMania 42 (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "The Undertaker",
+    "aliases": [
+     "Undertaker",
+     "Taker",
+     "Mark Calaway",
+     "Deadman",
+     "Under Taker"
+    ],
+    "wiki": "The Undertaker",
+    "est": "jobber"
+   },
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Chris Jericho",
+    "aliases": [
+     "Y2J",
+     "Jericho"
+    ],
+    "wiki": "Chris Jericho",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "Rey Mysterio",
+    "aliases": [
+     "Rey Misterio",
+     "Rey Mysterio Jr",
+     "Rey Misterio Jr"
+    ],
+    "wiki": "Rey Mysterio",
+    "est": "undercard"
+   },
+   {
+    "name": "Edge",
+    "aliases": [
+     "Adam Copeland",
+     "Rated R Superstar"
+    ],
+    "wiki": "Edge (wrestler)",
+    "est": "undercard"
+   },
+   {
+    "name": "Jeff Hardy",
+    "aliases": [],
+    "wiki": "Jeff Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Matt Hardy",
+    "aliases": [
+     "Hardy"
+    ],
+    "wiki": "Matt Hardy",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kane",
+    "aliases": [
+     "Glenn Jacobs"
+    ],
+    "wiki": "Kane (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Christian",
+    "aliases": [
+     "Christian Cage",
+     "Captain Charisma"
+    ],
+    "wiki": "Christian Cage",
+    "est": "midcarder"
+   },
+   {
+    "name": "Mark Henry",
+    "aliases": [
+     "Sexual Chocolate"
+    ],
+    "wiki": "Mark Henry",
+    "est": "midcarder"
+   },
+   {
+    "name": "Kofi Kingston",
+    "aliases": [
+     "Kofi"
+    ],
+    "wiki": "Kofi Kingston",
+    "est": "midcarder"
+   },
+   {
+    "name": "King Booker",
+    "aliases": [
+     "Booker T"
+    ],
+    "wiki": "Booker T",
+    "est": "midcarder"
+   },
+   {
+    "name": "John Morrison",
+    "aliases": [
+     "Johnny Nitro",
+     "Johnny Mundo"
+    ],
+    "wiki": "John Morrison (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "MVP",
+    "aliases": [
+     "Montel Vontavious Porter"
+    ],
+    "wiki": "Montel Vontavious Porter",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Mr. Kennedy",
+    "aliases": [
+     "Ken Kennedy",
+     "Mr Kennedy",
+     "Ken Anderson"
+    ],
+    "wiki": "Ken Anderson (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Shelton Benjamin",
+    "aliases": [],
+    "wiki": "Shelton Benjamin",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Carlito",
+    "aliases": [
+     "Carlito Caribbean Cool"
+    ],
+    "wiki": "Carlito (wrestler)",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Finlay",
+    "aliases": [
+     "Fit Finlay"
+    ],
+    "wiki": "Fit Finlay",
+    "est": "world-champion"
+   }
+  ]
+ },
+ {
+  "id": "summerslam-main-eventers-2016-2026",
+  "text": "Name a wrestler who competed in a SummerSlam main event from 2016 to 2026.",
+  "scope": "Main event competitors at SummerSlam from 2016 to 2026, counting both nights of the two-night events in 2025 and 2026.",
+  "explanation": "Brock Lesnar headlined every SummerSlam from 2016 to 2019. Roman Reigns main-evented in 2017, 2018, 2021, 2022, 2023 and 2026.",
+  "category": "events",
+  "themes": [
+   "modern-wwe"
+  ],
+  "difficulty": 1,
+  "cutoff": "2026-08-02",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/SummerSlam",
+    "title": "SummerSlam (Wikipedia)",
+    "accessed": "2026-12-13"
+   }
+  ],
+  "verification": {
+   "method": "Every answer matched in the cited list page (automated check) and editor review",
+   "date": "2026-12-13",
+   "by": "content-team"
+  },
+  "answers": [
+   {
+    "name": "Roman Reigns",
+    "aliases": [
+     "Reigns",
+     "Roman Reins",
+     "Tribal Chief"
+    ],
+    "wiki": "Roman Reigns",
+    "est": "jobber"
+   },
+   {
+    "name": "Brock Lesnar",
+    "aliases": [
+     "Lesnar",
+     "Brock Lesner"
+    ],
+    "wiki": "Brock Lesnar",
+    "est": "jobber"
+   },
+   {
+    "name": "John Cena",
+    "aliases": [
+     "Cena",
+     "Jon Cena"
+    ],
+    "wiki": "John Cena",
+    "est": "jobber"
+   },
+   {
+    "name": "Cody Rhodes",
+    "aliases": [
+     "Cody",
+     "American Nightmare",
+     "Stardust"
+    ],
+    "wiki": "Cody Rhodes",
+    "est": "undercard"
+   },
+   {
+    "name": "Seth Rollins",
+    "aliases": [
+     "Seth Freakin Rollins",
+     "Rollins",
+     "Tyler Black"
+    ],
+    "wiki": "Seth Rollins",
+    "est": "undercard"
+   },
+   {
+    "name": "CM Punk",
+    "aliases": [
+     "Punk",
+     "Phil Brooks"
+    ],
+    "wiki": "CM Punk",
+    "est": "undercard"
+   },
+   {
+    "name": "Randy Orton",
+    "aliases": [
+     "Orton",
+     "Randy Ortan"
+    ],
+    "wiki": "Randy Orton",
+    "est": "undercard"
+   },
+   {
+    "name": "Braun Strowman",
+    "aliases": [
+     "Strowman",
+     "Braun"
+    ],
+    "wiki": "Braun Strowman",
+    "est": "midcarder"
+   },
+   {
+    "name": "Bray Wyatt",
+    "aliases": [
+     "The Fiend",
+     "Wyatt"
+    ],
+    "wiki": "Bray Wyatt",
+    "est": "midcarder"
+   },
+   {
+    "name": "Jey Uso",
+    "aliases": [
+     "Main Event Jey Uso",
+     "Yeet"
+    ],
+    "wiki": "Jey Uso",
+    "est": "midcarder"
+   },
+   {
+    "name": "Gunther",
+    "aliases": [
+     "Walter",
+     "Ring General"
+    ],
+    "wiki": "Gunther (wrestler)",
+    "est": "midcarder"
+   },
+   {
+    "name": "Samoa Joe",
+    "aliases": [],
+    "wiki": "Samoa Joe",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Solo Sikoa",
+    "aliases": [],
+    "wiki": "Solo Sikoa",
+    "est": "main-eventer"
+   },
+   {
+    "name": "Oba Femi",
+    "aliases": [],
+    "wiki": "Oba Femi",
+    "est": "main-eventer"
+   }
+  ]
+ }
+]

@@ -1,7 +1,8 @@
 /**
  * Daily show scheduling and practice selection.
  * Curation rules (CONTENT_GUIDE.md §6): easy opener, rising difficulty, no repeated
- * category, at most two championship questions, no shared primary source,
+ * category, at most two championship questions, at most one women's-division question
+ * (and none if one ran in the previous two daily shows), no shared primary source,
  * no question reused across daily shows, seasonal preferences.
  */
 import type { Db } from '../db/client';
@@ -45,7 +46,13 @@ export function seededRandom(seed: string): () => number {
   };
 }
 
-const SLOT_TARGET = [1.2, 1.8, 2.4, 3, 3.5, 4, 4.5];
+/** Target difficulty per slot (1 = nearly everyone can name one, 5 = hardcore fans only). */
+const SLOT_TARGET = [1, 1.5, 2, 2.5, 3, 3.5, 4];
+
+/** A women's-division question: kept to one a show, and not on consecutive days. */
+export function isWomens(c: { category: string; themes?: readonly string[] }): boolean {
+  return c.category === 'womens' || (c.themes ?? []).includes('womens');
+}
 
 export function curate(cands: Candidate[], seed: string, prefer: string[] = [], count = QUESTIONS_PER_SHOW): Candidate[] {
   const rnd = seededRandom(seed);
@@ -58,6 +65,7 @@ export function curate(cands: Candidate[], seed: string, prefer: string[] = [], 
       if (chosen.some((x) => x.category === c.category)) continue;
       if (c.source && chosen.some((x) => x.source === c.source)) continue;
       if (c.category === 'championships' && chosen.filter((x) => x.category === 'championships').length >= 2) continue;
+      if (isWomens(c) && chosen.some(isWomens)) continue;
       let s = -Math.abs(c.difficulty - SLOT_TARGET[slot]) * 2 + jitter * 1.5;
       if (prefer.length && slot >= 2 && slot <= 5 && prefer.includes(c.category) && !chosen.some((x) => prefer.includes(x.category))) s += 4;
       if (!best || s > best.s) best = { c, s };
@@ -84,6 +92,16 @@ async function candidates(db: Db, pool: 'daily' | 'practice' | 'any', extraWhere
     )
   ).rows;
   return rows.map((r) => ({ id: r.id, category: r.category, difficulty: r.difficulty, themes: r.themes, source: r.sources?.[0]?.url ?? '' }));
+}
+
+/** Whether either of the two daily shows before dateKey ran a women's-division question. */
+async function womensRecently(db: Db, dateKey: string): Promise<boolean> {
+  const r = await db.query<{ category: string; themes: string[] }>(
+    `select q.category, q.themes from shows s join show_questions sq on sq.show_id = s.id join questions q on q.id = sq.question_id
+     where s.kind = 'daily' and s.show_date >= $1::date and s.show_date < $2::date`,
+    [addDays(dateKey, -2), dateKey],
+  );
+  return r.rows.some(isWomens);
 }
 
 export async function getShowByDate(db: Db, dateKey: string): Promise<ShowRow | null> {
@@ -121,16 +139,24 @@ export async function createDailyShow(
       // The planned lineup wins when every question in it is verified and unused.
       const planned = loadLineup()[dateKey];
       if (planned?.length === QUESTIONS_PER_SHOW) {
+        // A retired question still runs on a date that is already due, so a rebuilt database
+        // (or a day that started before the question was retired) matches what players saw.
         const ok = await t.query<{ id: string }>(
-          `select q.id from questions q where q.id = any($1::text[]) and q.status = 'verified'
+          `select q.id from questions q where q.id = any($1::text[])
+           and (q.status = 'verified' or (q.status = 'retired' and $2::date <= $3::date))
            and not exists (select 1 from daily_question_usage u where u.question_id = q.id)`,
-          [planned],
+          [planned, dateKey, todayKey()],
         );
         if (ok.rows.length === planned.length) ids = planned;
       }
     }
     if (!ids) {
-      const cands = await candidates(t, 'daily', `and not exists (select 1 from daily_question_usage u where u.question_id = q.id)`);
+      let cands = await candidates(t, 'daily', `and not exists (select 1 from daily_question_usage u where u.question_id = q.id)`);
+      // Women's-division questions skip a day after one has run in either of the two previous shows.
+      if (await womensRecently(t, dateKey)) {
+        const rest = cands.filter((c) => !isWomens(c));
+        if (curate(rest, `daily:${dateKey}`).length === QUESTIONS_PER_SHOW) cands = rest;
+      }
       // Questions seen in testing wait until the rest have aired.
       const held = loadHeldQuestions();
       const fresh = curate(cands.filter((c) => !held.has(c.id)), `daily:${dateKey}`, special?.prefer ?? []);
