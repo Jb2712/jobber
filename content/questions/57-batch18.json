@@ -325,7 +325,7 @@
   "text": "Name a wrestler Stone Cold Steve Austin faced in a match at WrestleMania.",
   "scope": "Austin's opponents in his WrestleMania matches, from WrestleMania XII (1996) to WrestleMania 38 (2022).",
   "explanation": "Austin faced The Rock at three WrestleManias (XV, X-Seven and XIX). His last match was a No Holds Barred win over Kevin Owens at WrestleMania 38.",
-  "category": "personalities",
+  "category": "attitude-era",
   "themes": [
    "wrestlemania",
    "attitude-era"
@@ -442,7 +442,7 @@
   "text": "Name a wrestler Hulk Hogan faced in a match at WrestleMania.",
   "scope": "Hogan's opponents in his WrestleMania matches, from WrestleMania I (1985) to WrestleMania XIX (2003), including tag team opponents.",
   "explanation": "Hogan wrestled at 11 WrestleManias. His WrestleMania IV match with André the Giant ended in a double disqualification, and he lost to Ultimate Warrior at VI and The Rock at X8.",
-  "category": "personalities",
+  "category": "wrestlemania",
   "themes": [
    "wrestlemania"
   ],
@@ -640,7 +640,7 @@
   "text": "Name a wrestler The Rock faced in a match at WrestleMania.",
   "scope": "The Rock's WrestleMania opponents, from WrestleMania 13 (1997, as Rocky Maivia) to WrestleMania XL (2024), including tag team and multi-person matches.",
   "explanation": "The Rock and Stone Cold Steve Austin met at three WrestleManias. He also faced John Cena in back-to-back main events at WrestleMania XXVIII and 29.",
-  "category": "personalities",
+  "category": "attitude-era",
   "themes": [
    "wrestlemania",
    "attitude-era"
@@ -1211,7 +1211,7 @@
   "text": "Name a wrestler Brock Lesnar faced in a match at WrestleMania.",
   "scope": "Lesnar's opponents in his WrestleMania matches, from WrestleMania XIX (2003) to WrestleMania 42 (2026), including multi-person matches.",
   "explanation": "Lesnar ended The Undertaker's WrestleMania winning streak at WrestleMania XXX in 2014. At WrestleMania 42 he lost to Oba Femi.",
-  "category": "personalities",
+  "category": "ruthless-aggression",
   "themes": [
    "wrestlemania",
    "modern-wwe"
@@ -1390,7 +1390,7 @@
   "text": "Name a wrestler Roman Reigns faced in a match at WrestleMania.",
   "scope": "Roman Reigns's WrestleMania opponents, from WrestleMania 29 (2013, with The Shield) to WrestleMania 42 (2026), including tag team and multi-person matches.",
   "explanation": "Reigns faced Brock Lesnar in three WrestleMania main events (31, 34 and 38) and Cody Rhodes in two (39 and XL). He won the World Heavyweight Championship from CM Punk at WrestleMania 42.",
-  "category": "personalities",
+  "category": "modern-wwe",
   "themes": [
    "wrestlemania",
    "modern-wwe"

@@ -2,7 +2,8 @@
  * Daily show scheduling and practice selection.
  * Curation rules (CONTENT_GUIDE.md §6): easy opener, rising difficulty, no repeated
  * category, at most two championship questions, at most one women's-division question
- * (and none if one ran in the previous two daily shows), no shared primary source,
+ * (and none if one ran in the previous two daily shows), at most one question from a series
+ * (see seriesOf), no shared primary source,
  * no question reused across daily shows, seasonal preferences.
  */
 import type { Db } from '../db/client';
@@ -49,6 +50,16 @@ export function seededRandom(seed: string): () => number {
 /** Target difficulty per slot (1 = nearly everyone can name one, 5 = hardcore fans only). */
 const SLOT_TARGET = [1, 1.5, 2, 2.5, 3, 3.5, 4];
 
+/**
+ * Question series that read alike ("Name a wrestler X faced at WrestleMania"): at most one per show,
+ * whatever their categories. A series is marked by the end of the question id.
+ */
+const SERIES = [/-wrestlemania-opponents(-\d{4}-\d{4})?$/];
+export function seriesOf(id: string): string | null {
+  const m = SERIES.find((re) => re.test(id));
+  return m ? m.source : null;
+}
+
 /** A women's-division question: kept to one a show, and not on consecutive days. */
 export function isWomens(c: { category: string; themes?: readonly string[] }): boolean {
   return c.category === 'womens' || (c.themes ?? []).includes('womens');
@@ -66,6 +77,7 @@ export function curate(cands: Candidate[], seed: string, prefer: string[] = [], 
       if (c.source && chosen.some((x) => x.source === c.source)) continue;
       if (c.category === 'championships' && chosen.filter((x) => x.category === 'championships').length >= 2) continue;
       if (isWomens(c) && chosen.some(isWomens)) continue;
+      if (seriesOf(c.id) && chosen.some((x) => seriesOf(x.id) === seriesOf(c.id))) continue;
       let s = -Math.abs(c.difficulty - SLOT_TARGET[slot]) * 2 + jitter * 1.5;
       if (prefer.length && slot >= 2 && slot <= 5 && prefer.includes(c.category) && !chosen.some((x) => prefer.includes(x.category))) s += 4;
       if (!best || s > best.s) best = { c, s };

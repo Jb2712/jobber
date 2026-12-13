@@ -4,7 +4,7 @@
   "text": "Name a wrestler Randy Orton faced in a match at WrestleMania.",
   "scope": "Orton's WrestleMania opponents, from WrestleMania XX (2004) to WrestleMania 42 (2026), including tag team, multi-person and ladder matches.",
   "explanation": "Orton lost to The Undertaker at WrestleMania 21 and to Cody Rhodes in the WrestleMania 42 main event. He beat Bray Wyatt at WrestleMania 33 and again, as The Fiend, at 37.",
-  "category": "personalities",
+  "category": "ruthless-aggression",
   "themes": [
    "wrestlemania"
   ],
@@ -424,7 +424,7 @@
   "text": "Name a wrestler Edge faced in a match at WrestleMania.",
   "scope": "Edge's WrestleMania opponents, from WrestleMania 2000 to WrestleMania 39 (2023), including tag team, multi-person and ladder matches.",
   "explanation": "Edge won the first Money in the Bank ladder match at WrestleMania 21. With Christian he won the tag team ladder matches at WrestleMania 2000 and X-Seven against the Hardys and the Dudleys.",
-  "category": "personalities",
+  "category": "ruthless-aggression",
   "themes": [
    "wrestlemania",
    "ruthless-aggression"
@@ -719,7 +719,7 @@
   "text": "Name a wrestler Seth Rollins faced in a match at WrestleMania.",
   "scope": "Rollins's WrestleMania opponents, from WrestleMania 29 (2013, with The Shield) to WrestleMania 42 (2026), including tag team and multi-person matches.",
   "explanation": "Rollins cashed in Money in the Bank during the WrestleMania 31 main event to win the WWE World Heavyweight Championship. He also beat Brock Lesnar for the Universal Championship at WrestleMania 35.",
-  "category": "personalities",
+  "category": "modern-wwe",
   "themes": [
    "wrestlemania",
    "modern-wwe"
@@ -982,7 +982,7 @@
   "text": "Name a wrestler CM Punk faced in a match at WrestleMania.",
   "scope": "Punk's WrestleMania opponents, from WrestleMania 23 (2007) to WrestleMania 42 (2026), including his three Money in the Bank ladder matches.",
   "explanation": "Punk won Money in the Bank at both WrestleMania XXIV and 25. After losing to The Undertaker at WrestleMania 29, he next wrestled at WrestleMania 41, 12 years later.",
-  "category": "personalities",
+  "category": "pg-era",
   "themes": [
    "wrestlemania"
   ],

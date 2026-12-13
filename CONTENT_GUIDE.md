@@ -106,10 +106,11 @@ Warnings (review): thin pools, no 100-point answer, no easy answer, narrow rarit
 A daily show is 7 questions. The auto-scheduler (admin → Schedule → "Fill next N days") and editors follow these rules:
 1. Q1 is accessible (difficulty 1), difficulty trends gently upward to Q7 (about 4). Players found the early shows too hard, so the ramp targets 1, 1.5, 2, 2.5, 3, 3.5, 4.
 2. No two questions from the same category; at most two championship questions; at most one women's-division question (category `womens` or theme `womens`), and none if one ran in either of the two previous shows (so at most one every three days).
-3. The planned lineup (`npm run content:lineup`) also keeps tag-team questions to one every four days and Royal Rumble questions off consecutive days.
-4. No question is ever reused in another daily show.
-5. Unaired daily questions never appear in Dark Matches or themed shows.
-6. Seasonal specials (Royal Rumble season, WrestleMania weekend, SummerSlam, Survivor Series, Halloween, Christmas) can pin themed questions and a special title/banner.
+3. At most one question from a series of look-alike questions per show. A series is marked by the end of the id: every `…-wrestlemania-opponents` question ("Name a wrestler X faced at WrestleMania") is one series, whatever its category. File these under the wrestler's era (`attitude-era`, `ruthless-aggression`, `pg-era`, `modern-wwe`) so they spread across categories.
+4. The planned lineup (`npm run content:lineup`) also keeps tag-team questions to one every four days and Royal Rumble questions off consecutive days.
+5. No question is ever reused in another daily show.
+6. Unaired daily questions never appear in Dark Matches or themed shows.
+7. Seasonal specials (Royal Rumble season, WrestleMania weekend, SummerSlam, Survivor Series, Halloween, Christmas) can pin themed questions and a special title/banner.
 
 Once a show's date arrives it is locked: its question order and answer snapshot never change, except through a logged **score correction** (see the admin Disputes screen), which is published on `/corrections` after the show ends.
 

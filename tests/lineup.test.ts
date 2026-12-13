@@ -60,6 +60,20 @@ describe('women\'s-division spacing', () => {
     }
   });
 
+  it('deals at most one question from a series, such as WrestleMania opponents', async () => {
+    const { curate, seriesOf } = await import('../src/server/services/schedule');
+    expect(seriesOf('the-rock-wrestlemania-opponents')).not.toBeNull();
+    expect(seriesOf('shawn-michaels-wrestlemania-opponents-2005-2010')).toBe(seriesOf('edge-wrestlemania-opponents'));
+    expect(seriesOf('wrestlemania-main-eventers-1980s')).toBeNull();
+    const cats = ['championships', 'wrestlemania', 'royal-rumble', 'history', 'factions', 'video-games', 'nxt', 'events', 'pg-era', 'modern-wwe'];
+    const cands = cats.map((c, i) => ({ ...cand(i, c), id: i < 4 ? `w${i}-wrestlemania-opponents` : `c${i}` }));
+    for (let n = 0; n < 25; n++) {
+      const show = curate(cands, `series-${n}`);
+      expect(show).toHaveLength(7);
+      expect(show.filter((c) => seriesOf(c.id)).length).toBe(1);
+    }
+  });
+
   it('skips women\'s-division questions when one ran in the previous two shows', async () => {
     plan.lineup = {};
     const all = (await db.query<{ id: string; category: string }>(`select id, category from questions where status = 'verified' and pool = 'daily' order by id`)).rows;
